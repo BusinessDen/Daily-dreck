@@ -1,60 +1,51 @@
 {
   "fetched_date": "2026-11-29",
-  "fetched_at": "2026-11-29 11:37:34",
+  "fetched_at": "2026-11-29 20:02:00",
   "article_count": 20,
-  "breaking_count": 0,
+  "breaking_count": 1,
   "articles": [
+    {
+      "title": "The Chill House: \u2018A cool opportunity to build something of significance\u2019",
+      "link": "https://bizwest.com/2026/11/29/the-chill-house-a-cool-opportunity-to-build-something-of-significance/",
+      "source": "BizWest",
+      "pub_date": "2026-11-29T18:05:14+00:00",
+      "age_hours": 1.9367383336111113,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
     {
       "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
       "link": "https://sentinelcolorado.com/nation-world/nation/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/",
       "source": "Sentinel",
       "pub_date": "2026-11-29T04:28:03+00:00",
-      "age_hours": 7.154666531388889,
+      "age_hours": 15.557597464166667,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
-      "title": "Aurora prep sports scoreboard, 11.28.26",
-      "link": "https://sentinelcolorado.com/sports/preps/prep-scoreboard/aurora-prep-sports-scoreboard-11-28-26/",
-      "source": "Sentinel",
-      "pub_date": "2026-11-28T22:45:00+00:00",
-      "age_hours": 12.872166812222222,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Suspect hospitalized following officer-involved shooting in Denver",
+      "title": "Suspect dead, officer injured after shooting in downtown Denver",
       "link": "https://kdvr.com/news/local/suspect-hospitalized-following-officer-involved-shooting-in-denver/",
       "source": "Fox31",
       "pub_date": "2026-11-28T21:05:23+00:00",
-      "age_hours": 14.532184830277778,
+      "age_hours": 22.93507731027778,
       "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Mortgage rates have put Colorado\u2019s homebuyers and sellers on the side lines",
       "link": "https://www.cpr.org/2026/11/28/colorado-home-sales-down-high-mortgage-rates/",
       "source": "CPR",
       "pub_date": "2026-11-28T20:00:00+00:00",
-      "age_hours": 15.621607995833333,
+      "age_hours": 24.024570185833333,
       "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Denver weather: Flakes fly today with rapidly falling temperatures",
-      "link": "https://kdvr.com/weather/weather-forecast/denver-weather-flakes-fly-today-with-rapidly-falling-temperatures/",
-      "source": "Fox31",
-      "pub_date": "2026-11-28T17:52:14+00:00",
-      "age_hours": 17.751351431666667,
-      "breaking": false,
-      "time_ago": "17 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Watercourse Foods, Denver\u2019s pioneering plant-based eatery, is closing its doors",
       "link": "https://denverite.com/2026/11/27/watercourse-foods-closing-denver/",
       "source": "Denverite",
       "pub_date": "2026-11-27T22:54:27+00:00",
-      "age_hours": 36.71407276166667,
+      "age_hours": 45.11704312333333,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -63,7 +54,7 @@
       "link": "https://www.9news.com/article/news/nation-world/texas-couple-picks-up-tab-hundreds-of-families-thanksgiving/507-b9b8eafd-0644-436f-ac28-2edaaf4cba23",
       "source": "9News",
       "pub_date": "2026-11-27T21:54:39+00:00",
-      "age_hours": 37.710858916666666,
+      "age_hours": 46.11377390916667,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -72,7 +63,7 @@
       "link": "https://kdvr.com/news/local/thousands-of-speeding-ticket-refunds-issued-after-pueblo-construction-zone-error-discovered/",
       "source": "Fox31",
       "pub_date": "2026-11-27T21:26:19+00:00",
-      "age_hours": 38.18329613388889,
+      "age_hours": 46.586188565,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -81,7 +72,7 @@
       "link": "https://kdvr.com/news/local/1-seriously-injured-after-broad-daylight-hit-and-run-in-denver/",
       "source": "Fox31",
       "pub_date": "2026-11-27T20:57:17+00:00",
-      "age_hours": 38.66718487722222,
+      "age_hours": 47.07007737111111,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -90,7 +81,7 @@
       "link": "https://kdvr.com/news/local/denver-firefighters-respond-to-2-thanksgiving-day-fires-in-montbello/",
       "source": "Fox31",
       "pub_date": "2026-11-27T20:51:25+00:00",
-      "age_hours": 38.76496271777778,
+      "age_hours": 47.16785518583333,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -99,7 +90,7 @@
       "link": "https://www.9news.com/article/news/nation-world/pizza-hut-cofounder-dan-carney-dies/507-df5651f2-81c8-41ea-8c97-b123775759f4",
       "source": "9News",
       "pub_date": "2026-11-27T20:17:18+00:00",
-      "age_hours": 39.33335897083334,
+      "age_hours": 47.73627395222222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,34 +99,34 @@
       "link": "https://www.9news.com/article/travel/denver-international-airport/dia-expecting-busy-weekend-increased-traffic-to-end-month/73-d611429e-1e7f-40dc-9f2f-78dab1b2b51c",
       "source": "9News",
       "pub_date": "2026-11-27T18:17:08+00:00",
-      "age_hours": 41.33613679416667,
+      "age_hours": 49.739051760555554,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Before sunrise at Macy\u2019s, a familiar Black Friday ritual returns despite weeks of online deals",
       "link": "https://www.9news.com/article/news/nation-world/black-friday-2026/507-e6564dab-8fdd-4da9-a6fd-b31b37c0b780",
       "source": "9News",
       "pub_date": "2026-11-27T16:07:16+00:00",
-      "age_hours": 43.500581277777776,
+      "age_hours": 51.903496231666665,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Celebrating Home Tour\u2019s 50th year | NONPROFIT REGISTER",
       "link": "https://www.coloradopolitics.com/2026/11/27/celebrating-home-tours-50th-year-nonprofit-register/",
       "source": "CO Politics",
       "pub_date": "2026-11-27T16:00:00+00:00",
-      "age_hours": 43.622128724444444,
+      "age_hours": 52.025030602499996,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "How are local Colorado merchants are competing with AI this holiday? They\u2019re not.",
       "link": "https://coloradosun.com/2026/11/27/black-friday-retail-ai-sales-saturday/",
       "source": "Colorado Sun",
       "pub_date": "2026-11-27T11:00:00+00:00",
-      "age_hours": 48.6214903125,
+      "age_hours": 57.02442188305555,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -144,7 +135,7 @@
       "link": "https://denverite.com/2026/11/27/denverite-gift-guide-2026/",
       "source": "Denverite",
       "pub_date": "2026-11-27T11:00:00+00:00",
-      "age_hours": 48.6215728225,
+      "age_hours": 57.024543171944444,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -153,7 +144,7 @@
       "link": "https://coloradosun.com/2026/11/27/diana-degette-reflects-on-loss-legacy/",
       "source": "Colorado Sun",
       "pub_date": "2026-11-27T10:15:00+00:00",
-      "age_hours": 49.37149094527778,
+      "age_hours": 57.774422415000004,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -162,16 +153,16 @@
       "link": "https://www.westword.com/arts-culture/things-to-do-on-small-business-saturday-around-denver-40964917/",
       "source": "Westword",
       "pub_date": "2026-11-27T07:45:00-07:00",
-      "age_hours": 44.87199569138889,
+      "age_hours": 53.2748754275,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "New fund targets housing barrier for transplant patients",
       "link": "https://kdvr.com/news/local/new-fund-targets-housing-barrier-for-transplant-patients/",
       "source": "Fox31",
       "pub_date": "2026-11-26T21:49:57+00:00",
-      "age_hours": 61.789407250277776,
+      "age_hours": 70.19229967999999,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -180,7 +171,16 @@
       "link": "https://denverite.com/2026/11/26/jade-cafe-denver-pay-it-forward/",
       "source": "Denverite",
       "pub_date": "2026-11-26T11:05:00+00:00",
-      "age_hours": 72.53823951722222,
+      "age_hours": 80.94120985833332,
+      "breaking": false,
+      "time_ago": "3 days ago"
+    },
+    {
+      "title": "As costs climb, how can Denver restaurants keep customers coming back?",
+      "link": "https://denverite.com/2026/11/26/denver-eating-out-costs-trends/",
+      "source": "Denverite",
+      "pub_date": "2026-11-26T11:00:00+00:00",
+      "age_hours": 81.02454319583333,
       "breaking": false,
       "time_ago": "3 days ago"
     }
