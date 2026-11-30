@@ -1,42 +1,42 @@
 {
-  "fetched_date": "2026-11-29",
-  "fetched_at": "2026-11-29 20:02:00",
+  "fetched_date": "2026-11-30",
+  "fetched_at": "2026-11-30 02:29:47",
   "article_count": 20,
-  "breaking_count": 1,
+  "breaking_count": 0,
   "articles": [
     {
       "title": "The Chill House: \u2018A cool opportunity to build something of significance\u2019",
       "link": "https://bizwest.com/2026/11/29/the-chill-house-a-cool-opportunity-to-build-something-of-significance/",
       "source": "BizWest",
       "pub_date": "2026-11-29T18:05:14+00:00",
-      "age_hours": 1.9367383336111113,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 8.401332697777777,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
       "link": "https://sentinelcolorado.com/nation-world/nation/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/",
       "source": "Sentinel",
       "pub_date": "2026-11-29T04:28:03+00:00",
-      "age_hours": 15.557597464166667,
+      "age_hours": 22.022047890833335,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Suspect dead, officer injured after shooting in downtown Denver",
       "link": "https://kdvr.com/news/local/suspect-hospitalized-following-officer-involved-shooting-in-denver/",
       "source": "Fox31",
       "pub_date": "2026-11-28T21:05:23+00:00",
-      "age_hours": 22.93507731027778,
+      "age_hours": 29.399628635,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Mortgage rates have put Colorado\u2019s homebuyers and sellers on the side lines",
       "link": "https://www.cpr.org/2026/11/28/colorado-home-sales-down-high-mortgage-rates/",
       "source": "CPR",
       "pub_date": "2026-11-28T20:00:00+00:00",
-      "age_hours": 24.024570185833333,
+      "age_hours": 30.488953514166667,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -45,61 +45,43 @@
       "link": "https://denverite.com/2026/11/27/watercourse-foods-closing-denver/",
       "source": "Denverite",
       "pub_date": "2026-11-27T22:54:27+00:00",
-      "age_hours": 45.11704312333333,
+      "age_hours": 51.58141159944444,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Couple picks up restaurant tab for hundreds of families celebrating Thanksgiving in Texas",
       "link": "https://www.9news.com/article/news/nation-world/texas-couple-picks-up-tab-hundreds-of-families-thanksgiving/507-b9b8eafd-0644-436f-ac28-2edaaf4cba23",
       "source": "9News",
       "pub_date": "2026-11-27T21:54:39+00:00",
-      "age_hours": 46.11377390916667,
+      "age_hours": 52.57818787388889,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Thousands of speeding ticket refunds issued after Pueblo construction zone error discovered",
       "link": "https://kdvr.com/news/local/thousands-of-speeding-ticket-refunds-issued-after-pueblo-construction-zone-error-discovered/",
       "source": "Fox31",
       "pub_date": "2026-11-27T21:26:19+00:00",
-      "age_hours": 46.586188565,
+      "age_hours": 53.050739892500005,
       "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Medina Alert issued after pedestrian killed in broad daylight hit-and-run",
-      "link": "https://kdvr.com/news/local/1-seriously-injured-after-broad-daylight-hit-and-run-in-denver/",
-      "source": "Fox31",
-      "pub_date": "2026-11-27T20:57:17+00:00",
-      "age_hours": 47.07007737111111,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Denver firefighters respond to 2 Thanksgiving Day fires in Montbello",
-      "link": "https://kdvr.com/news/local/denver-firefighters-respond-to-2-thanksgiving-day-fires-in-montbello/",
-      "source": "Fox31",
-      "pub_date": "2026-11-27T20:51:25+00:00",
-      "age_hours": 47.16785518583333,
-      "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Pizza Hut cofounder Dan Carney dies, nearly 7 decades after first launching the business",
       "link": "https://www.9news.com/article/news/nation-world/pizza-hut-cofounder-dan-carney-dies/507-df5651f2-81c8-41ea-8c97-b123775759f4",
       "source": "9News",
       "pub_date": "2026-11-27T20:17:18+00:00",
-      "age_hours": 47.73627395222222,
+      "age_hours": 54.20068792166667,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Denver airport expecting extra busy weekend and increased passenger traffic to end month",
       "link": "https://www.9news.com/article/travel/denver-international-airport/dia-expecting-busy-weekend-increased-traffic-to-end-month/73-d611429e-1e7f-40dc-9f2f-78dab1b2b51c",
       "source": "9News",
       "pub_date": "2026-11-27T18:17:08+00:00",
-      "age_hours": 49.739051760555554,
+      "age_hours": 56.20346574027778,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -108,7 +90,7 @@
       "link": "https://www.9news.com/article/news/nation-world/black-friday-2026/507-e6564dab-8fdd-4da9-a6fd-b31b37c0b780",
       "source": "9News",
       "pub_date": "2026-11-27T16:07:16+00:00",
-      "age_hours": 51.903496231666665,
+      "age_hours": 58.367910224999996,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -117,7 +99,7 @@
       "link": "https://www.coloradopolitics.com/2026/11/27/celebrating-home-tours-50th-year-nonprofit-register/",
       "source": "CO Politics",
       "pub_date": "2026-11-27T16:00:00+00:00",
-      "age_hours": 52.025030602499996,
+      "age_hours": 58.48953061861111,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -126,7 +108,7 @@
       "link": "https://coloradosun.com/2026/11/27/black-friday-retail-ai-sales-saturday/",
       "source": "Colorado Sun",
       "pub_date": "2026-11-27T11:00:00+00:00",
-      "age_hours": 57.02442188305555,
+      "age_hours": 63.48887057805556,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -135,7 +117,7 @@
       "link": "https://denverite.com/2026/11/27/denverite-gift-guide-2026/",
       "source": "Denverite",
       "pub_date": "2026-11-27T11:00:00+00:00",
-      "age_hours": 57.024543171944444,
+      "age_hours": 63.48891167055556,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -144,7 +126,7 @@
       "link": "https://coloradosun.com/2026/11/27/diana-degette-reflects-on-loss-legacy/",
       "source": "Colorado Sun",
       "pub_date": "2026-11-27T10:15:00+00:00",
-      "age_hours": 57.774422415000004,
+      "age_hours": 64.23887119388888,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -153,7 +135,7 @@
       "link": "https://www.westword.com/arts-culture/things-to-do-on-small-business-saturday-around-denver-40964917/",
       "source": "Westword",
       "pub_date": "2026-11-27T07:45:00-07:00",
-      "age_hours": 53.2748754275,
+      "age_hours": 59.73941240305555,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -162,16 +144,16 @@
       "link": "https://kdvr.com/news/local/new-fund-targets-housing-barrier-for-transplant-patients/",
       "source": "Fox31",
       "pub_date": "2026-11-26T21:49:57+00:00",
-      "age_hours": 70.19229967999999,
+      "age_hours": 76.65685096166668,
       "breaking": false,
-      "time_ago": "2 days ago"
+      "time_ago": "3 days ago"
     },
     {
       "title": "A Chinese restaurant owner was feeding homeless people. Then the customers joined in",
       "link": "https://denverite.com/2026/11/26/jade-cafe-denver-pay-it-forward/",
       "source": "Denverite",
       "pub_date": "2026-11-26T11:05:00+00:00",
-      "age_hours": 80.94120985833332,
+      "age_hours": 87.40557836388889,
       "breaking": false,
       "time_ago": "3 days ago"
     },
@@ -180,9 +162,27 @@
       "link": "https://denverite.com/2026/11/26/denver-eating-out-costs-trends/",
       "source": "Denverite",
       "pub_date": "2026-11-26T11:00:00+00:00",
-      "age_hours": 81.02454319583333,
+      "age_hours": 87.48891170305555,
       "breaking": false,
       "time_ago": "3 days ago"
+    },
+    {
+      "title": "Two Denver-based social enterprises hope customers shop with them for Small Business Saturday",
+      "link": "https://www.denver7.com/news/front-range/denver/two-denver-based-social-enterprises-hope-customers-shop-with-them-for-small-business-saturday",
+      "source": "Denver7",
+      "pub_date": "2026-11-25T22:06:10+00:00",
+      "age_hours": 100.38642347694444,
+      "breaking": false,
+      "time_ago": "4 days ago"
+    },
+    {
+      "title": "Colorado\u2019s Advanced Industries Accelerator program doles dozens of grants",
+      "link": "https://bizwest.com/2026/11/25/colorados-advanced-industries-accelerator-program-doles-dozens-of-grants/",
+      "source": "BizWest",
+      "pub_date": "2026-11-25T21:32:09+00:00",
+      "age_hours": 100.95272160305556,
+      "breaking": false,
+      "time_ago": "4 days ago"
     }
   ]
 }
