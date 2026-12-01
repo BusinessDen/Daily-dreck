@@ -1,188 +1,188 @@
 {
   "fetched_date": "2026-12-01",
-  "fetched_at": "2026-12-01 04:28:32",
+  "fetched_at": "2026-12-01 23:31:17",
   "article_count": 20,
-  "breaking_count": 6,
+  "breaking_count": 12,
   "articles": [
-    {
-      "title": "Denver International Airport digitizing 37,000-piece archive of its history",
-      "link": "https://www.9news.com/article/news/history/denver-international-airport-digitizing-archive-history/73-b479e3d1-10c3-4c44-9b7f-49347d5233a8",
-      "source": "9News",
-      "pub_date": "2026-12-01T01:45:08+00:00",
-      "age_hours": 2.7196923436111113,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
-    },
-    {
-      "title": "Denver set to designate former Park Hill Golf Course as a park, but what about the dirt lot and small triangle field becoming parks too?",
-      "link": "https://www.9news.com/article/news/local/denver-park-hill-golf-course-parks/73-4adb2957-7423-4f49-bef1-f508d28979d7",
-      "source": "9News",
-      "pub_date": "2026-12-01T01:38:38+00:00",
-      "age_hours": 2.8280257341666664,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
-    },
-    {
-      "title": "Best Buy puts 4K UHD discs back on some store shelves",
-      "link": "https://www.9news.com/article/news/nation-world/best-buy-4k-uhd-discs-back-on-shelves/507-fbf273da-62f8-4456-8021-e6ca207fd482",
-      "source": "9News",
-      "pub_date": "2026-12-01T01:35:22+00:00",
-      "age_hours": 2.882470236111111,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
-    },
     {
       "title": "Colorado community honors 3 friends killed in McDonald's shooting",
       "link": "https://www.9news.com/article/news/local/colorado-news/colorado-community-honors-3-friends-killed-mcdonalds-shooting/73-a45f3e36-ffd9-4927-9e12-5ca365b44ca0",
       "source": "9News",
-      "pub_date": "2026-12-01T01:07:23+00:00",
-      "age_hours": 3.34885914,
+      "pub_date": "2026-12-01T23:13:15+00:00",
+      "age_hours": 0.2962014522222222,
+      "breaking": true,
+      "time_ago": "17 min ago"
+    },
+    {
+      "title": "Suspect in Cortez McDonald\u2019s shooting was found dead in southwestern Colorado lake",
+      "link": "https://coloradosun.com/2026/12/01/suspect-cortez-mcdonalds-shooting/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-01T22:56:46+00:00",
+      "age_hours": 0.5706007997222222,
+      "breaking": true,
+      "time_ago": "34 min ago"
+    },
+    {
+      "title": "GlobalAI buys Windsor land for $62M as Broe ends data-center opposition",
+      "link": "https://bizwest.com/2026/12/01/globalai-buys-windsor-land-for-62m-as-broe-ends-data-center-opposition/",
+      "source": "BizWest",
+      "pub_date": "2026-12-01T22:28:21+00:00",
+      "age_hours": 1.0438755872222223,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Bird spotted at Denver park over 6K miles away from normal home",
+      "link": "https://kdvr.com/news/local/bird-spotted-at-denver-park-over-6k-miles-away-from-normal-home/",
+      "source": "Fox31",
+      "pub_date": "2026-12-01T22:18:17+00:00",
+      "age_hours": 1.212554517777778,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy",
+      "link": "https://www.9news.com/article/news/nation-world/nvidia-jensen-huang-questioning-capitol-hill/507-a90be86e-1d82-4b37-bcb4-4ac8ddfd3bc3",
+      "source": "9News",
+      "pub_date": "2026-12-01T21:28:57+00:00",
+      "age_hours": 2.034534871388889,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "CREW Denver Recognizes 2026 Women of Influence Award Winners",
+      "link": "https://milehighcre.com/crew-denver-recognizes-2026-women-of-influence-award-winners/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-01T20:55:31+00:00",
+      "age_hours": 2.5913718002777775,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Moe\u2019s Bagels buys space for commissary kitchen, Audrey Jane\u2019s pizzeria",
+      "link": "https://bizwest.com/2026/12/01/moes-bagels-buys-space-for-commissary-kitchen-audrey-janes-pizzeria/",
+      "source": "BizWest",
+      "pub_date": "2026-12-01T20:40:07+00:00",
+      "age_hours": 2.8477644941666664,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "RiNo neighborhood launches expanded Clean Team Ambassador program",
+      "link": "https://kdvr.com/news/local/rino-neighborhood-launches-expanded-clean-team-ambassador-program/",
+      "source": "Fox31",
+      "pub_date": "2026-12-01T20:11:41+00:00",
+      "age_hours": 3.3225546133333332,
       "breaking": true,
       "time_ago": "3 hrs ago"
     },
     {
-      "title": "Amendment 87 lawsuit is latest front in Colorado\u2019s tax wars",
-      "link": "https://www.coloradopolitics.com/2026/11/30/amendment-87-lawsuit-is-the-latest-chapter-in-colorado-tax-wars/",
-      "source": "CO Politics",
-      "pub_date": "2026-11-30T23:02:55+00:00",
-      "age_hours": 5.423534323611111,
+      "title": "Ski Time Square Launches Sales in Steamboat",
+      "link": "https://milehighcre.com/ski-time-square-launches-sales-in-steamboat/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-01T19:46:07+00:00",
+      "age_hours": 3.748038491388889,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "What to know about Starbucks' new holiday drinks arriving Tuesday, along with return of viral cup",
+      "link": "https://www.9news.com/article/news/nation-world/starbucks-new-holiday-drinks-snowcap-marshmallow-collection-bearista-glass-cold-cup/507-c4abd044-4bef-47b6-ac84-97d089e3fd07",
+      "source": "9News",
+      "pub_date": "2026-12-01T18:49:05+00:00",
+      "age_hours": 4.698979405,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Colorado Lottery awards $240K to winners in Thanksgiving week jackpot spree",
+      "link": "https://www.9news.com/article/news/lottery/colorado-lottery-winners-thanksgiving-week-jackpots/73-741d0fb0-1451-4fb0-9817-91fe5addb394",
+      "source": "9News",
+      "pub_date": "2026-12-01T18:21:04+00:00",
+      "age_hours": 5.165923904444445,
       "breaking": true,
       "time_ago": "5 hrs ago"
     },
     {
-      "title": "Denver\u2019s economic development director leaves for a big construction job",
-      "link": "https://denverite.com/2026/11/30/adeeb-khan-denver-new-job/",
+      "title": "This chef was tired of downtown Denver. Now he\u2019s back",
+      "link": "https://denverite.com/2026/12/01/troy-guard-tag-restaurant-group-new-restaurants/",
       "source": "Denverite",
-      "pub_date": "2026-11-30T23:00:23+00:00",
-      "age_hours": 5.465486636944445,
+      "pub_date": "2026-12-01T17:44:39+00:00",
+      "age_hours": 5.7726777858333325,
       "breaking": true,
       "time_ago": "5 hrs ago"
     },
     {
-      "title": "British-style pub nears opening in Loveland",
-      "link": "https://bizwest.com/2026/11/30/british-style-pub-nears-opening-in-loveland/",
-      "source": "BizWest",
-      "pub_date": "2026-11-30T22:04:18+00:00",
-      "age_hours": 6.399826754722222,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Denver vegan restaurant closes after 28 years",
-      "link": "https://kdvr.com/news/local/denver-vegan-restaurant-watercourse-foods-closes/",
-      "source": "Fox31",
-      "pub_date": "2026-11-30T21:42:05+00:00",
-      "age_hours": 6.770697371388889,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "TPC Colorado named best host by pro golf tour",
-      "link": "https://bizwest.com/2026/11/30/tpc-colorado-named-best-host-by-pro-golf-tour/",
-      "source": "BizWest",
-      "pub_date": "2026-11-30T21:33:22+00:00",
-      "age_hours": 6.915382913333333,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Boulder County set to appoint new administrator",
-      "link": "https://bizwest.com/2026/11/30/boulder-county-set-to-appoint-new-administrator/",
-      "source": "BizWest",
-      "pub_date": "2026-11-30T21:31:13+00:00",
-      "age_hours": 6.951216291944444,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Jared Polis battled cities over housing. Phil Weiser says he\u2019ll make peace",
-      "link": "https://denverite.com/2026/11/30/phil-weiser-jared-polis-housing-policy/",
-      "source": "Denverite",
-      "pub_date": "2026-11-30T21:28:41+00:00",
-      "age_hours": 6.993819990833333,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Colorado selected for IBM Impact Accelerator",
-      "link": "https://bizwest.com/2026/11/30/colorado-selected-for-ibm-impact-accelerator/",
-      "source": "BizWest",
-      "pub_date": "2026-11-30T21:28:26+00:00",
-      "age_hours": 6.997605209722223,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "BizWest cybersecurity event postponed",
-      "link": "https://bizwest.com/2026/11/30/bizwest-cybersecurity-event-postponed/",
-      "source": "BizWest",
-      "pub_date": "2026-11-30T21:24:52+00:00",
-      "age_hours": 7.057049682222222,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Colorado bankruptcies hold steady in October",
-      "link": "https://bizwest.com/2026/11/30/colorado-bankruptcies-hold-steady-in-october/",
-      "source": "BizWest",
-      "pub_date": "2026-11-30T21:19:32+00:00",
-      "age_hours": 7.1459385775,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "43-Unit Permanent Supportive Housing Community Opening in Aurora",
-      "link": "https://milehighcre.com/43-unit-permanent-supportive-housing-community-opening-in-aurora/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-11-30T20:32:33+00:00",
-      "age_hours": 7.929260942222223,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Anthropic postpones releasing new AI models amid safety and security concerns",
-      "link": "https://www.9news.com/article/news/nation-world/anthropic-postpones-releasing-new-ai-models-safety-security-concerns/507-d32f8340-f156-4788-8ffc-5ee9925c4055",
+      "title": "Whiskey enthusiasts to camp out for rare bottle in Denver",
+      "link": "https://www.9news.com/article/life/style/colorado-guide/stranahans-snowflake-whiskey-release-2026/73-44f12a76-40f6-4ffb-9734-2b36300ac7a7",
       "source": "9News",
-      "pub_date": "2026-11-30T19:51:41+00:00",
-      "age_hours": 8.610525889166667,
+      "pub_date": "2026-12-01T16:26:19+00:00",
+      "age_hours": 7.0784239638888895,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Listen: Extraordinarily rare \u2018little bunting\u2019 spotted in Wash Park, 8,000 miles from home",
+      "link": "https://www.cpr.org/2026/12/01/little-bunting-bird-wash-park-denver/",
+      "source": "CPR",
+      "pub_date": "2026-12-01T16:15:46+00:00",
+      "age_hours": 7.254127861666667,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Koelbel and Company Earns Multiple Industry Honors",
+      "link": "https://milehighcre.com/koelbel-and-company-earns-multiple-industry-honors/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-01T15:45:55+00:00",
+      "age_hours": 7.751371856666667,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Ice Dam Prevention: Protecting Your Building This Winter",
+      "link": "https://milehighcre.com/ice-dam-prevention-protecting-your-building-this-winter/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-01T15:17:34+00:00",
+      "age_hours": 8.223871866666666,
       "breaking": false,
       "time_ago": "8 hrs ago"
     },
     {
-      "title": "Broncos Seek Rezoning Approval to Build 400-Foot Stadium at Burnham Yard",
-      "link": "https://milehighcre.com/broncos-seek-rezoning-approval-to-build-400-foot-stadium-at-burnham-yard/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-11-30T19:32:35+00:00",
-      "age_hours": 8.928705666111112,
+      "title": "Liaison Technology Group acquires Dunham Electrical Edge",
+      "link": "https://bizwest.com/2026/12/01/liaison-technology-group-acquires-dunham-electrical-edge/",
+      "source": "BizWest",
+      "pub_date": "2026-12-01T15:12:06+00:00",
+      "age_hours": 8.314708948333333,
       "breaking": false,
       "time_ago": "8 hrs ago"
     },
     {
-      "title": "'Gategate': Judge blocks Bow Mar from building gates ahead of injunction hearing",
-      "link": "https://www.9news.com/article/news/local/bow-mar-gate-temporary-block/73-c1d4e353-8de6-4de1-8a00-df801442ab98",
+      "title": "What is that robot roaming the aisles at King Soopers?",
+      "link": "https://www.9news.com/article/life/style/colorado-guide/tally-king-soopers-robots-aisles-workers/73-a7023b1a-750f-407d-933c-82a674d2c30b",
       "source": "9News",
-      "pub_date": "2026-11-30T19:18:36+00:00",
-      "age_hours": 9.16191478388889,
+      "pub_date": "2026-12-01T15:11:23+00:00",
+      "age_hours": 8.327312901388888,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "8 hrs ago"
     },
     {
-      "title": "Impact study says Broncos' stadium project would add nearly $15B to local economy over 30-year period",
-      "link": "https://www.9news.com/article/sports/nfl/denver-broncos/impact-study-denver-stadium-project/73-d3e59793-0ba6-4e36-8fb4-c757489dcd5c",
+      "title": "Colorado bird watchers spot little bunting 6,000 miles away from its usual home",
+      "link": "https://www.9news.com/article/life/style/colorado-guide/little-bunting-rare-bird-spotted-watchers-colorado/73-10717cff-41c8-4ca9-bee4-d2b9f41a0cb2",
       "source": "9News",
-      "pub_date": "2026-11-30T19:15:27+00:00",
-      "age_hours": 9.2144148225,
+      "pub_date": "2026-12-01T14:56:28+00:00",
+      "age_hours": 8.575924047500001,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "8 hrs ago"
     },
     {
-      "title": "Gas prices drop to $3.00 per gallon in Denver: AAA",
-      "link": "https://kdvr.com/news/local/gas-prices-drop-to-3-dollars-per-gallon-in-denver-aaa/",
+      "title": "Thornton seeing low prices at the pumps",
+      "link": "https://kdvr.com/news/local/thornton-seeing-low-prices-at-the-pumps/",
       "source": "Fox31",
-      "pub_date": "2026-11-30T19:01:25+00:00",
-      "age_hours": 9.448475290555555,
+      "pub_date": "2026-12-01T14:50:03+00:00",
+      "age_hours": 8.683110211388888,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "8 hrs ago"
     }
   ]
 }
