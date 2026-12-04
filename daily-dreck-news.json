@@ -1,188 +1,188 @@
 {
   "fetched_date": "2026-12-04",
-  "fetched_at": "2026-12-04 10:32:00",
+  "fetched_at": "2026-12-04 19:37:47",
   "article_count": 20,
-  "breaking_count": 1,
+  "breaking_count": 8,
   "articles": [
     {
-      "title": "Aurora prep sports scoreboard, 12.3.26",
-      "link": "https://sentinelcolorado.com/sports/preps/prep-scoreboard/aurora-prep-sports-scoreboard-12-3-26/",
+      "title": "University of Colorado Boulder hit with HUD housing discrimination inquiry",
+      "link": "https://sentinelcolorado.com/metro/university-of-colorado-boulder-hit-with-hud-housing-discrimination-inquiry/",
       "source": "Sentinel",
-      "pub_date": "2026-12-04T06:00:37+00:00",
-      "age_hours": 4.518681133055556,
+      "pub_date": "2026-12-04T19:33:25+00:00",
+      "age_hours": 0.06865734944444445,
+      "breaking": true,
+      "time_ago": "4 min ago"
+    },
+    {
+      "title": "King Charles III and tech leaders unveil principles to head off \u2018existential risks\u2019 of AI",
+      "link": "https://sentinelcolorado.com/uncategorized/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-04T19:06:07+00:00",
+      "age_hours": 0.5236575238888889,
+      "breaking": true,
+      "time_ago": "31 min ago"
+    },
+    {
+      "title": "Fast food restaurants are getting festive for the holidays: See what some are offering",
+      "link": "https://www.9news.com/article/news/nation-world/fast-food-restaurants-festive-for-the-holidays-meal-lineup/507-84f46b3d-10dc-4283-8a60-d0f9bb8cf3f8",
+      "source": "9News",
+      "pub_date": "2026-12-04T18:57:11+00:00",
+      "age_hours": 0.6722018925000001,
+      "breaking": true,
+      "time_ago": "40 min ago"
+    },
+    {
+      "title": "CSP, DPD investigating reported hit-and-run turned shooting",
+      "link": "https://kdvr.com/news/local/csp-dpd-investigating-reported-hit-and-run-turned-shooting/",
+      "source": "Fox31",
+      "pub_date": "2026-12-04T18:29:39+00:00",
+      "age_hours": 1.1312204497222222,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.",
+      "link": "https://www.9news.com/article/news/nation-world/artex-hacker-tool-global-chaos/507-54120d41-bbec-4fa7-b94e-015b6493713e",
+      "source": "9News",
+      "pub_date": "2026-12-04T18:25:22+00:00",
+      "age_hours": 1.202479723888889,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Forrest Frank announces 'Jesus Generation Tour' concert stop at Colorado stadium",
+      "link": "https://www.9news.com/article/entertainment/music/colorado-music/forrest-frank-jesus-generation-tour-concert-stop-colorado/73-b1fc5ad9-3e05-4f78-98df-4b1e2527940f",
+      "source": "9News",
+      "pub_date": "2026-12-04T16:26:25+00:00",
+      "age_hours": 3.1849797427777777,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Denver DMV offices close to the public on Fridays under new schedule",
+      "link": "https://kdvr.com/news/local/denver-dmv-offices-close-to-the-public-on-fridays-under-new-schedule/",
+      "source": "Fox31",
+      "pub_date": "2026-12-04T14:41:46+00:00",
+      "age_hours": 4.929276048055556,
       "breaking": true,
       "time_ago": "4 hrs ago"
     },
     {
-      "title": "Drone delivery service coming to Aurora Walmart stores next year",
-      "link": "https://sentinelcolorado.com/metro/around-aurora/drone-delivery-service-coming-to-aurora-walmart-stores-next-year/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-04T04:21:15+00:00",
-      "age_hours": 6.174792515277778,
+      "title": "PanTheryx to develop nutrition products, research center in Mexico",
+      "link": "https://bizwest.com/2026/12/04/pantheryx-to-develop-nutrition-products-research-center-in-mexico/",
+      "source": "BizWest",
+      "pub_date": "2026-12-04T14:22:48+00:00",
+      "age_hours": 5.244699435555556,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Thrift your gifts: How to save money shopping secondhand this holiday season",
+      "link": "https://www.denver7.com/dont-waste-your-money/thrift-your-gifts-how-to-save-money-shopping-secondhand-this-holiday-season",
+      "source": "Denver7",
+      "pub_date": "2026-12-04T11:46:14+00:00",
+      "age_hours": 7.854812663611111,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Denver porch pirate caught on camera using child to carry package",
       "link": "https://kdvr.com/news/local/denver-porch-pirate-caught-on-camera-using-child-to-carry-package/",
       "source": "Fox31",
       "pub_date": "2026-12-04T03:33:32+00:00",
-      "age_hours": 6.969853349444445,
+      "age_hours": 16.066498294722223,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "Denver may allow parking enforcers to mail parking tickets instead of placing them on cars",
       "link": "https://www.9news.com/article/news/local/local-politics/denver-parking-enforcers-mail-tickets-instead/73-a5ccbcbb-5074-4abb-8581-b68cf16fa01c",
       "source": "9News",
       "pub_date": "2026-12-04T02:17:52+00:00",
-      "age_hours": 8.230777184722223,
+      "age_hours": 17.32747981361111,
       "breaking": false,
-      "time_ago": "8 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "DoorDash says AI-powered cyberattack accessed some user information",
       "link": "https://www.9news.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
       "source": "9News",
       "pub_date": "2026-12-04T01:53:53+00:00",
-      "age_hours": 8.630499447777778,
+      "age_hours": 17.727202070833332,
       "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Kindbody to shutter Denver fertility clinic, shipping embryos to out-of-state storage facility",
-      "link": "https://www.9news.com/article/money/consumer/steve-on-your-side/kindbody-shutter-denver-fertility-clinic-shipping-embryos-california/73-2269faff-0acc-4b55-838a-0be14ff39f30",
-      "source": "9News",
-      "pub_date": "2026-12-03T23:39:25+00:00",
-      "age_hours": 10.871610609722223,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Hackers have a new AI tool called ARTEX that turns one person into an army of hackers. It's causing global chaos.",
-      "link": "https://www.9news.com/article/news/nation-world/artex-hacker-tool-global-chaos/507-54120d41-bbec-4fa7-b94e-015b6493713e",
-      "source": "9News",
-      "pub_date": "2026-12-03T23:17:58+00:00",
-      "age_hours": 11.229110656666668,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Aurora police discuss new team to target organized retail theft",
       "link": "https://kdvr.com/news/local/aurora-police-discuss-new-team-to-target-organized-retail-theft/",
       "source": "Fox31",
       "pub_date": "2026-12-03T23:01:22+00:00",
-      "age_hours": 11.505964518333332,
+      "age_hours": 20.602609458055554,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "Trump administration opens civil rights probe into Colorado Democrats\u2019 internship program for Muslim, MENASA applicants",
       "link": "https://coloradosun.com/2026/12/03/donald-trump-civil-rights-probe-colorado-legislature/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-03T22:46:06+00:00",
-      "age_hours": 11.760087508888889,
+      "age_hours": 20.85675161722222,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "myColorado digital ID app restored 2 weeks after cyberattack",
       "link": "https://coloradosun.com/2026/12/03/mycolorado-digital-id-cyberattack-hack/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-03T22:44:23+00:00",
-      "age_hours": 11.788699128888888,
+      "age_hours": 20.885363229166668,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "Colorado unveils plan to unify workforce development, higher ed",
       "link": "https://www.coloradopolitics.com/2026/12/03/state-unveils-plan-to-unify-workforce-development-higher-ed-agencies/",
       "source": "CO Politics",
       "pub_date": "2026-12-03T22:26:44+00:00",
-      "age_hours": 12.083380860833334,
+      "age_hours": 21.179982059166665,
       "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "SENTINEL MUSE: Holiday Blade Runner \u2014 Santa arriving by chopper this weekend",
-      "link": "https://sentinelcolorado.com/metro/sentinel-muse-holiday-blade-runner-santa-arriving-by-chopper-this-weekend/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-03T22:05:39+00:00",
-      "age_hours": 12.43479269388889,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "Weld leads Colorado\u2019s largest counties in GDP growth",
       "link": "https://bizwest.com/2026/12/03/weld-leads-colorados-largest-counties-in-gdp-growth/",
       "source": "BizWest",
       "pub_date": "2026-12-03T21:54:11+00:00",
-      "age_hours": 12.624905339444444,
+      "age_hours": 21.721644274166668,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "Loveland council to study data-center power, water issues",
       "link": "https://bizwest.com/2026/12/03/loveland-council-to-study-data-center-power-water-issues/",
       "source": "BizWest",
       "pub_date": "2026-12-03T21:45:06+00:00",
-      "age_hours": 12.776294644444445,
+      "age_hours": 21.873033191388892,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "Atom Computing more than doubling Boulder footprint",
       "link": "https://bizwest.com/2026/12/03/atom-computing-more-than-doubling-boulder-footprint/",
       "source": "BizWest",
       "pub_date": "2026-12-03T21:31:50+00:00",
-      "age_hours": 12.997405788055556,
+      "age_hours": 22.094144331111114,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Deadline nears for Economic Forecast discount tickets",
       "link": "https://bizwest.com/2026/12/03/deadline-nears-for-economic-forecast-discount-tickets/",
       "source": "BizWest",
       "pub_date": "2026-12-03T21:28:48+00:00",
-      "age_hours": 13.047961381666667,
+      "age_hours": 22.14469991111111,
       "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Greeley seeks artists for downtown Civic Campus public art project",
-      "link": "https://bizwest.com/2026/12/03/greeley-seeks-artists-for-downtown-civic-campus-public-art-project/",
-      "source": "BizWest",
-      "pub_date": "2026-12-03T21:25:44+00:00",
-      "age_hours": 13.099072527499999,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Girls Volleyball: 2026 All-Colorado League teams",
-      "link": "https://sentinelcolorado.com/sports/preps/girls-volleyball/girls-volleyball-2026-all-colorado-league-teams/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-03T20:59:45+00:00",
-      "age_hours": 13.533126363611112,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "20-Acre Skydance Site Sells for 396-Unit Multifamily Development",
-      "link": "https://milehighcre.com/20-acre-skydance-site-sells-for-396-unit-multifamily-development/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-12-03T20:45:07+00:00",
-      "age_hours": 13.7763732825,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Rising measles cases spark infection and vaccination concerns among Colorado parents",
-      "link": "https://sentinelcolorado.com/a-town-magazine/wellness/rising-measles-cases-spark-infection-and-vaccination-concerns-among-colorado-parents/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-03T20:14:41+00:00",
-      "age_hours": 14.28423775388889,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "22 hrs ago"
     }
   ]
 }
