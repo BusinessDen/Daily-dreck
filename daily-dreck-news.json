@@ -1,114 +1,105 @@
 {
-  "fetched_date": "2026-12-06",
-  "fetched_at": "2026-12-06 18:39:39",
+  "fetched_date": "2026-12-07",
+  "fetched_at": "2026-12-07 01:01:10",
   "article_count": 20,
-  "breaking_count": 3,
+  "breaking_count": 0,
   "articles": [
     {
       "title": "Ursa Major taking off like a rocket",
       "link": "https://bizwest.com/2026/12/06/ursa-major-taking-off-like-a-rocket/",
       "source": "BizWest",
       "pub_date": "2026-12-06T16:47:07+00:00",
-      "age_hours": 1.8712133280555556,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 8.229309461944444,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
       "link": "https://sentinelcolorado.com/nation-world/nation/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/",
       "source": "Sentinel",
       "pub_date": "2026-12-06T14:35:01+00:00",
-      "age_hours": 4.073814891111112,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 10.431844034166668,
+      "breaking": false,
+      "time_ago": "10 hrs ago"
     },
     {
       "title": "Amendment 87 likely to cost Colorado 42,000 jobs over 10 years",
       "link": "https://www.coloradopolitics.com/2026/12/06/amendment-87-likely-to-cost-colorado-42000-jobs-over-10-years/",
       "source": "CO Politics",
       "pub_date": "2026-12-06T14:00:00+00:00",
-      "age_hours": 4.657405184166667,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 11.015337872777778,
+      "breaking": false,
+      "time_ago": "11 hrs ago"
     },
     {
       "title": "Colorado bans fun, Wyoming collects the check | Jon Caldara",
       "link": "https://www.coloradopolitics.com/2026/12/06/colorado-bans-fun-wyoming-collects-the-check-jon-caldara/",
       "source": "CO Politics",
       "pub_date": "2026-12-06T12:00:00+00:00",
-      "age_hours": 6.657405202222222,
+      "age_hours": 13.015337894166665,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "Unequal justice: How Jared Polis bypassed his own secret process to release Tina Peters early",
       "link": "https://coloradosun.com/2026/12/06/jared-polis-tina-peters-clemency-unequal-justice/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-06T11:00:00+00:00",
-      "age_hours": 7.656888806388889,
+      "age_hours": 14.014935898888888,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "14 hrs ago"
     },
     {
       "title": "Saturday snow causes headaches for drivers on I-70 west of Denver",
       "link": "https://kdvr.com/news/local/saturday-snow-causes-headaches-for-drivers-on-i-70-west-of-denver/",
       "source": "Fox31",
       "pub_date": "2026-12-06T03:17:18+00:00",
-      "age_hours": 15.368865228055554,
+      "age_hours": 21.726893106944445,
       "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Denver recommits transportation funding to safer streets after concerns over spending",
-      "link": "https://www.9news.com/article/news/community/transportation/denver-colorado-transportation-funding-bicycles/73-2f0196b6-c60f-4c0d-8917-0b7438339166",
-      "source": "9News",
-      "pub_date": "2026-12-06T02:52:44+00:00",
-      "age_hours": 15.778145344444443,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "Waymo temporarily pauses services in Denver due to weather",
       "link": "https://kdvr.com/news/local/waymo-temporarily-pauses-services-in-denver-due-to-weather/",
       "source": "Fox31",
       "pub_date": "2026-12-05T23:02:37+00:00",
-      "age_hours": 19.613587484166665,
+      "age_hours": 25.971615488888887,
       "breaking": false,
-      "time_ago": "19 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Mile High Drone Show canceled due to weather",
       "link": "https://kdvr.com/news/local/mile-high-drone-show-canceled-due-to-weather/",
       "source": "Fox31",
       "pub_date": "2026-12-05T21:48:17+00:00",
-      "age_hours": 20.852476406666668,
+      "age_hours": 27.210504335,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Hungenberg: The gift of giving back starts with community",
       "link": "https://bizwest.com/2026/12/05/hungenberg-the-gift-of-giving-back-starts-with-community/",
       "source": "BizWest",
       "pub_date": "2026-12-05T20:33:05+00:00",
-      "age_hours": 22.105102550555554,
+      "age_hours": 28.46319889222222,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Nonprofit Spotlight: Cultivate",
       "link": "https://bizwest.com/2026/12/05/nonprofit-spotlight-cultivate/",
       "source": "BizWest",
       "pub_date": "2026-12-05T20:17:10+00:00",
-      "age_hours": 22.37038035,
+      "age_hours": 28.72847670277778,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "What\u2019s Working: How a special tax district hopes to rebuild business trust in RiNo this holiday",
       "link": "https://coloradosun.com/2026/12/05/rino-business-district-holidays-tax-district-mill-levy/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-05T11:00:00+00:00",
-      "age_hours": 31.656888900277778,
+      "age_hours": 38.01493602972222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -117,16 +108,7 @@
       "link": "https://www.westword.com/food-drink/denver-restaurant-openings-closings-orejano-closed-40970695/",
       "source": "Westword",
       "pub_date": "2026-12-05T07:00:00-07:00",
-      "age_hours": 28.657283821944443,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Denver said it would fine Veo $150 for each sidewalk rider and illegally parked scooter. It issued just one fine",
-      "link": "https://www.9news.com/article/news/local/local-politics/denver-fine-veo-sidewalk-riding/73-bb72756f-db99-44f0-8cc3-c4e91b5d2f32",
-      "source": "9News",
-      "pub_date": "2026-12-05T01:56:49+00:00",
-      "age_hours": 40.71008985444444,
+      "age_hours": 35.01529462333333,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -135,16 +117,7 @@
       "link": "https://bizwest.com/2026/12/04/football-coach-mora-seek-millions-in-damages-from-csu/",
       "source": "BizWest",
       "pub_date": "2026-12-05T01:46:51+00:00",
-      "age_hours": 40.875658144166664,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Denver investor buys downtown office buildings at steep discounts, bets cheap rent will fill them",
-      "link": "https://www.9news.com/article/money/markets/real-estate/denver-investor-downtown-office-buildings-steep-discounts-cheap-rent/73-a2bce090-6585-49d2-b6e7-9eeab6ca7ecc",
-      "source": "9News",
-      "pub_date": "2026-12-05T01:40:41+00:00",
-      "age_hours": 40.9789787775,
+      "age_hours": 47.23375450638889,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -153,25 +126,7 @@
       "link": "https://kdvr.com/news/local/park-hill-neighbors-raise-questions-over-possible-opioid-addiction-treatment-building/",
       "source": "Fox31",
       "pub_date": "2026-12-05T01:08:43+00:00",
-      "age_hours": 41.511920896111114,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Denver synagogue reopens nearly a year after massive Leetsdale fire",
-      "link": "https://www.9news.com/article/news/local/denver-synagogue-open-massive-fire-leetsdale/73-00682db6-0b49-45e6-8deb-9a30c74c902f",
-      "source": "9News",
-      "pub_date": "2026-12-05T00:48:04+00:00",
-      "age_hours": 41.85592323111111,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "DoorDash says AI-powered cyberattack accessed some user information",
-      "link": "https://www.9news.com/article/news/nation-world/doordash-data-breach-hackers-ai/507-d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
-      "source": "9News",
-      "pub_date": "2026-12-05T00:36:55+00:00",
-      "age_hours": 42.04175659194445,
+      "age_hours": 47.86994872305555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -180,9 +135,54 @@
       "link": "https://coloradosun.com/2026/12/04/larry-liston-colorado-senate-resignation/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-04T23:57:37+00:00",
-      "age_hours": 42.696611410833334,
+      "age_hours": 49.05465868694444,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "A judge has dismissed a lawsuit over when Colorado Springs holds its municipal elections",
+      "link": "https://www.cpr.org/2026/12/04/colorado-springs-election-location-lawsuit-dismissed/",
+      "source": "CPR",
+      "pub_date": "2026-12-04T23:32:42+00:00",
+      "age_hours": 49.47004258027778,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "\u2018Hang in there, my friend\u2019: La Loter\u00eda reopens after immigration agents detain chef",
+      "link": "https://denverite.com/2026/12/04/la-loteria-reopens-ice-detains-chef/",
+      "source": "Denverite",
+      "pub_date": "2026-12-04T23:10:33+00:00",
+      "age_hours": 49.839152739444444,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "Broomfield OKs AdventHealth hospital infrastructure plan",
+      "link": "https://bizwest.com/2026/12/04/broomfield-oks-adventhealth-hospital-infrastructure-plan/",
+      "source": "BizWest",
+      "pub_date": "2026-12-04T22:44:23+00:00",
+      "age_hours": 50.27486562388889,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "MJBizCon and Budist crown 2026 MJBowl winners across three cannabis markets",
+      "link": "https://mjbizdaily.com/news/mjbizcon-and-budist-crown-2026-mjbowl-winners-across-three-cannabis-markets/619450/",
+      "source": "MJBizDaily",
+      "pub_date": "2026-12-04T22:26:26+00:00",
+      "age_hours": 50.57604021861111,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "Aims to shift courses to other campuses when Loveland building closes",
+      "link": "https://bizwest.com/2026/12/04/aims-to-shift-courses-to-other-campuses-when-loveland-building-closes/",
+      "source": "BizWest",
+      "pub_date": "2026-12-04T20:45:05+00:00",
+      "age_hours": 52.26319898333333,
+      "breaking": false,
+      "time_ago": "2 days ago"
     }
   ]
 }
