@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-07",
-  "fetched_at": "2026-12-07 11:05:30",
+  "fetched_date": "2026-12-08",
+  "fetched_at": "2026-12-08 01:28:21",
   "article_count": 20,
-  "breaking_count": 3,
+  "breaking_count": 17,
   "articles": [
     {
-      "title": "ICE detained a Colorado homeless outreach worker. He\u2019s a US citizen.",
-      "link": "https://coloradosun.com/2026/12/07/ice-detained-us-citizen-denver/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-07T11:00:00+00:00",
-      "age_hours": 0.08700268444444444,
+      "title": "Denver police release video of deadly downtown shooting involving officer",
+      "link": "https://kdvr.com/news/local/denver-police-release-video-of-deadly-downtown-shooting-involving-officer/",
+      "source": "Fox31",
+      "pub_date": "2026-12-08T01:26:06+00:00",
+      "age_hours": 0.033273564166666665,
       "breaking": true,
-      "time_ago": "5 min ago"
+      "time_ago": "1 min ago"
     },
     {
-      "title": "4 takeaways from our investigation into Colorado\u2019s secretive clemency process that freed Tina Peters",
-      "link": "https://coloradosun.com/2026/12/07/tina-peters-jared-polis-clemency-investigation-key-takeaways/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-07T11:00:00+00:00",
-      "age_hours": 0.08700309277777778,
-      "breaking": true,
-      "time_ago": "5 min ago"
-    },
-    {
-      "title": "Aurora City Council weighs restrictions for future data centers as demand for new facilities continues",
-      "link": "https://www.9news.com/article/news/local/aurora-city-council-weighs-restrictions-for-future-data-centers/73-5d2b2df1-0d49-4e25-a87f-566b161a91f9",
+      "title": "Longtime 9NEWS anchor Ed Sardella dies",
+      "link": "https://www.9news.com/article/life/people/9news-anchor-ed-sardella-dies/73-47d79a95-6f6a-4194-9b99-29efa192dcd7",
       "source": "9News",
-      "pub_date": "2026-12-07T05:18:07+00:00",
-      "age_hours": 5.785240039722222,
+      "pub_date": "2026-12-08T00:33:08+00:00",
+      "age_hours": 0.9158576061111111,
+      "breaking": true,
+      "time_ago": "54 min ago"
+    },
+    {
+      "title": "10th Circuit dismisses suit against Colorado Springs-based SafeSport",
+      "link": "https://www.coloradopolitics.com/2026/12/07/10th-circuit-dismisses-suit-against-colorado-springs-based-safesport/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-08T00:11:13+00:00",
+      "age_hours": 1.2814659216666668,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Thousands of Weld county residents signed an anti-data center petition. Now, they feel betrayed.",
+      "link": "https://www.cpr.org/2026/12/07/anti-data-center-measures-weld-county/",
+      "source": "CPR",
+      "pub_date": "2026-12-08T00:09:55+00:00",
+      "age_hours": 1.3027371475,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Neighborhood Operators Revive Wash Park Restaurant Space",
+      "link": "https://milehighcre.com/neighborhood-operators-revive-wash-park-restaurant-space/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-07T22:51:06+00:00",
+      "age_hours": 2.616142642222222,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Football: Brandon Alconcel steps down after five seasons as head coach at Smoky Hill",
+      "link": "https://sentinelcolorado.com/sports/preps/boys-football/football-brandon-alconcel-steps-down-after-five-seasons-as-head-coach-at-smoky-hill/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-07T21:46:56+00:00",
+      "age_hours": 3.6862139227777777,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Work on Hudson ICE facility remains paused after ruling",
+      "link": "https://bizwest.com/2026/12/07/work-on-hudson-ice-facility-remains-paused-after-ruling/",
+      "source": "BizWest",
+      "pub_date": "2026-12-07T21:35:23+00:00",
+      "age_hours": 3.8777728269444443,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "White House taps $300M from TikTok settlement to pay for Trump\u2019s construction projects in Washington",
+      "link": "https://sentinelcolorado.com/nation-world/nation/white-house-taps-300m-from-tiktok-settlement-to-pay-for-trumps-construction-projects-in-washington/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-07T21:25:22+00:00",
+      "age_hours": 4.045658786111111,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Colorado lawmakers push for new safety rules for Waymo robotaxis, driverless cars",
+      "link": "https://sentinelcolorado.com/metro/colorado-lawmakers-push-for-new-safety-rules-for-waymo-robotaxis-driverless-cars/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-07T21:13:35+00:00",
+      "age_hours": 4.242047694722222,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Tesla and SpaceX call off merger talks after failing to agree to terms",
+      "link": "https://sentinelcolorado.com/uncategorized/tesla-and-spacex-call-off-merger-talks-after-failing-to-agree-to-terms/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-07T21:13:22+00:00",
+      "age_hours": 4.245659149444444,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Gasoline discounter faces subpoenas in bankruptcy court",
+      "link": "https://bizwest.com/2026/12/07/gasoline-discounter-faces-subpoenas-in-bankruptcy-court/",
+      "source": "BizWest",
+      "pub_date": "2026-12-07T20:53:04+00:00",
+      "age_hours": 4.583051169722222,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Alabama-based consultant to help Superior reel in downtown retail tenants",
+      "link": "https://bizwest.com/2026/12/07/alabama-based-consultant-to-help-superior-reel-in-downtown-retail-tenants/",
+      "source": "BizWest",
+      "pub_date": "2026-12-07T20:50:39+00:00",
+      "age_hours": 4.623328986111111,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Malman Real Estate Acquires Historic Downtown Denver Office Building",
+      "link": "https://milehighcre.com/malman-real-estate-acquires-historic-downtown-denver-office-building/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-07T20:44:38+00:00",
+      "age_hours": 4.723920677222222,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Longmont to get its first hibachi restaurant",
+      "link": "https://bizwest.com/2026/12/07/longmont-to-get-its-first-hibachi-restaurant/",
+      "source": "BizWest",
+      "pub_date": "2026-12-07T20:13:50+00:00",
+      "age_hours": 5.236940128055555,
       "breaking": true,
       "time_ago": "5 hrs ago"
     },
     {
-      "title": "Globeville residents help shape future park in historically underserved Denver neighborhood",
-      "link": "https://www.9news.com/article/news/community/globeville-residents-help-shape-future-park/73-7c66a46e-40aa-4b67-85a4-dc91003723ae",
-      "source": "9News",
-      "pub_date": "2026-12-07T04:14:11+00:00",
-      "age_hours": 6.850795633888889,
+      "title": "HUD launches investigation into CU Boulder over housing communities geared toward students of color",
+      "link": "https://www.cpr.org/2026/12/07/investigation-cu-housing-discrimination/",
+      "source": "CPR",
+      "pub_date": "2026-12-07T19:56:38+00:00",
+      "age_hours": 5.524126083055556,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Suspect in deadly stabbing arrested in Denver",
+      "link": "https://kdvr.com/news/local/suspect-in-deadly-stabbing-arrested-in-denver/",
+      "source": "Fox31",
+      "pub_date": "2026-12-07T19:30:45+00:00",
+      "age_hours": 5.955773573611111,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Colorado women\u2019s foundation launches wellbeing index",
+      "link": "https://www.coloradopolitics.com/2026/12/07/womens-foundation-launches-wellbeing-index-policy-recommendations/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-07T19:29:55+00:00",
+      "age_hours": 5.969799345833333,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Mayor Johnston states U.S. citizen was detained by ICE in Denver",
+      "link": "https://kdvr.com/news/local/mayor-johnston-states-u-s-citizen-was-detained-by-ice-in-denver/",
+      "source": "Fox31",
+      "pub_date": "2026-12-07T18:54:44+00:00",
+      "age_hours": 6.556051239166666,
       "breaking": false,
       "time_ago": "6 hrs ago"
     },
     {
-      "title": "Ursa Major taking off like a rocket",
-      "link": "https://bizwest.com/2026/12/06/ursa-major-taking-off-like-a-rocket/",
-      "source": "BizWest",
-      "pub_date": "2026-12-06T16:47:07+00:00",
-      "age_hours": 18.30130465083333,
-      "breaking": false,
-      "time_ago": "18 hrs ago"
-    },
-    {
-      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-      "link": "https://sentinelcolorado.com/nation-world/nation/over-600000-russian-troops-killed-in-ukraine-since-moscow-invaded-uk-spy-agency-chief-says/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-06T14:35:01+00:00",
-      "age_hours": 20.503929194999998,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Amendment 87 likely to cost Colorado 42,000 jobs over 10 years",
-      "link": "https://www.coloradopolitics.com/2026/12/06/amendment-87-likely-to-cost-colorado-42000-jobs-over-10-years/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-06T14:00:00+00:00",
-      "age_hours": 21.087521392777777,
-      "breaking": false,
-      "time_ago": "21 hrs ago"
-    },
-    {
-      "title": "Colorado bans fun, Wyoming collects the check | Jon Caldara",
-      "link": "https://www.coloradopolitics.com/2026/12/06/colorado-bans-fun-wyoming-collects-the-check-jon-caldara/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-06T12:00:00+00:00",
-      "age_hours": 23.087521415277777,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
-    },
-    {
-      "title": "Unequal justice: How Jared Polis bypassed his own secret process to release Tina Peters early",
-      "link": "https://coloradosun.com/2026/12/06/jared-polis-tina-peters-clemency-unequal-justice/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-06T11:00:00+00:00",
-      "age_hours": 24.087003476666666,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Saturday snow causes headaches for drivers on I-70 west of Denver",
-      "link": "https://kdvr.com/news/local/saturday-snow-causes-headaches-for-drivers-on-i-70-west-of-denver/",
+      "title": "CREED announces concert date in Denver on upcoming tour",
+      "link": "https://kdvr.com/denver-guide/creed-announces-concert-date-in-denver-on-upcoming-tour/",
       "source": "Fox31",
-      "pub_date": "2026-12-06T03:17:18+00:00",
-      "age_hours": 31.79904264472222,
+      "pub_date": "2026-12-07T18:20:43+00:00",
+      "age_hours": 7.122995746666667,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "7 hrs ago"
     },
     {
-      "title": "Denver recommits transportation funding to safer streets after concerns over spending",
-      "link": "https://www.9news.com/article/news/community/transportation/denver-colorado-transportation-funding-bicycles/73-2f0196b6-c60f-4c0d-8917-0b7438339166",
+      "title": "The Children's Place closing 6 Colorado stores",
+      "link": "https://www.9news.com/article/money/business/childrens-place-stores-closing-out-of-business-colorado/73-c22f6c8e-2fcf-4420-ae0c-31302aaa349c",
       "source": "9News",
-      "pub_date": "2026-12-06T02:52:44+00:00",
-      "age_hours": 32.20829571388889,
+      "pub_date": "2026-12-07T17:44:33+00:00",
+      "age_hours": 7.725579954444444,
       "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Hungenberg: The gift of giving back starts with community",
-      "link": "https://bizwest.com/2026/12/05/hungenberg-the-gift-of-giving-back-starts-with-community/",
-      "source": "BizWest",
-      "pub_date": "2026-12-05T20:33:05+00:00",
-      "age_hours": 38.53519405166667,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Nonprofit Spotlight: Cultivate",
-      "link": "https://bizwest.com/2026/12/05/nonprofit-spotlight-cultivate/",
-      "source": "BizWest",
-      "pub_date": "2026-12-05T20:17:10+00:00",
-      "age_hours": 38.800471863055556,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Every opening and closing this week: Aurora\u2019s Orejano takes a breather",
-      "link": "https://www.westword.com/food-drink/denver-restaurant-openings-closings-orejano-closed-40970695/",
-      "source": "Westword",
-      "pub_date": "2026-12-05T07:00:00-07:00",
-      "age_hours": 45.087403521944445,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Football coach Mora seeks millions in damages from CSU",
-      "link": "https://bizwest.com/2026/12/04/football-coach-mora-seek-millions-in-damages-from-csu/",
-      "source": "BizWest",
-      "pub_date": "2026-12-05T01:46:51+00:00",
-      "age_hours": 57.30574966611111,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Park Hill neighbors raise questions over possible opioid addiction treatment building",
-      "link": "https://kdvr.com/news/local/park-hill-neighbors-raise-questions-over-possible-opioid-addiction-treatment-building/",
-      "source": "Fox31",
-      "pub_date": "2026-12-05T01:08:43+00:00",
-      "age_hours": 57.94209814583333,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "A judge has dismissed a lawsuit over when Colorado Springs holds its municipal elections",
-      "link": "https://www.cpr.org/2026/12/04/colorado-springs-election-location-lawsuit-dismissed/",
-      "source": "CPR",
-      "pub_date": "2026-12-04T23:32:42+00:00",
-      "age_hours": 59.5421165375,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "\u2018Hang in there, my friend\u2019: La Loter\u00eda reopens after immigration agents detain chef",
-      "link": "https://denverite.com/2026/12/04/la-loteria-reopens-ice-detains-chef/",
-      "source": "Denverite",
-      "pub_date": "2026-12-04T23:10:33+00:00",
-      "age_hours": 59.911213042499995,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Broomfield OKs AdventHealth hospital infrastructure plan",
-      "link": "https://bizwest.com/2026/12/04/broomfield-oks-adventhealth-hospital-infrastructure-plan/",
-      "source": "BizWest",
-      "pub_date": "2026-12-04T22:44:23+00:00",
-      "age_hours": 60.346860783333334,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "MJBizCon and Budist crown 2026 MJBowl winners across three cannabis markets",
-      "link": "https://mjbizdaily.com/news/mjbizcon-and-budist-crown-2026-mjbowl-winners-across-three-cannabis-markets/619450/",
-      "source": "MJBizDaily",
-      "pub_date": "2026-12-04T22:26:26+00:00",
-      "age_hours": 60.648227543333334,
-      "breaking": false,
-      "time_ago": "2 days ago"
+      "time_ago": "7 hrs ago"
     }
   ]
 }
