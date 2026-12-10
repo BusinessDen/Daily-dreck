@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-09",
-  "fetched_at": "2026-12-09 10:35:16",
+  "fetched_date": "2026-12-10",
+  "fetched_at": "2026-12-10 01:19:03",
   "article_count": 20,
-  "breaking_count": 1,
+  "breaking_count": 16,
   "articles": [
     {
-      "title": "New federal permitting law could have environmental consequences in Colorado",
-      "link": "https://coloradosun.com/2026/12/09/permitting-law-could-have-environmental-consequences/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-09T10:32:00+00:00",
-      "age_hours": 0.05020836888888889,
+      "title": "DIA proposes 70,000-square-foot Southwest lounge",
+      "link": "https://kdvr.com/news/local/dia-proposes-70000-square-foot-southwest-lounge/",
+      "source": "Fox31",
+      "pub_date": "2026-12-10T01:06:10+00:00",
+      "age_hours": 0.21065215805555554,
       "breaking": true,
-      "time_ago": "3 min ago"
+      "time_ago": "12 min ago"
     },
     {
-      "title": "Aurora council moves to update public defender requirements after change in state law",
-      "link": "https://sentinelcolorado.com/metro/aurora-council-moves-to-update-public-defender-requirements-after-change-in-state-law/",
+      "title": "A 'Word of Thanks' from Next: Helping kids in Denver public housing have a wonderful holiday season",
+      "link": "https://www.9news.com/article/news/local/next/next-with-kyle-clark/word-of-thanks-next/73-c9bcc07a-7413-4074-88ad-f9fed07a1c72",
+      "source": "9News",
+      "pub_date": "2026-12-10T00:43:44+00:00",
+      "age_hours": 0.5841582369444445,
+      "breaking": true,
+      "time_ago": "35 min ago"
+    },
+    {
+      "title": "Boulder median home prices top $1.5M again",
+      "link": "https://bizwest.com/2026/12/09/boulder-median-home-prices-top-1-5m-again/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T23:57:31+00:00",
+      "age_hours": 1.3534162425,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Video shows Lone Tree police working to stop retail crime during the holidays",
+      "link": "https://kdvr.com/news/local/video-shows-lone-tree-police-working-to-stop-retail-crime-during-the-holidays/",
+      "source": "Fox31",
+      "pub_date": "2026-12-09T23:31:59+00:00",
+      "age_hours": 1.7803744072222223,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "About Work: The efficiencies you gain with AI have a dark side",
+      "link": "https://bizwest.com/2026/12/09/about-work-the-efficiencies-you-gain-with-ai-have-a-dark-side/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T22:21:36+00:00",
+      "age_hours": 2.9520273683333333,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Northern Colorado issues remain uncertain despite election outcome",
+      "link": "https://bizwest.com/2026/12/09/northern-colorado-issues-remain-uncertain-despite-election-outcome/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T22:02:42+00:00",
+      "age_hours": 3.2670276852777778,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Greeley officials navigate a post-Catalyst world",
+      "link": "https://bizwest.com/2026/12/09/greeley-officials-navigate-a-post-catalyst-world/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T21:59:37+00:00",
+      "age_hours": 3.3184166,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Boulder\u2019s Sundance debut to feature 100+ films",
+      "link": "https://bizwest.com/2026/12/09/boulders-sundance-debut-to-feature-100-films/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T21:54:41+00:00",
+      "age_hours": 3.4006388413888886,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Gloo CEO pledges $30M investment",
+      "link": "https://bizwest.com/2026/12/09/gloo-ceo-pledges-30m-investment/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T21:52:44+00:00",
+      "age_hours": 3.433138860277778,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Stored Energy Systems expanding into Broomfield plant",
+      "link": "https://bizwest.com/2026/12/09/stored-energy-systems-expanding-into-broomfield-plant/",
+      "source": "BizWest",
+      "pub_date": "2026-12-09T21:51:04+00:00",
+      "age_hours": 3.4609166413888888,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Hundreds attend Aurora\u2019s annual tree lighting ceremony at city hall, with Santa on a fire truck",
+      "link": "https://sentinelcolorado.com/metro/hundreds-attend-auroras-annual-tree-lighting-ceremony-at-city-hall-with-santa-on-a-fire-truck/",
       "source": "Sentinel",
-      "pub_date": "2026-12-09T02:46:33+00:00",
-      "age_hours": 7.808252407777777,
+      "pub_date": "2026-12-09T21:31:03+00:00",
+      "age_hours": 3.7962025975,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "US home sales slump deepened in November as sales ground to slowest pace in more than 16 years",
+      "link": "https://sentinelcolorado.com/uncategorized/us-home-sales-slump-deepened-in-november-as-sales-ground-to-slowest-pace-in-more-than-16-years/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-09T20:52:38+00:00",
+      "age_hours": 4.4364806041666665,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Pettersen introduces bill to help lenders protect customers from scams",
+      "link": "https://www.coloradopolitics.com/2026/12/09/pettersen-introduces-bill-to-help-lenders-protect-customers-from-scams/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-09T20:39:10+00:00",
+      "age_hours": 4.660854404444445,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Broncos\u2019 Burnham Yard Project Could Generate $14.8B",
+      "link": "https://milehighcre.com/broncos-burnham-yard-project-could-generate-14-8b/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-09T20:26:39+00:00",
+      "age_hours": 4.8682635775,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "The Winter Park 'ski train' departs Thursday, opening a month early",
+      "link": "https://kdvr.com/denver-guide/the-winter-park-ski-train-departs-thursday-opening-a-month-early/",
+      "source": "Fox31",
+      "pub_date": "2026-12-09T19:44:55+00:00",
+      "age_hours": 5.5648188733333335,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Colorado justices: Registration flaws do not invalidate ballot measure",
+      "link": "https://www.coloradopolitics.com/2026/12/09/colorado-justices-registration-flaws-do-not-invalidate-ballot-measure/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-09T19:00:14+00:00",
+      "age_hours": 6.309743359722222,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Premier DTC Office Building Attracts New Tenants",
+      "link": "https://milehighcre.com/premier-dtc-office-building-attracts-new-tenants/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-09T18:42:09+00:00",
+      "age_hours": 6.609930258888888,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "'Not a racetrack': Thornton votes to impound cars caught street racing",
+      "link": "https://kdvr.com/news/local/not-a-racetrack-thornton-votes-to-impound-cars-caught-street-racing/",
+      "source": "Fox31",
+      "pub_date": "2026-12-09T18:03:57+00:00",
+      "age_hours": 7.247596553333333,
       "breaking": false,
       "time_ago": "7 hrs ago"
     },
     {
-      "title": "Denver immigration advocates pursue federal accreditation to help fill immigration legal representation gap",
-      "link": "https://www.9news.com/article/news/politics/immigration-news/denver-immigration-advocates-federal-accreditation-legal-representation/73-ffe131ea-df20-4ab6-90d7-cbc2b981ec72",
-      "source": "9News",
-      "pub_date": "2026-12-09T02:03:39+00:00",
-      "age_hours": 8.52289842861111,
-      "breaking": false,
-      "time_ago": "8 hrs ago"
+      "title": "Southwest Airlines Plans 70K SF Denver Lounge, Largest In The Country",
+      "link": "https://www.bisnow.com/news/denver/development/southwest-airline-plans-70k-sf-lounge-in-denver-largest-in-the-country",
+      "source": "Bisnow",
+      "pub_date": "2026-12-09T17:51:54-05:00",
+      "age_hours": 2.447191001666667,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
     },
     {
-      "title": "Man sentenced to 48 years in prison for deadly shooting of teenager in Denver",
-      "link": "https://kdvr.com/news/local/man-sentenced-to-48-years-in-prison-for-deadly-shooting-of-teenager-in-denver/",
-      "source": "Fox31",
-      "pub_date": "2026-12-09T00:46:01+00:00",
-      "age_hours": 9.81692228,
-      "breaking": false,
-      "time_ago": "9 hrs ago"
-    },
-    {
-      "title": "Jury awards 601k to victim of SWAT search planned using Find My iPhone",
-      "link": "https://kdvr.com/news/local/jury-awards-601k-to-victim-of-swat-search-planned-using-find-my-iphone/",
-      "source": "Fox31",
-      "pub_date": "2026-12-09T00:38:27+00:00",
-      "age_hours": 9.9430334875,
-      "breaking": false,
-      "time_ago": "9 hrs ago"
-    },
-    {
-      "title": "Why you could see smoke near Golden, Evergreen this week",
-      "link": "https://kdvr.com/news/local/why-you-could-see-smoke-near-golden-evergreen-this-week/",
-      "source": "Fox31",
-      "pub_date": "2026-12-09T00:37:39+00:00",
-      "age_hours": 9.956366865277777,
-      "breaking": false,
-      "time_ago": "9 hrs ago"
-    },
-    {
-      "title": "Denver grandma wins $601K after SWAT team raids home based on iPhone information",
-      "link": "https://denverite.com/2026/12/08/denver-grandma-montbello-swat-raid-lawsuit/",
-      "source": "Denverite",
-      "pub_date": "2026-12-08T23:40:32+00:00",
-      "age_hours": 10.908035653333334,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "ICE says agents were looking for someone else when they hit US citizen\u2019s car, detained him in Denver",
-      "link": "https://coloradosun.com/2026/12/08/ice-denver-detention-us-citizen-mistaken-identity/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-08T23:37:24+00:00",
-      "age_hours": 10.96020886138889,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Chinese executive working on behalf of Megaspeed allegedly conspired to divert Nvidia AI chips to China",
-      "link": "https://www.9news.com/article/news/nation-world/chinese-ceo-working-with-megaspeed-diverted-nvidia-ai-chips-china-indictment/507-2c3896c3-896c-40ec-a54d-0626f8fc4f23",
-      "source": "9News",
-      "pub_date": "2026-12-08T23:15:53+00:00",
-      "age_hours": 11.319009640833334,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Truswells named Weld United Way humanitarians of the year",
-      "link": "https://bizwest.com/2026/12/08/truswells-named-weld-united-way-humanitarians-of-the-year/",
+      "title": "Gamow Labs using AI to spot rare diseases",
+      "link": "https://bizwest.com/2026/12/09/gamow-labs-using-ai-to-spot-rare-diseases/",
       "source": "BizWest",
-      "pub_date": "2026-12-08T22:08:45+00:00",
-      "age_hours": 12.437336357222222,
+      "pub_date": "2026-12-09T17:20:38+00:00",
+      "age_hours": 7.968138879722222,
       "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Greeley to pause downtown waterline work during holidays",
-      "link": "https://bizwest.com/2026/12/08/greeley-to-pause-downtown-waterline-work-during-holidays/",
-      "source": "BizWest",
-      "pub_date": "2026-12-08T22:06:25+00:00",
-      "age_hours": 12.476225797777778,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Colorado likely to shed jobs in 2026",
-      "link": "https://bizwest.com/2026/12/08/colorado-likely-to-shed-jobs-in-2026/",
-      "source": "BizWest",
-      "pub_date": "2026-12-08T21:59:52+00:00",
-      "age_hours": 12.585392495833334,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Atom Computing valuation nears $6B after $355M Series D",
-      "link": "https://bizwest.com/2026/12/08/atom-computing-valuation-nears-6b-after-355m-series-d/",
-      "source": "BizWest",
-      "pub_date": "2026-12-08T21:55:06+00:00",
-      "age_hours": 12.664836969166666,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Techstars roars back in Boulder",
-      "link": "https://bizwest.com/2026/12/08/techstars-roars-back-in-boulder/",
-      "source": "BizWest",
-      "pub_date": "2026-12-08T21:51:49+00:00",
-      "age_hours": 12.719559197222223,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Denver crime lab faces significant DNA testing delays as workload outpaces resources",
-      "link": "https://www.9news.com/article/news/local/denver-crime-lab-dna-testing-backlog/73-5a61382a-7eae-461a-8dff-9ca02f569dd5",
-      "source": "9News",
-      "pub_date": "2026-12-08T21:51:38+00:00",
-      "age_hours": 12.723176372777777,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Brinkman Construction Advances 243-Unit Gables Angeline in Littleton",
-      "link": "https://milehighcre.com/brinkman-construction-advances-243-unit-gables-angeline-in-littleton/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-12-08T21:19:44+00:00",
-      "age_hours": 13.2545756375,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Student testifies as federal trial begins over book bans and removals in Elizabeth schools",
-      "link": "https://sentinelcolorado.com/metro/education/student-testifies-as-federal-trial-begins-over-book-bans-and-removals-in-elizabeth-schools/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-08T21:03:40+00:00",
-      "age_hours": 13.5229748975,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Federal judge halts Trump release of additional unredacted USAID files",
-      "link": "https://www.coloradopolitics.com/2026/12/08/federal-judge-halts-trump-release-of-additional-unredacted-usaid-files/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-08T19:57:25+00:00",
-      "age_hours": 14.627124234166667,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "House GOP leadership unveils plan to avert government shutdown",
-      "link": "https://www.coloradopolitics.com/2026/12/08/house-gop-leadership-unveils-plan-to-avert-government-shutdown/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-08T19:52:47+00:00",
-      "age_hours": 14.704346472222221,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "Gastamo Group Seeks $14.7M From Private Investors for 1st Street Farms",
-      "link": "https://milehighcre.com/gastamo-group-seeks-14-7m-from-private-investors-for-1st-street-farms/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-12-08T17:20:00+00:00",
-      "age_hours": 17.250131208055556,
-      "breaking": false,
-      "time_ago": "17 hrs ago"
+      "time_ago": "7 hrs ago"
     }
   ]
 }
