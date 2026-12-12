@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-11",
-  "fetched_at": "2026-12-11 08:21:12",
+  "fetched_date": "2026-12-12",
+  "fetched_at": "2026-12-12 02:13:26",
   "article_count": 20,
-  "breaking_count": 3,
+  "breaking_count": 14,
   "articles": [
     {
-      "title": "Laid-off Denver worker calls proposed raises for mayor\u2019s appointees \u2018tone-deaf\u2019",
-      "link": "https://www.9news.com/article/news/local/local-politics/laid-off-denver-worker-calls-proposed-raises-for-mayors-appointees-tone-deaf/73-91640de4-6293-42e6-b2e7-d14effe33b53",
+      "title": "Amazon buys land for possible data center in part of Aurora left out of city's moratorium",
+      "link": "https://www.9news.com/article/money/business/amazon-buys-land-possible-data-center-aurora/73-d0653b07-2b6c-407f-8505-cbccd8a93032",
       "source": "9News",
-      "pub_date": "2026-12-11T03:41:57+00:00",
-      "age_hours": 4.649966217499999,
+      "pub_date": "2026-12-12T01:45:20+00:00",
+      "age_hours": 0.4637933416666667,
+      "breaking": true,
+      "time_ago": "27 min ago"
+    },
+    {
+      "title": "Colorado Governor And Willie Nelson Team Up To Slam New Federal Hemp Ban",
+      "link": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
+      "source": "MJ Moment",
+      "pub_date": "2026-12-12T01:28:03+00:00",
+      "age_hours": 0.7540806202777777,
+      "breaking": true,
+      "time_ago": "45 min ago"
+    },
+    {
+      "title": "Denver investment firm sued by the SEC for alleged AI-generated images of its CEO",
+      "link": "https://kdvr.com/news/local/denver-investment-firm-sued-by-the-sec-for-alleged-ai-generated-images-of-its-ceo/",
+      "source": "Fox31",
+      "pub_date": "2026-12-12T01:02:17+00:00",
+      "age_hours": 1.1818747950000001,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Popular local breakfast restaurant closing all locations in Denver metro area",
+      "link": "https://www.9news.com/article/life/food/popular-local-breakfast-restaurant-closing-all-locations-in-denver-metro-area/73-5a8abc08-1b39-450a-9d37-9fb04ebb60e6",
+      "source": "9News",
+      "pub_date": "2026-12-11T23:39:07+00:00",
+      "age_hours": 2.567404481111111,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Colorado SecureSavings retirement plan attacked, data exposed",
+      "link": "https://coloradosun.com/2026/12/11/colorado-securesavings-retirement-plan-impacted-by-data-breach/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-11T22:19:07+00:00",
+      "age_hours": 3.900586281388889,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Aurora prep sports schedule, 12.11.26",
+      "link": "https://sentinelcolorado.com/sports/preps/prep-schedule/aurora-prep-sports-schedule-12-11-26/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-11T21:48:40+00:00",
+      "age_hours": 4.4089793819444445,
       "breaking": true,
       "time_ago": "4 hrs ago"
     },
     {
-      "title": "The Chill House booting Amante Coffee",
-      "link": "https://bizwest.com/2026/12/10/the-chill-house-booting-amante-coffee/",
-      "source": "BizWest",
-      "pub_date": "2026-12-11T02:26:44+00:00",
-      "age_hours": 5.9029668825,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
-    },
-    {
-      "title": "UCHealth awards $65K in grants to 6 nonprofits",
-      "link": "https://bizwest.com/2026/12/10/uchealth-awards-65k-in-grants-to-6-nonprofits/",
-      "source": "BizWest",
-      "pub_date": "2026-12-11T02:10:30+00:00",
-      "age_hours": 6.173522986666667,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Wells: Don\u2019t hibernate on this market",
-      "link": "https://bizwest.com/2026/12/10/wells-dont-hibernate-on-this-market/",
-      "source": "BizWest",
-      "pub_date": "2026-12-11T02:08:33+00:00",
-      "age_hours": 6.2060230191666665,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Denver woman receives 5 years of unwanted furniture deliveries after company uses her home as a return address",
-      "link": "https://www.9news.com/article/money/consumer/steve-on-your-side/denver-woman-receives-5-years-unwanted-furniture-deliveries-after-company-uses-her-home-return-address/73-649114c3-975e-443c-a11a-f47bc0508346",
-      "source": "9News",
-      "pub_date": "2026-12-11T01:15:46+00:00",
-      "age_hours": 7.086355196944445,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Colorado legislators eye closing Montana car registration \u2018loophole\u2019",
-      "link": "https://www.coloradopolitics.com/2026/12/10/colorado-dmv-cracks-down-on-montana-vehicle-registration-scheme/",
+      "title": "Soaring Medicaid costs is focus of Colorado\u2019s budget panel",
+      "link": "https://www.coloradopolitics.com/2026/12/11/soaring-medicaid-costs-is-focus-of-colorados-budget-panel/",
       "source": "CO Politics",
-      "pub_date": "2026-12-10T21:57:20+00:00",
-      "age_hours": 10.3938696175,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Water Scarcity Is Making The West's Power Crunch Worse",
-      "link": "https://www.bisnow.com/news/national/sustainability-climate/water-scarcity-is-making-the-western-power-crunch-worse",
-      "source": "Bisnow",
-      "pub_date": "2026-12-10T21:52:32-05:00",
-      "age_hours": 5.473123526666667,
+      "pub_date": "2026-12-11T21:34:24+00:00",
+      "age_hours": 4.646729447777777,
       "breaking": true,
-      "time_ago": "5 hrs ago"
+      "time_ago": "4 hrs ago"
     },
     {
-      "title": "Deborah Hendrix: How Weiser\u2019s tax-credit takeback hurts public ed | The OpEdge Podcast",
-      "link": "https://www.coloradopolitics.com/2026/12/10/deborah-hendrix-how-weisers-tax-credit-takeback-hurts-public-ed-the-opedge-podcast/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-10T21:22:56+00:00",
-      "age_hours": 10.96720297,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Globelnik named a VP at CBRE",
-      "link": "https://bizwest.com/2026/12/10/globelnik-named-a-vp-at-cbre/",
-      "source": "BizWest",
-      "pub_date": "2026-12-10T20:56:32+00:00",
-      "age_hours": 11.406300804722221,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Fort Collins car-wash property sells for $3.22M",
-      "link": "https://bizwest.com/2026/12/10/fort-collins-car-wash-property-sells-for-3-22m/",
-      "source": "BizWest",
-      "pub_date": "2026-12-10T20:54:40+00:00",
-      "age_hours": 11.43741194,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Boulder to buy Bridge House property to build supportive housing",
-      "link": "https://bizwest.com/2026/12/10/boulder-to-buy-bridge-house-property-to-build-supportive-housing/",
-      "source": "BizWest",
-      "pub_date": "2026-12-10T20:52:11+00:00",
-      "age_hours": 11.478800834166666,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Vail: Skiers now \u2018make purchasing decisions closer to their travel dates\u2019",
-      "link": "https://bizwest.com/2026/12/10/vail-skiers-now-make-purchasing-decisions-closer-to-their-travel-dates/",
-      "source": "BizWest",
-      "pub_date": "2026-12-10T20:50:22+00:00",
-      "age_hours": 11.5090786525,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "'The business doesn't really make sense anymore': Federal hemp THC ban forces Oregon CBD farm to close",
-      "link": "https://www.9news.com/article/news/nation-world/federal-hemp-ban-thc-oregon-cbd-farm-halting-business/507-2b02e1e3-3201-43e9-9d76-9df7a0ec3df7",
-      "source": "9News",
-      "pub_date": "2026-12-10T20:47:13+00:00",
-      "age_hours": 11.5621886325,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Pedestrian killed in early-morning crash in Denver",
-      "link": "https://kdvr.com/news/local/pedestrian-killed-in-early-morning-crash-in-denver/",
-      "source": "Fox31",
-      "pub_date": "2026-12-10T19:15:59+00:00",
-      "age_hours": 13.082917397222223,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Why marijuana rescheduling is bad for cannabis MSOs",
-      "link": "https://mjbizdaily.com/news/why-marijuana-rescheduling-is-bad-for-cannabis-msos/619557/",
-      "source": "MJBizDaily",
-      "pub_date": "2026-12-10T19:08:47+00:00",
-      "age_hours": 13.204337763333333,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "FBI Denver offering $20K for Aurora murder suspect on the run",
-      "link": "https://kdvr.com/news/local/fbi-denver-offering-20k-for-aurora-murder-suspect-on-the-run/",
-      "source": "Fox31",
-      "pub_date": "2026-12-10T18:55:16+00:00",
-      "age_hours": 13.428195088888888,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Neon signs are disappearing. One Denver craftsman is working to ensure they endure.",
-      "link": "https://coloradosun.com/2026/12/10/denver-neon-sign-repair-craftman/",
+      "title": "Maroon Bells-Snowmass Wilderness near Aspen gains 530 acres in landmark deal",
+      "link": "https://coloradosun.com/2026/12/11/snowmass-falls-ranch-pitkin-county-aspen-snowmass/",
       "source": "Colorado Sun",
-      "pub_date": "2026-12-10T18:30:25+00:00",
-      "age_hours": 13.841981845,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
+      "pub_date": "2026-12-11T21:31:56+00:00",
+      "age_hours": 4.686975589999999,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
     },
     {
-      "title": "State audit finds long delays in air-quality permitting, urges reform",
-      "link": "https://www.coloradopolitics.com/2026/12/10/state-audit-finds-long-delays-in-air-quality-permitting-urges-reform/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-10T18:29:14+00:00",
-      "age_hours": 13.862202994444445,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
+      "title": "Bellco Credit Union opens second Longmont branch",
+      "link": "https://bizwest.com/2026/12/11/bellco-credit-union-opens-second-longmont-branch/",
+      "source": "BizWest",
+      "pub_date": "2026-12-11T21:28:17+00:00",
+      "age_hours": 4.747406111111111,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
     },
     {
-      "title": "Concacaf Gold Cup matches will held at Denver stadium",
-      "link": "https://www.9news.com/article/sports/soccer/concacaf-gold-cup-matches-denver-stadium/73-97d18309-1fd8-43d2-88e5-b07fc1e96471",
-      "source": "9News",
-      "pub_date": "2026-12-10T18:12:06+00:00",
-      "age_hours": 14.147466468888888,
+      "title": "Bearded Brewer unveils 4 new beers for 3rd anniversary",
+      "link": "https://bizwest.com/2026/12/11/bearded-brewer-unveils-4-new-beers-for-3rd-anniversary/",
+      "source": "BizWest",
+      "pub_date": "2026-12-11T21:23:17+00:00",
+      "age_hours": 4.830739829166666,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Winner announced in 2026 St. Jude Dream Home Giveaway",
+      "link": "https://kdvr.com/news/local/winner-announced-in-2026-st-jude-dream-home-giveaway/",
+      "source": "Fox31",
+      "pub_date": "2026-12-11T21:20:49+00:00",
+      "age_hours": 4.872985926944445,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "The House passes a 5-year farm bill with rare buy-in from both parties. Senate action awaits",
+      "link": "https://sentinelcolorado.com/nation-world/nation/the-house-passes-a-5-year-farm-bill-with-rare-buy-in-from-both-parties-senate-action-awaits/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-11T21:15:34+00:00",
+      "age_hours": 4.960646319166667,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Trump mixes his properties with the presidency for the G20, and some decry \u2018bad optics\u2019",
+      "link": "https://sentinelcolorado.com/uncategorized/trump-mixes-his-properties-with-the-presidency-for-the-g20-and-some-decry-bad-optics/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-11T21:05:00+00:00",
+      "age_hours": 5.136757665833334,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Trustees unanimously pick Hendrick as UNC president",
+      "link": "https://bizwest.com/2026/12/11/trustees-unanimously-pick-hendrick-as-unc-president/",
+      "source": "BizWest",
+      "pub_date": "2026-12-11T19:40:42+00:00",
+      "age_hours": 6.540462078055556,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Mari Brown named Boulder\u2019s poet laureate",
+      "link": "https://bizwest.com/2026/12/11/mari-brown-named-boulders-poet-laureate/",
+      "source": "BizWest",
+      "pub_date": "2026-12-11T19:35:11+00:00",
+      "age_hours": 6.632406547777778,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Amazon Buys About 150 Acres In Aurora For Data Center: The Denver Deal Sheet",
+      "link": "https://www.bisnow.com/news/denver/deal-sheet/amazon-buys-150-acres-in-aurora-for-data-center-denver-deal-sheet",
+      "source": "Bisnow",
+      "pub_date": "2026-12-11T19:26:13-05:00",
+      "age_hours": 1.7819545555555556,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Denver Public Schools reaches historic milestone with no schools rated red",
+      "link": "https://kdvr.com/news/local/denver-public-schools-reaches-historic-milestone-with-no-schools-rated-red/",
+      "source": "Fox31",
+      "pub_date": "2026-12-11T17:57:59+00:00",
+      "age_hours": 8.253541575,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
+    },
+    {
+      "title": "Denver Book Society owner on backlash, booze and the book business",
+      "link": "https://www.westword.com/arts-culture/denver-book-society-owner-reflects-on-first-year-in-business-40970590/",
+      "source": "Westword",
+      "pub_date": "2026-12-11T12:36:35-07:00",
+      "age_hours": 6.610242634444444,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Spend $100 to save $20?  Holiday shopping traps that cost you more",
+      "link": "https://www.denver7.com/dont-waste-your-money/spend-100-to-save-20-holiday-shopping-traps-that-cost-you-more",
+      "source": "Denver7",
+      "pub_date": "2026-12-11T11:24:35+00:00",
+      "age_hours": 14.810078709722221,
       "breaking": false,
       "time_ago": "14 hrs ago"
     },
     {
-      "title": "Livingston Fellowship applications have opened | NONPROFIT REGISTER",
-      "link": "https://www.coloradopolitics.com/2026/12/10/livingston-fellowship-applications-have-opened-nonprofit-register/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-10T17:54:27+00:00",
-      "age_hours": 14.441925229166667,
+      "title": "As business leaders accept Colorado\u2019s graduated income tax, some want to help guide it through",
+      "link": "https://coloradosun.com/2026/12/11/business-graduated-income-tax-legislature-civic-amendment-87/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-11T11:00:00+00:00",
+      "age_hours": 15.219197837222222,
       "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "15 hrs ago"
     }
   ]
 }
