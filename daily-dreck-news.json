@@ -1,78 +1,114 @@
 {
   "fetched_date": "2026-12-13",
-  "fetched_at": "2026-12-13 07:22:09",
+  "fetched_at": "2026-12-13 23:32:10",
   "article_count": 20,
-  "breaking_count": 3,
+  "breaking_count": 2,
   "articles": [
+    {
+      "title": "Denver passed over for 2028 Democratic convention, but is named sole 2032 finalist",
+      "link": "https://coloradosun.com/2026/12/13/2028-dnc-denver-loses-to-philadelphia/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-13T23:28:46+00:00",
+      "age_hours": 0.051608139444444444,
+      "breaking": true,
+      "time_ago": "3 min ago"
+    },
+    {
+      "title": "Denver to host 2032 Democratic National Convention",
+      "link": "https://www.9news.com/article/news/politics/denver-host-2032-democratic-national-convention/73-0856e7f0-e647-42db-96d7-d1ff17741e78",
+      "source": "9News",
+      "pub_date": "2026-12-13T23:00:26+00:00",
+      "age_hours": 0.5240624347222222,
+      "breaking": true,
+      "time_ago": "31 min ago"
+    },
+    {
+      "title": "Seed & Spirit elevates the tasting-room concept in ex-Funkwerks space",
+      "link": "https://bizwest.com/2026/12/13/seed-spirit-elevates-the-tasting-room-concept-in-ex-funkwerks-space/",
+      "source": "BizWest",
+      "pub_date": "2026-12-13T16:59:47+00:00",
+      "age_hours": 6.534273096388889,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "The Bookies Bookstore offers titles from Cold War to Canada",
+      "link": "https://coloradosun.com/2026/12/13/the-bookies-bookstore-december-2026-recommendations/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-13T09:05:00+00:00",
+      "age_hours": 14.44771972861111,
+      "breaking": false,
+      "time_ago": "14 hrs ago"
+    },
     {
       "title": "Aurora prep sports scoreboard, 12.12.26",
       "link": "https://sentinelcolorado.com/sports/preps/prep-scoreboard/aurora-prep-sports-scoreboard-12-12-26/",
       "source": "Sentinel",
       "pub_date": "2026-12-13T06:07:53+00:00",
-      "age_hours": 1.2334921458333332,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 17.400456306944445,
+      "breaking": false,
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Denver man seeks community help to save iconic Colfax Avenue neon signs",
       "link": "https://www.9news.com/article/news/community/denver-man-seeks-community-help-to-save-iconic-colfax-avenue-neon-signs/73-04f2cccf-fe23-4d08-8db1-880b4835365f",
       "source": "9News",
       "pub_date": "2026-12-13T04:26:33+00:00",
-      "age_hours": 2.9218956758333334,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 19.08878471638889,
+      "breaking": false,
+      "time_ago": "19 hrs ago"
     },
     {
       "title": "Fundraisers continue for 3 Lakewood police agents injured in November shooting",
       "link": "https://kdvr.com/news/local/fundraisers-continue-for-3-lakewood-police-agents-injured-in-november-shooting/",
       "source": "Fox31",
       "pub_date": "2026-12-13T02:35:20+00:00",
-      "age_hours": 4.775668203888889,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 20.942727850277777,
+      "breaking": false,
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "Denver advocates say the city\u2019s strategy of fining Veo won\u2019t solve sidewalk riding",
       "link": "https://www.9news.com/article/news/community/transportation/denver-advocates-say-the-citys-strategy-of-fining-veo-wont-solve-sidewalk-riding/73-73a451a9-073c-4560-9444-0baed91ff556",
       "source": "9News",
       "pub_date": "2026-12-13T00:23:45+00:00",
-      "age_hours": 6.968562410277778,
+      "age_hours": 23.135451424166668,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Man allegedly steals Gatorade from abortion clinic, in 1 of 2 early-morning break-ins",
       "link": "https://kdvr.com/news/local/man-allegedly-steals-gatorade-from-abortion-clinic-in-1-of-2-early-morning-break-ins/",
       "source": "Fox31",
       "pub_date": "2026-12-13T00:16:44+00:00",
-      "age_hours": 7.08566813861111,
+      "age_hours": 23.252727764444447,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Colorado board votes against home healthcare cut expected to save Medicaid $22 million",
       "link": "https://coloradosun.com/2026/12/12/medicaid-budget-home-healthcare/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-12T11:00:00+00:00",
-      "age_hours": 20.364187894444445,
+      "age_hours": 36.53105329111111,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "What\u2019s Working: How a couple of city slickers built a \u201cfarm stay\u201d in urban Wheat Ridge",
       "link": "https://coloradosun.com/2026/12/12/farm-stay-wheat-ridge-airbnb-short-term-rentals-agriculture-agritourism/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-12T11:00:00+00:00",
-      "age_hours": 20.36418792083333,
+      "age_hours": 36.53105330555556,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Popular local breakfast restaurant closing all locations in Denver metro area",
       "link": "https://www.9news.com/article/life/food/popular-local-breakfast-restaurant-closing-all-locations-in-denver-metro-area/73-5a8abc08-1b39-450a-9d37-9fb04ebb60e6",
       "source": "9News",
       "pub_date": "2026-12-12T05:35:19+00:00",
-      "age_hours": 25.775784738611108,
+      "age_hours": 41.942673730555555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -81,25 +117,7 @@
       "link": "https://kdvr.com/news/local/colorado-to-maintain-state-hemp-regulations-despite-new-federal-restrictions/",
       "source": "Fox31",
       "pub_date": "2026-12-12T03:35:51+00:00",
-      "age_hours": 27.767057128333335,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "North Metro Food Bank in need of donations as demand high",
-      "link": "https://kdvr.com/news/local/north-metro-food-bank-in-need-of-donations-as-demand-high/",
-      "source": "Fox31",
-      "pub_date": "2026-12-12T02:13:55+00:00",
-      "age_hours": 29.1326127675,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Amazon buys land for possible data center in part of Aurora left out of city's moratorium",
-      "link": "https://www.9news.com/article/money/business/amazon-buys-land-possible-data-center-aurora/73-d0653b07-2b6c-407f-8505-cbccd8a93032",
-      "source": "9News",
-      "pub_date": "2026-12-12T01:45:20+00:00",
-      "age_hours": 29.608840317499997,
+      "age_hours": 43.934116754166666,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,34 +126,7 @@
       "link": "https://www.marijuanamoment.net/colorado-governor-and-willie-nelson-team-up-to-slam-new-federal-hemp-ban/",
       "source": "MJ Moment",
       "pub_date": "2026-12-12T01:28:03+00:00",
-      "age_hours": 29.898925236944443,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Denver investment firm sued by the SEC for alleged AI-generated images of its CEO",
-      "link": "https://kdvr.com/news/local/denver-investment-firm-sued-by-the-sec-for-alleged-ai-generated-images-of-its-ceo/",
-      "source": "Fox31",
-      "pub_date": "2026-12-12T01:02:17+00:00",
-      "age_hours": 30.326501639444444,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Colorado SecureSavings retirement plan attacked, data exposed",
-      "link": "https://coloradosun.com/2026/12/11/colorado-securesavings-retirement-plan-impacted-by-data-breach/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-11T22:19:07+00:00",
-      "age_hours": 33.045576874999995,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Aurora prep sports schedule, 12.11.26",
-      "link": "https://sentinelcolorado.com/sports/preps/prep-schedule/aurora-prep-sports-schedule-12-11-26/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-11T21:48:40+00:00",
-      "age_hours": 33.55377035083333,
+      "age_hours": 46.06579995305555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -144,43 +135,52 @@
       "link": "https://www.coloradopolitics.com/2026/12/11/soaring-medicaid-costs-is-focus-of-colorados-budget-panel/",
       "source": "CO Politics",
       "pub_date": "2026-12-11T21:34:24+00:00",
-      "age_hours": 33.79147338388889,
+      "age_hours": 49.95847644194445,
       "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Maroon Bells-Snowmass Wilderness near Aspen gains 530 acres in landmark deal",
-      "link": "https://coloradosun.com/2026/12/11/snowmass-falls-ranch-pitkin-county-aspen-snowmass/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-11T21:31:56+00:00",
-      "age_hours": 33.831966298888894,
-      "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Bellco Credit Union opens second Longmont branch",
       "link": "https://bizwest.com/2026/12/11/bellco-credit-union-opens-second-longmont-branch/",
       "source": "BizWest",
       "pub_date": "2026-12-11T21:28:17+00:00",
-      "age_hours": 33.892407778333336,
+      "age_hours": 50.05927349611111,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Bearded Brewer unveils 4 new beers for 3rd anniversary",
       "link": "https://bizwest.com/2026/12/11/bearded-brewer-unveils-4-new-beers-for-3rd-anniversary/",
       "source": "BizWest",
       "pub_date": "2026-12-11T21:23:17+00:00",
-      "age_hours": 33.975741585,
+      "age_hours": 50.142606855833336,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Trustees unanimously pick Hendrick as UNC president",
       "link": "https://bizwest.com/2026/12/11/trustees-unanimously-pick-hendrick-as-unc-president/",
       "source": "BizWest",
       "pub_date": "2026-12-11T19:40:42+00:00",
-      "age_hours": 35.685463845,
+      "age_hours": 51.85232910194445,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "Mari Brown named Boulder\u2019s poet laureate",
+      "link": "https://bizwest.com/2026/12/11/mari-brown-named-boulders-poet-laureate/",
+      "source": "BizWest",
+      "pub_date": "2026-12-11T19:35:11+00:00",
+      "age_hours": 51.94427357027778,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "Amazon Buys About 150 Acres In Aurora For Data Center: The Denver Deal Sheet",
+      "link": "https://www.bisnow.com/news/denver/deal-sheet/amazon-buys-150-acres-in-aurora-for-data-center-denver-deal-sheet",
+      "source": "Bisnow",
+      "pub_date": "2026-12-11T19:26:13-05:00",
+      "age_hours": 47.09384154805556,
       "breaking": false,
       "time_ago": "1 day ago"
     }
