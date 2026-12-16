@@ -1,188 +1,188 @@
 {
   "fetched_date": "2026-12-16",
-  "fetched_at": "2026-12-16 04:57:25",
+  "fetched_at": "2026-12-16 15:53:20",
   "article_count": 20,
-  "breaking_count": 9,
+  "breaking_count": 6,
   "articles": [
+    {
+      "title": "AI companies sued by 4 states seeking more safety measures before \u2018high-risk\u2019 technology is released",
+      "link": "https://sentinelcolorado.com/nation-world/nation/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-16T14:46:07+00:00",
+      "age_hours": 1.116369223888889,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Denver considers changes to how sheriff\u2019s deputies are disciplined",
+      "link": "https://kdvr.com/news/local/denver-considers-changes-to-how-sheriffs-deputies-are-disciplined/",
+      "source": "Fox31",
+      "pub_date": "2026-12-16T14:45:50+00:00",
+      "age_hours": 1.1209103813888888,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Missed Black Friday? These holiday gifts could be cheaper in December",
+      "link": "https://www.denver7.com/dont-waste-your-money/missed-black-friday-these-holiday-gifts-could-be-cheaper-in-december",
+      "source": "Denver7",
+      "pub_date": "2026-12-16T11:39:44+00:00",
+      "age_hours": 4.2224495225,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Colorado lawmakers are poised to once again debate state subsidies for data centers",
+      "link": "https://coloradosun.com/2026/12/16/colorado-data-centers-incentives-legislature/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-16T11:08:00+00:00",
+      "age_hours": 4.750976933055556,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "As Colorado home sales hit a November low, here\u2019s how it may change in 2027",
+      "link": "https://coloradosun.com/2026/12/16/colorado-home-sales-november-decline-low-forecast-2027/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-16T11:00:00+00:00",
+      "age_hours": 4.884310301111111,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Colorado hemp businesses face \u201cexistential crisis\u201d after federal ban goes into effect",
+      "link": "https://coloradosun.com/2026/12/16/hemp-businesses-face-crisis-after-federal-ban/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-16T10:00:00+00:00",
+      "age_hours": 5.884310353888889,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
     {
       "title": "Companies hit hard by ransomware groups exploiting Microsoft vulnerability",
       "link": "https://www.9news.com/article/news/national/companies-hit-hard-ransomware-groups-exploiting-microsoft-vulnerability-nemesiis/73-fc655298-0203-4461-aaf1-17426a05a408",
       "source": "9News",
       "pub_date": "2026-12-16T02:38:19+00:00",
-      "age_hours": 2.3135095719444445,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 13.245911621111112,
+      "breaking": false,
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "RCS buys D.C.-area office tower for $20.1M",
       "link": "https://bizwest.com/2026/12/15/rcs-buys-d-c-area-office-tower-for-20-1m/",
       "source": "BizWest",
       "pub_date": "2026-12-16T02:34:23+00:00",
-      "age_hours": 2.3784110633333335,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 13.310875390555555,
+      "breaking": false,
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "Denver elementary school lets students shop for gifts with earned 'Bridge Bucks'",
       "link": "https://www.9news.com/article/life/holidays/denver-elementary-school-shop-gifts-bridge-bucks/73-91361128-2d8c-47a7-b013-d5138759dda3",
       "source": "9News",
       "pub_date": "2026-12-16T01:57:55+00:00",
-      "age_hours": 2.9868429144444444,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 13.919244965833334,
+      "breaking": false,
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "Denver recovers $2.09 million as labor enforcement reaches record number of workers",
       "link": "https://www.9news.com/article/news/local/denver-labor-enforcement-record-number-workers/73-315b4d50-38aa-421f-ad02-945ea05943c4",
       "source": "9News",
       "pub_date": "2026-12-16T01:53:06+00:00",
-      "age_hours": 3.0671207249999997,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 13.999522791944445,
+      "breaking": false,
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "BizWest cybersecurity event set for Feb. 25",
       "link": "https://bizwest.com/2026/12/15/bizwest-cybersecurity-event-set-for-feb-25/",
       "source": "BizWest",
       "pub_date": "2026-12-16T01:46:13+00:00",
-      "age_hours": 3.1811888561111115,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 14.113653183333334,
+      "breaking": false,
+      "time_ago": "14 hrs ago"
     },
     {
       "title": "Vail, Oasis remain at odds over board vote",
       "link": "https://bizwest.com/2026/12/15/vail-oasis-remain-at-odds-over-board-vote/",
       "source": "BizWest",
       "pub_date": "2026-12-16T01:22:02+00:00",
-      "age_hours": 3.5842444180555555,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 14.516708747222221,
+      "breaking": false,
+      "time_ago": "14 hrs ago"
     },
     {
       "title": "Gov.-elect Weiser announces economic development, revenue leaders",
       "link": "https://www.cpr.org/2026/12/15/weiser-administration-appointments-economic-revenue/",
       "source": "CPR",
       "pub_date": "2026-12-16T01:20:17+00:00",
-      "age_hours": 3.6139905636111114,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 14.546441212500001,
+      "breaking": false,
+      "time_ago": "14 hrs ago"
     },
     {
       "title": "Colorado justices: Denver officers could search car upon pot suspicion",
       "link": "https://www.coloradopolitics.com/2026/12/15/colorado-justices-denver-officers-could-search-car-upon-pot-suspicion/",
       "source": "CO Politics",
       "pub_date": "2026-12-15T23:51:24+00:00",
-      "age_hours": 5.096261864444444,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 16.028292679444444,
+      "breaking": false,
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "Denver Police investigating suspicious death of woman in March",
       "link": "https://www.9news.com/article/news/local/woman-suspicious-death-investigation-march-denver/73-4c2c0726-8102-4738-9ce9-4eb3aecfd634",
       "source": "9News",
       "pub_date": "2026-12-15T23:30:48+00:00",
-      "age_hours": 5.438787412777778,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 16.371189497499998,
+      "breaking": false,
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "FDA recalls more than 1.8 million cases of frozen biscuits over Listeria concerns",
       "link": "https://kdvr.com/news/local/fda-recalls-more-than-1-8-million-cases-of-frozen-biscuits-over-listeria-concerns/",
       "source": "Fox31",
       "pub_date": "2026-12-15T22:53:28+00:00",
-      "age_hours": 6.061589705277777,
+      "age_hours": 16.993688250555554,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "Denver area children with incarcerated parents to receive Christmas gifts",
       "link": "https://kdvr.com/news/local/denver-area-children-with-incarcerated-parents-to-receive-christmas-gifts/",
       "source": "Fox31",
       "pub_date": "2026-12-15T22:48:30+00:00",
-      "age_hours": 6.144367538611111,
+      "age_hours": 17.076466033611112,
       "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Denver man seeks community help to save iconic Colfax Avenue neon signs",
-      "link": "https://www.9news.com/article/news/community/denver-man-seeks-community-help-to-save-iconic-colfax-avenue-neon-signs/73-04f2cccf-fe23-4d08-8db1-880b4835365f",
-      "source": "9News",
-      "pub_date": "2026-12-15T22:28:40+00:00",
-      "age_hours": 6.474343018611111,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Better Boulder hails Tayer\u2019s contributions to city, region",
       "link": "https://bizwest.com/2026/12/15/better-boulder-hails-tayers-contributions-to-city-region/",
       "source": "BizWest",
       "pub_date": "2026-12-15T22:06:05+00:00",
-      "age_hours": 6.850078118333333,
+      "age_hours": 17.7825426325,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Golden Dome funding fails to make stop-gap budget bill",
       "link": "https://www.coloradopolitics.com/2026/12/15/golden-dome-funding-fails-to-make-stop-gap-budget-bill/",
       "source": "CO Politics",
       "pub_date": "2026-12-15T22:00:00+00:00",
-      "age_hours": 6.952928605277778,
+      "age_hours": 17.884959443055553,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Purina settles with Denver residents over smelly fumes lawsuit",
       "link": "https://kdvr.com/news/local/purina-settles-with-denver-residents-over-smelly-fumes-lawsuit/",
       "source": "Fox31",
       "pub_date": "2026-12-15T21:52:14+00:00",
-      "age_hours": 7.082145343888889,
+      "age_hours": 18.01424386361111,
       "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Colorado Chamber releases legislative agenda for 2027 session",
-      "link": "https://www.coloradopolitics.com/2026/12/15/colorado-chamber-releases-legislative-agenda-for-2027-session/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-15T21:50:00+00:00",
-      "age_hours": 7.119595277222222,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Quantinuum bets big on California photonics firm Monarch",
-      "link": "https://bizwest.com/2026/12/15/quantinuum-bets-big-on-california-photonics-firm-monarch/",
-      "source": "BizWest",
-      "pub_date": "2026-12-15T21:29:13+00:00",
-      "age_hours": 7.464522589444444,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Gov.-elect Phil Weiser announces economic team",
-      "link": "https://www.coloradopolitics.com/2026/12/15/gov-elect-phil-weiser-announces-economic-team/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-15T20:36:32+00:00",
-      "age_hours": 8.3440397275,
-      "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Pop-up holiday markets in the Denver metro",
-      "link": "https://kdvr.com/denver-guide/pop-up-holiday-markets-in-the-denver-metro/",
-      "source": "Fox31",
-      "pub_date": "2026-12-15T20:08:57+00:00",
-      "age_hours": 8.803534275555556,
-      "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Colorado urology supplier fears federal plan will cut patient choice",
-      "link": "https://www.coloradopolitics.com/2026/12/15/colorado-urology-supplier-fears-federal-plan-will-cut-patient-choice/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-15T19:56:42+00:00",
-      "age_hours": 9.007928668333333,
-      "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "18 hrs ago"
     }
   ]
 }
