@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-15",
-  "fetched_at": "2026-12-15 10:36:48",
+  "fetched_date": "2026-12-16",
+  "fetched_at": "2026-12-16 04:57:25",
   "article_count": 20,
-  "breaking_count": 5,
+  "breaking_count": 9,
   "articles": [
     {
-      "title": "Aurora prep sports scoreboard, 12.14.26",
-      "link": "https://sentinelcolorado.com/sports/preps/prep-scoreboard/aurora-prep-sports-scorebard-12-14-26/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-15T06:40:34+00:00",
-      "age_hours": 3.9333787180555557,
+      "title": "Companies hit hard by ransomware groups exploiting Microsoft vulnerability",
+      "link": "https://www.9news.com/article/news/national/companies-hit-hard-ransomware-groups-exploiting-microsoft-vulnerability-nemesiis/73-fc655298-0203-4461-aaf1-17426a05a408",
+      "source": "9News",
+      "pub_date": "2026-12-16T02:38:19+00:00",
+      "age_hours": 2.3135095719444445,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "RCS buys D.C.-area office tower for $20.1M",
+      "link": "https://bizwest.com/2026/12/15/rcs-buys-d-c-area-office-tower-for-20-1m/",
+      "source": "BizWest",
+      "pub_date": "2026-12-16T02:34:23+00:00",
+      "age_hours": 2.3784110633333335,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver elementary school lets students shop for gifts with earned 'Bridge Bucks'",
+      "link": "https://www.9news.com/article/life/holidays/denver-elementary-school-shop-gifts-bridge-bucks/73-91361128-2d8c-47a7-b013-d5138759dda3",
+      "source": "9News",
+      "pub_date": "2026-12-16T01:57:55+00:00",
+      "age_hours": 2.9868429144444444,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver recovers $2.09 million as labor enforcement reaches record number of workers",
+      "link": "https://www.9news.com/article/news/local/denver-labor-enforcement-record-number-workers/73-315b4d50-38aa-421f-ad02-945ea05943c4",
+      "source": "9News",
+      "pub_date": "2026-12-16T01:53:06+00:00",
+      "age_hours": 3.0671207249999997,
       "breaking": true,
       "time_ago": "3 hrs ago"
     },
     {
-      "title": "Cherry Creek Schools chooses Latina Lora De La Cruz to lead district after major controversy",
-      "link": "https://sentinelcolorado.com/metro/cherry-creek-schools-chooses-latina-lora-de-la-cruz-to-lead-district-after-major-controversy/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-15T06:31:51+00:00",
-      "age_hours": 4.078656691666667,
+      "title": "BizWest cybersecurity event set for Feb. 25",
+      "link": "https://bizwest.com/2026/12/15/bizwest-cybersecurity-event-set-for-feb-25/",
+      "source": "BizWest",
+      "pub_date": "2026-12-16T01:46:13+00:00",
+      "age_hours": 3.1811888561111115,
       "breaking": true,
-      "time_ago": "4 hrs ago"
+      "time_ago": "3 hrs ago"
     },
     {
-      "title": "FBI offers $20,000 reward for Venezuelan man wanted in 2025 Aurora Christmas Eve murders",
-      "link": "https://sentinelcolorado.com/metro/fbi-offers-20000-reward-for-venezuelan-man-wanted-in-2025-aurora-christmas-eve-murders/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-15T05:24:26+00:00",
-      "age_hours": 5.202267921666667,
+      "title": "Vail, Oasis remain at odds over board vote",
+      "link": "https://bizwest.com/2026/12/15/vail-oasis-remain-at-odds-over-board-vote/",
+      "source": "BizWest",
+      "pub_date": "2026-12-16T01:22:02+00:00",
+      "age_hours": 3.5842444180555555,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Gov.-elect Weiser announces economic development, revenue leaders",
+      "link": "https://www.cpr.org/2026/12/15/weiser-administration-appointments-economic-revenue/",
+      "source": "CPR",
+      "pub_date": "2026-12-16T01:20:17+00:00",
+      "age_hours": 3.6139905636111114,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Colorado justices: Denver officers could search car upon pot suspicion",
+      "link": "https://www.coloradopolitics.com/2026/12/15/colorado-justices-denver-officers-could-search-car-upon-pot-suspicion/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-15T23:51:24+00:00",
+      "age_hours": 5.096261864444444,
       "breaking": true,
       "time_ago": "5 hrs ago"
     },
     {
-      "title": "Colorado Muslim leaders call for support after Milwaukee mosque shooting, vigil at metro center",
-      "link": "https://sentinelcolorado.com/metro/colorado-muslim-leaders-call-for-support-after-milwaukee-mosque-shooting-vigil-at-metro-center/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-15T04:54:55+00:00",
-      "age_hours": 5.694212504722222,
+      "title": "Denver Police investigating suspicious death of woman in March",
+      "link": "https://www.9news.com/article/news/local/woman-suspicious-death-investigation-march-denver/73-4c2c0726-8102-4738-9ce9-4eb3aecfd634",
+      "source": "9News",
+      "pub_date": "2026-12-15T23:30:48+00:00",
+      "age_hours": 5.438787412777778,
       "breaking": true,
       "time_ago": "5 hrs ago"
     },
     {
-      "title": "Broncos chase $575 million from city for new stadium development, says city councilmember",
-      "link": "https://www.9news.com/article/news/politics/broncos-575-million-city-stadium-development/73-49b58c67-245b-44aa-afb1-0b8187220b49",
-      "source": "9News",
-      "pub_date": "2026-12-15T04:45:05+00:00",
-      "age_hours": 5.857473105,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "title": "FDA recalls more than 1.8 million cases of frozen biscuits over Listeria concerns",
+      "link": "https://kdvr.com/news/local/fda-recalls-more-than-1-8-million-cases-of-frozen-biscuits-over-listeria-concerns/",
+      "source": "Fox31",
+      "pub_date": "2026-12-15T22:53:28+00:00",
+      "age_hours": 6.061589705277777,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
-      "title": "Governor Jared Polis meets with employee-owned businesses four years after launching state assistance",
-      "link": "https://www.denver7.com/news/local-news/governor-jared-polis-meets-with-employee-owned-businesses-four-years-after-launching-state-assistance",
-      "source": "Denver7",
-      "pub_date": "2026-12-15T02:04:19+00:00",
-      "age_hours": 8.537198328333332,
+      "title": "Denver area children with incarcerated parents to receive Christmas gifts",
+      "link": "https://kdvr.com/news/local/denver-area-children-with-incarcerated-parents-to-receive-christmas-gifts/",
+      "source": "Fox31",
+      "pub_date": "2026-12-15T22:48:30+00:00",
+      "age_hours": 6.144367538611111,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Denver man seeks community help to save iconic Colfax Avenue neon signs",
+      "link": "https://www.9news.com/article/news/community/denver-man-seeks-community-help-to-save-iconic-colfax-avenue-neon-signs/73-04f2cccf-fe23-4d08-8db1-880b4835365f",
+      "source": "9News",
+      "pub_date": "2026-12-15T22:28:40+00:00",
+      "age_hours": 6.474343018611111,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Better Boulder hails Tayer\u2019s contributions to city, region",
+      "link": "https://bizwest.com/2026/12/15/better-boulder-hails-tayers-contributions-to-city-region/",
+      "source": "BizWest",
+      "pub_date": "2026-12-15T22:06:05+00:00",
+      "age_hours": 6.850078118333333,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Golden Dome funding fails to make stop-gap budget bill",
+      "link": "https://www.coloradopolitics.com/2026/12/15/golden-dome-funding-fails-to-make-stop-gap-budget-bill/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-15T22:00:00+00:00",
+      "age_hours": 6.952928605277778,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Purina settles with Denver residents over smelly fumes lawsuit",
+      "link": "https://kdvr.com/news/local/purina-settles-with-denver-residents-over-smelly-fumes-lawsuit/",
+      "source": "Fox31",
+      "pub_date": "2026-12-15T21:52:14+00:00",
+      "age_hours": 7.082145343888889,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Colorado Chamber releases legislative agenda for 2027 session",
+      "link": "https://www.coloradopolitics.com/2026/12/15/colorado-chamber-releases-legislative-agenda-for-2027-session/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-15T21:50:00+00:00",
+      "age_hours": 7.119595277222222,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Quantinuum bets big on California photonics firm Monarch",
+      "link": "https://bizwest.com/2026/12/15/quantinuum-bets-big-on-california-photonics-firm-monarch/",
+      "source": "BizWest",
+      "pub_date": "2026-12-15T21:29:13+00:00",
+      "age_hours": 7.464522589444444,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Gov.-elect Phil Weiser announces economic team",
+      "link": "https://www.coloradopolitics.com/2026/12/15/gov-elect-phil-weiser-announces-economic-team/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-15T20:36:32+00:00",
+      "age_hours": 8.3440397275,
       "breaking": false,
       "time_ago": "8 hrs ago"
     },
     {
-      "title": "Colorado women face widespread barriers to economic security, new research finds",
-      "link": "https://www.9news.com/article/money/economy/colorado-women-barriers-economic-security-research/73-13af6edf-7fbf-4c06-98bf-fc8794814e0f",
-      "source": "9News",
-      "pub_date": "2026-12-15T01:57:07+00:00",
-      "age_hours": 8.65691756638889,
+      "title": "Pop-up holiday markets in the Denver metro",
+      "link": "https://kdvr.com/denver-guide/pop-up-holiday-markets-in-the-denver-metro/",
+      "source": "Fox31",
+      "pub_date": "2026-12-15T20:08:57+00:00",
+      "age_hours": 8.803534275555556,
       "breaking": false,
       "time_ago": "8 hrs ago"
     },
     {
-      "title": "Pee-yew! Denver considers new odor regulations, tougher rules on odor-spreaders",
-      "link": "https://www.9news.com/article/news/health/denver-odor-regulations-tougher-odor-spreaders/73-5ef65f10-f58c-41b2-845e-6c2f46c23767",
-      "source": "9News",
-      "pub_date": "2026-12-15T01:45:15+00:00",
-      "age_hours": 8.854695375555556,
-      "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "2 dead after early morning crash in Denver",
-      "link": "https://www.9news.com/article/traffic/denver-deadly-crash-quebec-street/73-7ce2bab5-d97a-45c5-9a3a-15752f6947f6",
-      "source": "9News",
-      "pub_date": "2026-12-15T01:12:25+00:00",
-      "age_hours": 9.401917623888888,
+      "title": "Colorado urology supplier fears federal plan will cut patient choice",
+      "link": "https://www.coloradopolitics.com/2026/12/15/colorado-urology-supplier-fears-federal-plan-will-cut-patient-choice/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-15T19:56:42+00:00",
+      "age_hours": 9.007928668333333,
       "breaking": false,
       "time_ago": "9 hrs ago"
-    },
-    {
-      "title": "Colorado announces $700,000 in accessory dwelling unit grants",
-      "link": "https://www.coloradopolitics.com/2026/12/14/colorado-announces-700000-in-accessory-dwelling-unit-grants/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-14T23:42:04+00:00",
-      "age_hours": 10.908329649722223,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "New proposal could bring back Aurora Pride, limited festivals to Aurora Reservoir",
-      "link": "https://sentinelcolorado.com/metro/new-proposal-could-bring-back-aurora-pride-limited-festivals-to-aurora-reservoir/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-14T22:15:45+00:00",
-      "age_hours": 12.346990432777778,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Space heater blamed for garage fire in Aurora, displacing 10 people, officials say",
-      "link": "https://sentinelcolorado.com/metro/space-heater-blamed-for-garage-fire-in-aurora-displacing-10-people-officials-say/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-14T22:14:16+00:00",
-      "age_hours": 12.37171276388889,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Sundance to screen 65 short films during Boulder festival",
-      "link": "https://bizwest.com/2026/12/14/sundance-to-screen-65-short-films-during-boulder-festival/",
-      "source": "BizWest",
-      "pub_date": "2026-12-14T22:00:19+00:00",
-      "age_hours": 12.602807050277779,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Lafayette among 6 municipalities to get state ADU grants",
-      "link": "https://bizwest.com/2026/12/14/lafayette-among-6-municipalities-to-get-state-adu-grants/",
-      "source": "BizWest",
-      "pub_date": "2026-12-14T21:50:09+00:00",
-      "age_hours": 12.772251814444443,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "You have a new 14er to climb in Colorado",
-      "link": "https://kdvr.com/news/local/you-have-a-new-14er-to-climb-in-colorado/",
-      "source": "Fox31",
-      "pub_date": "2026-12-14T21:43:08+00:00",
-      "age_hours": 12.890296257500001,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Solid Power names trio of new execs",
-      "link": "https://bizwest.com/2026/12/14/solid-power-names-trio-of-new-execs/",
-      "source": "BizWest",
-      "pub_date": "2026-12-14T21:36:58+00:00",
-      "age_hours": 12.991974066944444,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Northmarq Expands with 12,284 SF Downtown Office Lease",
-      "link": "https://milehighcre.com/northmarq-expands-with-12284-sf-downtown-office-lease/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-12-14T20:55:58+00:00",
-      "age_hours": 13.675674473055555,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Businesses concerned about road construction in Aurora",
-      "link": "https://kdvr.com/news/local/businesses-concerned-about-road-construction-in-aurora/",
-      "source": "Fox31",
-      "pub_date": "2026-12-14T20:37:36+00:00",
-      "age_hours": 13.9825185475,
-      "breaking": false,
-      "time_ago": "13 hrs ago"
-    },
-    {
-      "title": "Former DPS employee said she was fired over Bible verse, demands $1M",
-      "link": "https://kdvr.com/news/local/former-dps-employee-said-she-was-fired-over-bible-verse-demands-1m/",
-      "source": "Fox31",
-      "pub_date": "2026-12-14T20:21:59+00:00",
-      "age_hours": 14.242796289166666,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "Business Buzz: AI reshapes holiday shopping habits, Colorado space firm expands with NASA contracts",
-      "link": "https://www.9news.com/article/money/business-brief/ai-holiday-shopping-colorados-lunar-outpost-building-rovers-nasa/73-66b6d089-096c-4191-b269-dcc76925a841",
-      "source": "9News",
-      "pub_date": "2026-12-14T19:22:59+00:00",
-      "age_hours": 15.225806561388888,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
     }
   ]
 }
