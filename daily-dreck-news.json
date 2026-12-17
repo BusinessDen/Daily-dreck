@@ -1,60 +1,87 @@
 {
-  "fetched_date": "2026-12-16",
-  "fetched_at": "2026-12-16 22:55:49",
+  "fetched_date": "2026-12-17",
+  "fetched_at": "2026-12-17 03:04:17",
   "article_count": 20,
-  "breaking_count": 13,
+  "breaking_count": 7,
   "articles": [
+    {
+      "title": "Denver chef released from ICE custody",
+      "link": "https://www.9news.com/article/news/local/denver-restaurant-owner-released-from-ice-custody/73-964e1653-13fc-4e91-866a-07a9a3a71732",
+      "source": "9News",
+      "pub_date": "2026-12-17T00:52:26+00:00",
+      "age_hours": 2.193228304166667,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Colorado Springs Chamber CEO Johnna Reeder Kleymeyer to step down in June",
+      "link": "https://www.cpr.org/2026/12/16/colorado-springs-chamber-ceo-johnna-reeder-kleymeyer-steps-down/",
+      "source": "CPR",
+      "pub_date": "2026-12-16T23:26:49+00:00",
+      "age_hours": 3.6201262694444445,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Polis unveils new EV rebate as he prepares to leave office",
+      "link": "https://www.coloradopolitics.com/2026/12/16/polis-unveils-new-ev-rebate-as-he-prepares-to-leave-office/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-16T23:18:43+00:00",
+      "age_hours": 3.7554272025,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
     {
       "title": "Reservation app Resy unavailable after detecting 'suspicious activity'",
       "link": "https://www.9news.com/article/news/nation-world/resy-app-outage-suspicious-activity/507-550f0016-b0f5-45e1-a3d8-822a7e240c71",
       "source": "9News",
       "pub_date": "2026-12-16T22:43:37+00:00",
-      "age_hours": 0.19865322361111112,
+      "age_hours": 4.340172785,
       "breaking": true,
-      "time_ago": "11 min ago"
+      "time_ago": "4 hrs ago"
     },
     {
       "title": "Former National Western Center CEO gets $88K severance after five-month stint",
       "link": "https://denverite.com/2026/12/16/former-national-western-center-ceo-88k-severance/",
       "source": "Denverite",
       "pub_date": "2026-12-16T22:19:34+00:00",
-      "age_hours": 0.5993795802777778,
+      "age_hours": 4.740914081111111,
       "breaking": true,
-      "time_ago": "35 min ago"
-    },
-    {
-      "title": "Denver restaurant owner released from ICE custody",
-      "link": "https://www.9news.com/article/news/local/denver-restaurant-owner-released-from-ice-custody/73-964e1653-13fc-4e91-866a-07a9a3a71732",
-      "source": "9News",
-      "pub_date": "2026-12-16T21:46:48+00:00",
-      "age_hours": 1.145597713888889,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "time_ago": "4 hrs ago"
     },
     {
       "title": "Aurora prep sports schedule, 12.16.26",
       "link": "https://sentinelcolorado.com/sports/preps/prep-schedule/aurora-prep-sports-schedule-12-16-26/",
       "source": "Sentinel",
       "pub_date": "2026-12-16T21:24:55+00:00",
-      "age_hours": 1.511107835,
+      "age_hours": 5.652240395833333,
       "breaking": true,
-      "time_ago": "1 hrs ago"
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "Tax Increment Financing: What is TIF and how does it affect Broncos\u2019 plans for Burnham Yard?",
       "link": "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-burnham-yard-tif-tax-increment-financing/73-3fcaaf21-9cdc-4fb0-97bb-1e54652e3f96",
       "source": "9News",
       "pub_date": "2026-12-16T20:49:56+00:00",
-      "age_hours": 2.0933754994444445,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 6.234895043333334,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
       "title": "Brinkman Real Estate Expands Mountain West Portfolio",
       "link": "https://milehighcre.com/brinkman-real-estate-expands-mountain-west-portfolio-2/",
       "source": "Mile High CRE",
       "pub_date": "2026-12-16T20:23:31+00:00",
-      "age_hours": 2.5333228419444445,
+      "age_hours": 6.674966516111111,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "Macerich Sells 3 Retail Properties Near Broomfield Mall",
+      "link": "https://www.bisnow.com/news/denver/retail/retail-properties-near-broomfield-flatiron-crossing-sell-slated-for-redevelopment",
+      "source": "Bisnow",
+      "pub_date": "2026-12-16T19:51:42-05:00",
+      "age_hours": 2.2049855441666666,
       "breaking": true,
       "time_ago": "2 hrs ago"
     },
@@ -63,126 +90,99 @@
       "link": "https://coloradosun.com/2026/12/16/colorado-ev-rebates-boosted/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-16T18:31:46+00:00",
-      "age_hours": 4.395921109166666,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 8.537537383333333,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Vail Resorts\u2019 shareholder meeting kicks up a little chaos as outcome is unclear",
       "link": "https://www.cpr.org/2026/12/16/vail-resorts-shareholder-meeting-outcome-unclear/",
       "source": "CPR",
       "pub_date": "2026-12-16T18:21:46+00:00",
-      "age_hours": 4.562757337222223,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 8.704292974444444,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "New nonstop service launching between Denver and Dallas area",
       "link": "https://www.9news.com/article/travel/denver-international-airport/avelo-airlines-new-flights-denver-dallas-mckinney/73-b6cc6209-d85a-4ab2-8266-c45e781859fa",
       "source": "9News",
       "pub_date": "2026-12-16T18:17:04+00:00",
-      "age_hours": 4.641153318055556,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 8.782672860277778,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Broomfield Town Square permits revoked",
       "link": "https://bizwest.com/2026/12/16/broomfield-town-square-permits-revoked/",
       "source": "BizWest",
       "pub_date": "2026-12-16T18:03:37+00:00",
-      "age_hours": 4.864552721944444,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 9.006313383333334,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Fin-tech startup Straddle exits stealth to make moving money faster, more secure",
       "link": "https://bizwest.com/2026/12/16/fin-tech-startup-straddle-exits-stealth-to-make-moving-money-faster-more-secure/",
       "source": "BizWest",
       "pub_date": "2026-12-16T17:53:40+00:00",
-      "age_hours": 5.030386444166667,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 9.172147115277777,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Ag-tech company Halter raises $255M, boosts valuation to $5.3B",
       "link": "https://bizwest.com/2026/12/16/ag-tech-company-halter-raises-255m-boosts-valuation-to-5-3b/",
       "source": "BizWest",
       "pub_date": "2026-12-16T17:46:23+00:00",
-      "age_hours": 5.151775339722222,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 9.293536010555554,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Denver Construction Costs Rise 8.09% YOY, Outpacing National Average",
       "link": "https://milehighcre.com/denver-construction-costs-rise-8-09-yoy-outpacing-national-average/",
       "source": "Mile High CRE",
       "pub_date": "2026-12-16T17:29:14+00:00",
-      "age_hours": 5.438045080833334,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
-    },
-    {
-      "title": "Want to drive the Wienermobile? Oscar Mayer is hiring!",
-      "link": "https://www.9news.com/article/news/nation-world/oscar-mayer-hiring-wienermobile-drivers-how-to-apply-salary-information-qualifications/507-4307ba2f-b8de-4619-bd3d-f1a4037902ad",
-      "source": "9News",
-      "pub_date": "2026-12-16T16:44:04+00:00",
-      "age_hours": 6.191153367222222,
+      "age_hours": 9.579688755555557,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Denver considers changes to how sheriff\u2019s deputies are disciplined",
       "link": "https://kdvr.com/news/local/denver-considers-changes-to-how-sheriffs-deputies-are-disciplined/",
       "source": "Fox31",
       "pub_date": "2026-12-16T14:45:50+00:00",
-      "age_hours": 8.162040508333332,
+      "age_hours": 12.303301920833334,
       "breaking": false,
-      "time_ago": "8 hrs ago"
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "Missed Black Friday? These holiday gifts could be cheaper in December",
       "link": "https://www.denver7.com/dont-waste-your-money/missed-black-friday-these-holiday-gifts-could-be-cheaper-in-december",
       "source": "Denver7",
       "pub_date": "2026-12-16T11:39:44+00:00",
-      "age_hours": 11.263590346666666,
+      "age_hours": 15.404942817777778,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "Colorado lawmakers are poised to once again debate state subsidies for data centers",
       "link": "https://coloradosun.com/2026/12/16/colorado-data-centers-incentives-legislature/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-16T11:08:00+00:00",
-      "age_hours": 11.792032248888889,
+      "age_hours": 15.9336485225,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "As Colorado home sales hit a November low, here\u2019s how it may change in 2027",
       "link": "https://coloradosun.com/2026/12/16/colorado-home-sales-november-decline-low-forecast-2027/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-16T11:00:00+00:00",
-      "age_hours": 11.925365602777777,
+      "age_hours": 16.06698187611111,
       "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Colorado hemp businesses face \u201cexistential crisis\u201d after federal ban goes into effect",
-      "link": "https://coloradosun.com/2026/12/16/hemp-businesses-face-crisis-after-federal-ban/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-16T10:00:00+00:00",
-      "age_hours": 12.925365637499999,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "RCS buys D.C.-area office tower for $20.1M",
-      "link": "https://bizwest.com/2026/12/15/rcs-buys-d-c-area-office-tower-for-20-1m/",
-      "source": "BizWest",
-      "pub_date": "2026-12-16T02:34:23+00:00",
-      "age_hours": 20.35177534416667,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "16 hrs ago"
     }
   ]
 }
