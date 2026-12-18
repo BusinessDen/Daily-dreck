@@ -1,188 +1,188 @@
 {
   "fetched_date": "2026-12-18",
-  "fetched_at": "2026-12-18 19:32:36",
+  "fetched_at": "2026-12-18 23:24:34",
   "article_count": 20,
-  "breaking_count": 8,
+  "breaking_count": 17,
   "articles": [
+    {
+      "title": "Contractor is training staff at Hudson detention center while construction is on hold, ICE says",
+      "link": "https://coloradosun.com/2026/12/18/ice-says-contractor-is-training-staff-at-hudson-detention-center/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-18T22:55:45+00:00",
+      "age_hours": 0.4761383530555555,
+      "breaking": true,
+      "time_ago": "28 min ago"
+    },
+    {
+      "title": "Judge to rule \u2018shortly\u2019 on Greeley campaign-finance complaint",
+      "link": "https://bizwest.com/2026/12/18/judge-to-rule-shortly-on-greeley-campaign-finance-complaint/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T22:45:08+00:00",
+      "age_hours": 0.6527122566666667,
+      "breaking": true,
+      "time_ago": "39 min ago"
+    },
+    {
+      "title": "Vail concedes board seat to ex-Disney chief",
+      "link": "https://bizwest.com/2026/12/18/vail-concedes-board-seat-to-ex-disney-chief/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T22:39:26+00:00",
+      "age_hours": 0.7477128066666666,
+      "breaking": true,
+      "time_ago": "44 min ago"
+    },
+    {
+      "title": "Paul set to retire after 28 years at Elevations",
+      "link": "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T22:32:01+00:00",
+      "age_hours": 0.8713239505555556,
+      "breaking": true,
+      "time_ago": "52 min ago"
+    },
+    {
+      "title": "Reservation app Resy back online after major outage",
+      "link": "https://www.9news.com/article/news/nation-world/reservation-app-resy-service-restored/507-93717882-966b-4d50-83d2-80ed14db1e31",
+      "source": "9News",
+      "pub_date": "2026-12-18T22:27:55+00:00",
+      "age_hours": 0.9401743244444444,
+      "breaking": true,
+      "time_ago": "56 min ago"
+    },
+    {
+      "title": "Nederland slashes budget to cover Eldora acquisition costs",
+      "link": "https://bizwest.com/2026/12/18/nederland-slashes-budget-to-cover-eldora-acquisition-costs/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T22:26:40+00:00",
+      "age_hours": 0.9604906483333333,
+      "breaking": true,
+      "time_ago": "57 min ago"
+    },
+    {
+      "title": "Larimer, Broomfield post lowest local jobless rate",
+      "link": "https://bizwest.com/2026/12/18/larimer-broomfield-post-lowest-local-jobless-rate/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T22:21:09+00:00",
+      "age_hours": 1.052435121388889,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Man sentenced for tampering with body, evidence in Jax Gratton's death",
+      "link": "https://kdvr.com/news/local/man-sentenced-for-tampering-with-body-evidence-in-jax-grattons-death/",
+      "source": "Fox31",
+      "pub_date": "2026-12-18T22:20:00+00:00",
+      "age_hours": 1.0722433822222222,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Aurora tentatively OKs $2 million \u2018youth empowerment\u2019 center to combat gun violence",
+      "link": "https://sentinelcolorado.com/metro/aurora-tentatively-oks-2-million-youth-empowerment-center-to-combat-gun-violence/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-18T21:57:19+00:00",
+      "age_hours": 1.4504605708333334,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Colorado revenue forecast warns of volatility from ballot measures",
+      "link": "https://www.coloradopolitics.com/2026/12/18/colorado-revenue-forecast-warns-of-volatility-from-ballot-measures/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-18T21:32:30+00:00",
+      "age_hours": 1.8640542527777777,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Red Rocks ranks fifth in the world for attendance in 85th anniversary",
+      "link": "https://kdvr.com/news/local/red-rocks-ranks-fifth-in-the-world-for-attendance-in-85th-anniversary/",
+      "source": "Fox31",
+      "pub_date": "2026-12-18T21:17:31+00:00",
+      "age_hours": 2.1136324033333334,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "2 dead after early morning crash in Denver",
+      "link": "https://www.9news.com/article/traffic/denver-deadly-crash-quebec-street/73-7ce2bab5-d97a-45c5-9a3a-15752f6947f6",
+      "source": "9News",
+      "pub_date": "2026-12-18T20:55:02+00:00",
+      "age_hours": 2.488229943888889,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "2 measures to counter Amendment 87 by lowering tax rates clear hurdles",
+      "link": "https://www.coloradopolitics.com/2026/12/18/2-measures-to-counter-amendment-87-by-lowering-tax-rates-clear-hurdles/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-18T20:48:25+00:00",
+      "age_hours": 2.5987764908333335,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Vail\u2019s shareholders put a new person on the board after contentious proxy battle",
+      "link": "https://www.cpr.org/2026/12/18/vails-shareholders-new-board-proxy-battle/",
+      "source": "CPR",
+      "pub_date": "2026-12-18T19:48:38+00:00",
+      "age_hours": 3.5948264288888887,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
     {
       "title": "Denver\u2019s bikeway program needs better direction, auditor says",
       "link": "https://denverite.com/2026/12/18/denver-bikeways-audit/",
       "source": "Denverite",
       "pub_date": "2026-12-18T19:00:29+00:00",
-      "age_hours": 0.5315530644444445,
+      "age_hours": 4.397312647777778,
       "breaking": true,
-      "time_ago": "31 min ago"
+      "time_ago": "4 hrs ago"
     },
     {
       "title": "Revenue from Colorado\u2019s new graduated income tax system is highly unpredictable, state analysts warn",
       "link": "https://coloradosun.com/2026/12/18/graduated-income-tax-revenue-warning/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-18T18:21:50+00:00",
-      "age_hours": 1.1756825444444445,
+      "age_hours": 5.041416152222222,
       "breaking": true,
-      "time_ago": "1 hrs ago"
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "Denver police arrest 2 suspects in November homicide",
       "link": "https://kdvr.com/news/local/denver-police-arrest-2-suspects-in-november-homicide/",
       "source": "Fox31",
       "pub_date": "2026-12-18T17:54:22+00:00",
-      "age_hours": 1.6336808730555556,
+      "age_hours": 5.4994657575,
       "breaking": true,
-      "time_ago": "1 hrs ago"
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "Listen: Half of all Denver odor complaints are about dog food. Someone\u2019s doing something about it",
       "link": "https://www.cpr.org/2026/12/18/denver-odor-complaints-purina-pet-food-factory/",
       "source": "CPR",
       "pub_date": "2026-12-18T16:17:24+00:00",
-      "age_hours": 3.249637788888889,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 7.115382047222223,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "EDC\u2019s new CHIPS Zone in Weld to aid BAE, future firms",
       "link": "https://bizwest.com/2026/12/18/edcs-new-chips-zone-in-weld-county-to-aid-bae-future-firms/",
       "source": "BizWest",
       "pub_date": "2026-12-18T15:25:29+00:00",
-      "age_hours": 4.114502384166666,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 7.980212937222222,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Dumler named Berthoud\u2019s water utilities director",
       "link": "https://bizwest.com/2026/12/18/dumler-named-berthouds-water-utilities-director/",
       "source": "BizWest",
       "pub_date": "2026-12-18T15:18:25+00:00",
-      "age_hours": 4.232280600277778,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
-    },
-    {
-      "title": "Smucker\u2019s to increase production of Uncrustables",
-      "link": "https://bizwest.com/2026/12/18/smuckers-to-increase-production-of-uncrustables/",
-      "source": "BizWest",
-      "pub_date": "2026-12-18T14:54:16+00:00",
-      "age_hours": 4.634780626666666,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
-    },
-    {
-      "title": "Elizabeth Holmes seeks prison release by alleging the jury didn\u2019t see everything related to her case",
-      "link": "https://sentinelcolorado.com/nation-world/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-18T13:31:07+00:00",
-      "age_hours": 6.021360858055555,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "'Not as described': Fake online stores targeting holiday shoppers",
-      "link": "https://www.denver7.com/dont-waste-your-money/not-as-described-fake-online-stores-targeting-holiday-shoppers",
-      "source": "Denver7",
-      "pub_date": "2026-12-18T11:48:44+00:00",
-      "age_hours": 7.727544993333333,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-      "link": "https://www.9news.com/article/news/nation-world/major-us-retailers-pull-ai-chatbot-toys/507-95a8c0b5-f1ac-4d48-b34a-61924f7018f5",
-      "source": "9News",
-      "pub_date": "2026-12-18T11:46:46+00:00",
-      "age_hours": 7.760220921944445,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Colorado\u2019s largest reservoirs hit record lows heading into the new year",
-      "link": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-18T11:16:00+00:00",
-      "age_hours": 8.27290479888889,
+      "age_hours": 8.097990750555557,
       "breaking": false,
       "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Colorado utility commission OKs tariff on data centers to prevent raising Xcel customers\u2019 bills",
-      "link": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-18T11:10:00+00:00",
-      "age_hours": 8.37290540138889,
-      "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Colorado lawmakers want new rules for Waymo and other driverless cars",
-      "link": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-18T10:00:00+00:00",
-      "age_hours": 9.539572097222223,
-      "breaking": false,
-      "time_ago": "9 hrs ago"
-    },
-    {
-      "title": "Coming Soon: Mizu Izakaya latest to join DTC development",
-      "link": "https://www.westword.com/food-drink/coming-soon-mizu-izakaya-latest-to-join-dtc-development-40975918/",
-      "source": "Westword",
-      "pub_date": "2026-12-18T07:59:00-07:00",
-      "age_hours": 4.556480693888889,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
-    },
-    {
-      "title": "'We just need that bridge fixed' | Cafe and gift shop owner pushes through Highway 72 closure",
-      "link": "https://www.9news.com/article/travel/we-just-need-that-bridge-fixed-cafe-and-gift-shop-owner-pushes-through-highway-72-closure/73-ba76a555-08d0-4b61-a9e0-f7b57bb7b5bf",
-      "source": "9News",
-      "pub_date": "2026-12-18T04:20:36+00:00",
-      "age_hours": 15.196332055000001,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "2 measures to counter Amendment 87 by lowering tax rates clear hurdles",
-      "link": "https://www.coloradopolitics.com/2026/12/17/2-measures-to-counter-amendment-87-by-lowering-tax-rates-clear-hurdles/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-18T04:05:43+00:00",
-      "age_hours": 15.444675876666667,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "\u2018We miss AG\u2019: Nuggets fans react to Aaron Gordon\u2019s trade to the Clippers",
-      "link": "https://kdvr.com/sports/denver-nuggets/we-miss-ag-nuggets-fans-react-to-aaron-gordons-trade-to-the-clippers/",
-      "source": "Fox31",
-      "pub_date": "2026-12-18T02:51:35+00:00",
-      "age_hours": 16.680069815,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "Tax breaks for Broncos Burnham Yard stadium advances but final price not set",
-      "link": "https://www.9news.com/article/news/local/tax-breaks-broncos-burnham-yard-stadium/73-c253ed19-fc9e-42ab-9611-2be9da5243c9",
-      "source": "9News",
-      "pub_date": "2026-12-18T01:34:19+00:00",
-      "age_hours": 17.96772095722222,
-      "breaking": false,
-      "time_ago": "17 hrs ago"
-    },
-    {
-      "title": "Denver airport CEO says he'd put up a camera to watch ICE flights if the mayor's office approves",
-      "link": "https://www.9news.com/article/news/investigations/denver-airport-ceo-camera-ice-flights/73-c5b446a5-c623-4313-9474-588fcea7fd15",
-      "source": "9News",
-      "pub_date": "2026-12-18T01:32:10+00:00",
-      "age_hours": 18.00355429361111,
-      "breaking": false,
-      "time_ago": "18 hrs ago"
-    },
-    {
-      "title": "RTD board names Angel Pe\u00f1a as preferred candidate for CEO",
-      "link": "https://www.9news.com/article/money/business/rtd-board-names-angel-pena-preferred-ceo/73-0c5c6024-6e2b-4d3b-9aec-70d07c518f7f",
-      "source": "9News",
-      "pub_date": "2026-12-18T00:38:00+00:00",
-      "age_hours": 18.906332118333335,
-      "breaking": false,
-      "time_ago": "18 hrs ago"
     }
   ]
 }
