@@ -1,60 +1,132 @@
 {
   "fetched_date": "2026-12-18",
-  "fetched_at": "2026-12-18 14:45:18",
+  "fetched_at": "2026-12-18 19:32:36",
   "article_count": 20,
-  "breaking_count": 6,
+  "breaking_count": 8,
   "articles": [
+    {
+      "title": "Denver\u2019s bikeway program needs better direction, auditor says",
+      "link": "https://denverite.com/2026/12/18/denver-bikeways-audit/",
+      "source": "Denverite",
+      "pub_date": "2026-12-18T19:00:29+00:00",
+      "age_hours": 0.5315530644444445,
+      "breaking": true,
+      "time_ago": "31 min ago"
+    },
+    {
+      "title": "Revenue from Colorado\u2019s new graduated income tax system is highly unpredictable, state analysts warn",
+      "link": "https://coloradosun.com/2026/12/18/graduated-income-tax-revenue-warning/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-18T18:21:50+00:00",
+      "age_hours": 1.1756825444444445,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Denver police arrest 2 suspects in November homicide",
+      "link": "https://kdvr.com/news/local/denver-police-arrest-2-suspects-in-november-homicide/",
+      "source": "Fox31",
+      "pub_date": "2026-12-18T17:54:22+00:00",
+      "age_hours": 1.6336808730555556,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Listen: Half of all Denver odor complaints are about dog food. Someone\u2019s doing something about it",
+      "link": "https://www.cpr.org/2026/12/18/denver-odor-complaints-purina-pet-food-factory/",
+      "source": "CPR",
+      "pub_date": "2026-12-18T16:17:24+00:00",
+      "age_hours": 3.249637788888889,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "EDC\u2019s new CHIPS Zone in Weld to aid BAE, future firms",
+      "link": "https://bizwest.com/2026/12/18/edcs-new-chips-zone-in-weld-county-to-aid-bae-future-firms/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T15:25:29+00:00",
+      "age_hours": 4.114502384166666,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Dumler named Berthoud\u2019s water utilities director",
+      "link": "https://bizwest.com/2026/12/18/dumler-named-berthouds-water-utilities-director/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T15:18:25+00:00",
+      "age_hours": 4.232280600277778,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Smucker\u2019s to increase production of Uncrustables",
+      "link": "https://bizwest.com/2026/12/18/smuckers-to-increase-production-of-uncrustables/",
+      "source": "BizWest",
+      "pub_date": "2026-12-18T14:54:16+00:00",
+      "age_hours": 4.634780626666666,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
     {
       "title": "Elizabeth Holmes seeks prison release by alleging the jury didn\u2019t see everything related to her case",
       "link": "https://sentinelcolorado.com/nation-world/nation/elizabeth-holmes-seeks-prison-release-by-alleging-the-jury-didnt-see-everything-related-to-her-case/",
       "source": "Sentinel",
       "pub_date": "2026-12-18T13:31:07+00:00",
-      "age_hours": 1.2322038794444443,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 6.021360858055555,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
       "title": "'Not as described': Fake online stores targeting holiday shoppers",
       "link": "https://www.denver7.com/dont-waste-your-money/not-as-described-fake-online-stores-targeting-holiday-shoppers",
       "source": "Denver7",
       "pub_date": "2026-12-18T11:48:44+00:00",
-      "age_hours": 2.9383829397222225,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 7.727544993333333,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
       "link": "https://www.9news.com/article/news/nation-world/major-us-retailers-pull-ai-chatbot-toys/507-95a8c0b5-f1ac-4d48-b34a-61924f7018f5",
       "source": "9News",
       "pub_date": "2026-12-18T11:46:46+00:00",
-      "age_hours": 2.9710015083333334,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 7.760220921944445,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Colorado\u2019s largest reservoirs hit record lows heading into the new year",
       "link": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-18T11:16:00+00:00",
-      "age_hours": 3.483604311388889,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 8.27290479888889,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Colorado utility commission OKs tariff on data centers to prevent raising Xcel customers\u2019 bills",
-      "link": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/",
+      "link": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-18T11:10:00+00:00",
-      "age_hours": 3.583604928611111,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 8.37290540138889,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Colorado lawmakers want new rules for Waymo and other driverless cars",
       "link": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-18T10:00:00+00:00",
-      "age_hours": 4.750271625277778,
+      "age_hours": 9.539572097222223,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
+    },
+    {
+      "title": "Coming Soon: Mizu Izakaya latest to join DTC development",
+      "link": "https://www.westword.com/food-drink/coming-soon-mizu-izakaya-latest-to-join-dtc-development-40975918/",
+      "source": "Westword",
+      "pub_date": "2026-12-18T07:59:00-07:00",
+      "age_hours": 4.556480693888889,
       "breaking": true,
       "time_ago": "4 hrs ago"
     },
@@ -63,126 +135,54 @@
       "link": "https://www.9news.com/article/travel/we-just-need-that-bridge-fixed-cafe-and-gift-shop-owner-pushes-through-highway-72-closure/73-ba76a555-08d0-4b61-a9e0-f7b57bb7b5bf",
       "source": "9News",
       "pub_date": "2026-12-18T04:20:36+00:00",
-      "age_hours": 10.407112641944446,
+      "age_hours": 15.196332055000001,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "2 measures to counter Amendment 87 by lowering tax rates clear hurdles",
       "link": "https://www.coloradopolitics.com/2026/12/17/2-measures-to-counter-amendment-87-by-lowering-tax-rates-clear-hurdles/",
       "source": "CO Politics",
       "pub_date": "2026-12-18T04:05:43+00:00",
-      "age_hours": 10.655515348611111,
+      "age_hours": 15.444675876666667,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "\u2018We miss AG\u2019: Nuggets fans react to Aaron Gordon\u2019s trade to the Clippers",
       "link": "https://kdvr.com/sports/denver-nuggets/we-miss-ag-nuggets-fans-react-to-aaron-gordons-trade-to-the-clippers/",
       "source": "Fox31",
       "pub_date": "2026-12-18T02:51:35+00:00",
-      "age_hours": 11.89090997388889,
+      "age_hours": 16.680069815,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "Tax breaks for Broncos Burnham Yard stadium advances but final price not set",
       "link": "https://www.9news.com/article/news/local/tax-breaks-broncos-burnham-yard-stadium/73-c253ed19-fc9e-42ab-9611-2be9da5243c9",
       "source": "9News",
       "pub_date": "2026-12-18T01:34:19+00:00",
-      "age_hours": 13.178501543333335,
+      "age_hours": 17.96772095722222,
       "breaking": false,
-      "time_ago": "13 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Denver airport CEO says he'd put up a camera to watch ICE flights if the mayor's office approves",
       "link": "https://www.9news.com/article/news/investigations/denver-airport-ceo-camera-ice-flights/73-c5b446a5-c623-4313-9474-588fcea7fd15",
       "source": "9News",
       "pub_date": "2026-12-18T01:32:10+00:00",
-      "age_hours": 13.214334879722221,
+      "age_hours": 18.00355429361111,
       "breaking": false,
-      "time_ago": "13 hrs ago"
+      "time_ago": "18 hrs ago"
     },
     {
       "title": "RTD board names Angel Pe\u00f1a as preferred candidate for CEO",
       "link": "https://www.9news.com/article/money/business/rtd-board-names-angel-pena-preferred-ceo/73-0c5c6024-6e2b-4d3b-9aec-70d07c518f7f",
       "source": "9News",
       "pub_date": "2026-12-18T00:38:00+00:00",
-      "age_hours": 14.117112702222222,
+      "age_hours": 18.906332118333335,
       "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "Broomfield Police find 4.5k of stolen property, arrests man",
-      "link": "https://kdvr.com/news/local/broomfield-police-find-4-5k-of-stolen-property-arrests-man/",
-      "source": "Fox31",
-      "pub_date": "2026-12-18T00:32:50+00:00",
-      "age_hours": 14.203410029722221,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "ULI Colorado Highlights Downtown Denver\u2019s Redevelopment and Adaptive Reuse Momentum",
-      "link": "https://milehighcre.com/uli-colorado-highlights-downtown-denvers-redevelopment-and-adaptive-reuse-momentum/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-12-17T23:19:21+00:00",
-      "age_hours": 15.4277007825,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "3 RTD employee deaths under investigation by Denver police fentanyl unit",
-      "link": "https://kdvr.com/news/local/3-rtd-employee-deaths-under-investigation-by-denver-police-fentanyl-unit/",
-      "source": "Fox31",
-      "pub_date": "2026-12-17T23:17:01+00:00",
-      "age_hours": 15.467021036944445,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Denver sports bar could lose license over alleged probation violation",
-      "link": "https://kdvr.com/news/local/denver-sports-bar-could-lose-license-over-alleged-probation-violation/",
-      "source": "Fox31",
-      "pub_date": "2026-12-17T23:12:43+00:00",
-      "age_hours": 15.538687819166666,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Denver students lead '10 Days of Giving' for people in need",
-      "link": "https://www.9news.com/article/news/education/denver-odyssey-school-gives-back-charity/73-c262c9a7-b6da-48da-9a55-d4e193fe1fe4",
-      "source": "9News",
-      "pub_date": "2026-12-17T23:10:44+00:00",
-      "age_hours": 15.571557189444446,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Porch theft suspects linked to Castle Rock retail heist; 1 more suspect sought",
-      "link": "https://kdvr.com/news/local/porch-theft-suspects-linked-to-castle-rock-retail-heist-1-more-suspect-sought/",
-      "source": "Fox31",
-      "pub_date": "2026-12-17T22:11:33+00:00",
-      "age_hours": 16.5581322175,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "State OKs incentives for company eyeing expansion in Larimer",
-      "link": "https://bizwest.com/2026/12/17/state-oks-incentives-for-company-eyeing-expansion-in-larimer/",
-      "source": "BizWest",
-      "pub_date": "2026-12-17T22:00:40+00:00",
-      "age_hours": 16.73879409138889,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "Years in the making, Colorado\u2019s AI law to take effect Jan. 1",
-      "link": "https://www.coloradopolitics.com/2026/12/17/years-in-the-making-colorados-landmark-ai-law-to-take-effect-jan-1/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-17T21:58:35+00:00",
-      "age_hours": 16.774404316111113,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "18 hrs ago"
     }
   ]
 }
