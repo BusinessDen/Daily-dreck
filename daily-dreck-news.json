@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-17",
-  "fetched_at": "2026-12-17 21:51:41",
+  "fetched_date": "2026-12-18",
+  "fetched_at": "2026-12-18 01:16:10",
   "article_count": 20,
-  "breaking_count": 9,
+  "breaking_count": 15,
   "articles": [
+    {
+      "title": "RTD board names Angel Pe\u00f1a as preferred candidate for CEO",
+      "link": "https://www.9news.com/article/money/business/rtd-board-names-angel-pena-preferred-ceo/73-0c5c6024-6e2b-4d3b-9aec-70d07c518f7f",
+      "source": "9News",
+      "pub_date": "2026-12-18T00:38:00+00:00",
+      "age_hours": 0.6315814977777778,
+      "breaking": true,
+      "time_ago": "37 min ago"
+    },
+    {
+      "title": "Broomfield Police find 4.5k of stolen property, arrests man",
+      "link": "https://kdvr.com/news/local/broomfield-police-find-4-5k-of-stolen-property-arrests-man/",
+      "source": "Fox31",
+      "pub_date": "2026-12-18T00:32:50+00:00",
+      "age_hours": 0.7178271211111111,
+      "breaking": true,
+      "time_ago": "43 min ago"
+    },
+    {
+      "title": "ULI Colorado Highlights Downtown Denver\u2019s Redevelopment and Adaptive Reuse Momentum",
+      "link": "https://milehighcre.com/uli-colorado-highlights-downtown-denvers-redevelopment-and-adaptive-reuse-momentum/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-17T23:19:21+00:00",
+      "age_hours": 1.9421798933333334,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "3 RTD employee deaths under investigation by Denver police fentanyl unit",
+      "link": "https://kdvr.com/news/local/3-rtd-employee-deaths-under-investigation-by-denver-police-fentanyl-unit/",
+      "source": "Fox31",
+      "pub_date": "2026-12-17T23:17:01+00:00",
+      "age_hours": 1.9814380758333332,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Denver sports bar could lose license over alleged probation violation",
+      "link": "https://kdvr.com/news/local/denver-sports-bar-could-lose-license-over-alleged-probation-violation/",
+      "source": "Fox31",
+      "pub_date": "2026-12-17T23:12:43+00:00",
+      "age_hours": 2.053104913055556,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver students lead '10 Days of Giving' for people in need",
+      "link": "https://www.9news.com/article/news/education/denver-odyssey-school-gives-back-charity/73-c262c9a7-b6da-48da-9a55-d4e193fe1fe4",
+      "source": "9News",
+      "pub_date": "2026-12-17T23:10:44+00:00",
+      "age_hours": 2.0860260244444446,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Police say suspected driver identified after fatal Thursday hit-and-run kills Aurora teen",
+      "link": "https://sentinelcolorado.com/metro/police-say-suspected-driver-identified-after-fatal-thursday-hit-and-run-kills-aurora-teen/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-17T22:17:20+00:00",
+      "age_hours": 2.9764280097222224,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Porch theft suspects linked to Castle Rock retail heist; 1 more suspect sought",
+      "link": "https://kdvr.com/news/local/porch-theft-suspects-linked-to-castle-rock-retail-heist-1-more-suspect-sought/",
+      "source": "Fox31",
+      "pub_date": "2026-12-17T22:11:33+00:00",
+      "age_hours": 3.072549268611111,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Three sisters open second homey Vietnamese T\u00ed Cafe on Aurora\u2019s Havana Street",
+      "link": "https://sentinelcolorado.com/metro/three-sisters-open-second-homey-vietnamese-ti-cafe-on-auroras-havana-street/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-17T22:04:23+00:00",
+      "age_hours": 3.192261577777778,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "State OKs incentives for company eyeing expansion in Larimer",
+      "link": "https://bizwest.com/2026/12/17/state-oks-incentives-for-company-eyeing-expansion-in-larimer/",
+      "source": "BizWest",
+      "pub_date": "2026-12-17T22:00:40+00:00",
+      "age_hours": 3.253281556666667,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Years in the making, Colorado\u2019s AI law to take effect Jan. 1",
+      "link": "https://www.coloradopolitics.com/2026/12/17/years-in-the-making-colorados-landmark-ai-law-to-take-effect-jan-1/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-17T21:58:35+00:00",
+      "age_hours": 3.2888108738888886,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "EDC grants $1.8 million to boost state\u2019s quantum industry",
+      "link": "https://bizwest.com/2026/12/17/edc-grants-1-8-million-to-boost-states-quantum-industry/",
+      "source": "BizWest",
+      "pub_date": "2026-12-17T21:52:56+00:00",
+      "age_hours": 3.382170460833333,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
     {
       "title": "Colorado energy report echoes 2024 oil and gas permit warnings",
       "link": "https://www.coloradopolitics.com/2026/12/17/colorado-energy-report-echoes-2024-oil-and-gas-permit-warnings/",
       "source": "CO Politics",
       "pub_date": "2026-12-17T21:45:10+00:00",
-      "age_hours": 0.1053341336111111,
+      "age_hours": 3.5124220925,
       "breaking": true,
-      "time_ago": "6 min ago"
+      "time_ago": "3 hrs ago"
     },
     {
       "title": "Spirit House Exhibit at MCA Denver tells otherworldly family stories",
       "link": "https://www.cpr.org/2026/12/17/spirit-house-exhibit-mca-denver-family-stories/",
       "source": "CPR",
       "pub_date": "2026-12-17T21:32:10+00:00",
-      "age_hours": 0.32160520583333335,
+      "age_hours": 3.728774593611111,
       "breaking": true,
-      "time_ago": "19 min ago"
+      "time_ago": "3 hrs ago"
     },
     {
       "title": "Mile High Transactions Report Week Ending 12.18.26",
       "link": "https://milehighcre.com/mile-high-transactions-report-week-ending-12-18-26/",
       "source": "Mile High CRE",
       "pub_date": "2026-12-17T20:51:06+00:00",
-      "age_hours": 1.0058305075,
+      "age_hours": 4.413013247777777,
       "breaking": true,
-      "time_ago": "1 hrs ago"
+      "time_ago": "4 hrs ago"
     },
     {
       "title": "Denver Real Estate Firm Leaves Cherry Creek for Downtown",
       "link": "https://milehighcre.com/denver-real-estate-firm-leaves-cherry-creek-for-downtown/",
       "source": "Mile High CRE",
       "pub_date": "2026-12-17T18:28:58+00:00",
-      "age_hours": 3.3747194122222224,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 6.781902144999999,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
       "title": "LaPour Announces Record-Setting Sale of Creekside Centennial Tech Center",
       "link": "https://milehighcre.com/lapour-announces-record-setting-sale-of-creekside-centennial-tech-center/",
       "source": "Mile High CRE",
       "pub_date": "2026-12-17T18:16:14+00:00",
-      "age_hours": 3.586941643888889,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 6.994124375555556,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
-      "title": "Denver group advances $575m tax proposal for area around new Broncos stadium",
-      "link": "https://kdvr.com/news/local/denver-group-advances-575m-tax-proposal-for-area-around-new-broncos-stadium/",
+      "title": "Burnham Yard plan advances amid questions on taxes around future Broncos site",
+      "link": "https://kdvr.com/news/local/burnham-yard-plan-advances-amid-questions-on-taxes-around-future-broncos-site/",
       "source": "Fox31",
       "pub_date": "2026-12-17T18:05:18+00:00",
-      "age_hours": 3.7696262566666667,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 7.176716093055555,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Commerce secretary says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
       "link": "https://www.9news.com/article/news/nation-world/alice-huang-chinese-businesswoman-nvidia-scandal-will-soon-be-indicted-justice-department/507-2ffbbf08-6eef-416a-9ce5-563142ea112d",
       "source": "9News",
       "pub_date": "2026-12-17T16:16:17+00:00",
-      "age_hours": 5.586365040277777,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 8.993526158055555,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Colorado\u2019s newest Christmas train rolls into Granby museum",
       "link": "https://www.9news.com/article/life/holidays/holiday-guide/moffat-railroad-christmas-train-museum/73-bfabdbf9-2cd2-4b25-b247-130406dfa498",
       "source": "9News",
       "pub_date": "2026-12-17T15:56:55+00:00",
-      "age_hours": 5.909142888333333,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
-    },
-    {
-      "title": "Broncos playoff tickets now on sale: Looking at the AFC playoff picture",
-      "link": "https://www.9news.com/article/sports/nfl/denver-broncos/denver-broncos-playoff-tickets-on-sale/73-c599b315-6c73-4342-875d-50fa136997d5",
-      "source": "9News",
-      "pub_date": "2026-12-17T15:49:59+00:00",
-      "age_hours": 6.0246984986111105,
+      "age_hours": 9.316303994166667,
       "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Xcimer, PRPA explore developing commercial laser-fusion power plant",
-      "link": "https://bizwest.com/2026/12/17/xcimer-prpa-explore-developing-commercial-laser-fusion-power-plant/",
-      "source": "BizWest",
-      "pub_date": "2026-12-17T15:09:31+00:00",
-      "age_hours": 6.6986106925,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "New FAA approvals expand Gogo Galileo access for business aircraft",
-      "link": "https://bizwest.com/2026/12/17/new-faa-approvals-expand-gogo-galileo-access-for-business-aircraft/",
-      "source": "BizWest",
-      "pub_date": "2026-12-17T15:03:58+00:00",
-      "age_hours": 6.791111231944445,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "What to do in Colorado this week: RL Grime and Ullr Fest in Breckenridge",
-      "link": "https://coloradosun.com/2026/12/17/whats-happening-in-colorado-rockstar-energy-open-ullr-fest/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-17T15:00:00+00:00",
-      "age_hours": 6.857569998055556,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Boulder sends nearly $7 million to area nonprofits",
-      "link": "https://bizwest.com/2026/12/17/boulder-sends-nearly-7-million-to-area-nonprofits/",
-      "source": "BizWest",
-      "pub_date": "2026-12-17T14:57:01+00:00",
-      "age_hours": 6.906944597777779,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Outgoing EatDenver head reflects on Denver\u2019s dining scene",
-      "link": "https://www.westword.com/food-drink/outgoing-eatdenver-head-denver-reflections-40975483/",
-      "source": "Westword",
-      "pub_date": "2026-12-17T14:00:00-07:00",
-      "age_hours": 0.8579871094444443,
-      "breaking": true,
-      "time_ago": "51 min ago"
-    },
-    {
-      "title": "Colorado regulators reluctantly extend life of coal-fired power plant in Pueblo",
-      "link": "https://coloradosun.com/2026/12/17/comanche-2-pueblo-data-center-demands-xcel-energy/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-17T11:19:00+00:00",
-      "age_hours": 10.540903366666665,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "This Denver landlord is betting that dirt cheap rent is the answer to filling empty downtown office buildings",
-      "link": "https://denverite.com/2026/12/17/downtown-office-buildings-malman-real-estate/",
-      "source": "Denverite",
-      "pub_date": "2026-12-17T11:05:00+00:00",
-      "age_hours": 10.774315037500001,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Sheridan School District prepares for possibility of state intervention because of low academic performance",
-      "link": "https://coloradosun.com/2026/12/17/sheridan-school-district-prepares-for-possible-state-takeover/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-17T10:58:00+00:00",
-      "age_hours": 10.890904015,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Here\u2019s what the Broncos want all that tax money for",
-      "link": "https://denverite.com/2026/12/16/heres-what-the-broncos-want-all-that-tax-money-for/",
-      "source": "Denverite",
-      "pub_date": "2026-12-17T04:02:33+00:00",
-      "age_hours": 17.815148396111113,
-      "breaking": false,
-      "time_ago": "17 hrs ago"
-    },
-    {
-      "title": "Arapahoe County approves land use changes to adhere to state law",
-      "link": "https://www.coloradopolitics.com/2026/12/16/arapahoe-county-approves-land-use-changes-to-adhere-to-state-law/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-17T01:26:43+00:00",
-      "age_hours": 20.412834213888885,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Polis unveils new EV rebate as he prepares to leave office",
-      "link": "https://www.coloradopolitics.com/2026/12/16/polis-unveils-new-ev-rebate-as-he-prepares-to-leave-office/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-16T23:18:43+00:00",
-      "age_hours": 22.54616760277778,
-      "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "9 hrs ago"
     }
   ]
 }
