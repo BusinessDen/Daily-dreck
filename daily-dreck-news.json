@@ -1,105 +1,123 @@
 {
   "fetched_date": "2026-12-20",
-  "fetched_at": "2026-12-20 14:08:13",
+  "fetched_at": "2026-12-20 19:06:50",
   "article_count": 20,
-  "breaking_count": 1,
+  "breaking_count": 2,
   "articles": [
+    {
+      "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+      "link": "https://sentinelcolorado.com/nation-world/nation/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-20T17:04:02+00:00",
+      "age_hours": 2.0465386133333334,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Quid pro Broe?",
+      "link": "https://bizwest.com/2026/12/20/quid-pro-broe/",
+      "source": "BizWest",
+      "pub_date": "2026-12-20T16:59:58+00:00",
+      "age_hours": 2.1139415294444444,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
     {
       "title": "Carman: The revenue jackpot promised from the new Broncos stadium is magical thinking",
       "link": "https://coloradosun.com/2026/12/20/denver-broncos-stadium-opinion-carman-2/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-20T10:02:00+00:00",
-      "age_hours": 4.0987683497222225,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 9.080174736388889,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Angel Tree volunteers deliver hundreds of Christmas gifts across the Denver metro",
       "link": "https://kdvr.com/news/local/angel-tree-volunteers-deliver-hundreds-of-christmas-gifts-across-the-denver-metro/",
       "source": "Fox31",
       "pub_date": "2026-12-19T22:48:53+00:00",
-      "age_hours": 15.317840926944443,
+      "age_hours": 20.29892075527778,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "Gov. Jared Polis reflects on victories, setbacks and his legacy",
       "link": "https://www.coloradopolitics.com/2026/12/19/gov-jared-polis-reflects-on-victories-setbacks-and-his-legacy/",
       "source": "CO Politics",
       "pub_date": "2026-12-19T22:06:20+00:00",
-      "age_hours": 16.027241849166664,
+      "age_hours": 21.00819679111111,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "Dementia Together founder wins AARP award",
       "link": "https://bizwest.com/2026/12/19/dementia-together-founder-wins-aarp-award/",
       "source": "BizWest",
       "pub_date": "2026-12-19T19:35:51+00:00",
-      "age_hours": 18.534135893888887,
+      "age_hours": 23.515885985277777,
       "breaking": false,
-      "time_ago": "18 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Frontier Academy donates $6,476 to Greeley-Weld Habitat",
       "link": "https://bizwest.com/2026/12/19/frontier-academy-donates-6476-to-greeley-weld-habitat/",
       "source": "BizWest",
       "pub_date": "2026-12-19T19:25:01+00:00",
-      "age_hours": 18.714692021666664,
+      "age_hours": 23.696441885555558,
       "breaking": false,
-      "time_ago": "18 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Boulder County, partners awarded $1.06M for homeless services",
       "link": "https://bizwest.com/2026/12/19/boulder-county-partners-awarded-1-06m-for-homeless-services/",
       "source": "BizWest",
       "pub_date": "2026-12-19T19:15:16+00:00",
-      "age_hours": 18.877192055555554,
+      "age_hours": 23.85894190861111,
       "breaking": false,
-      "time_ago": "18 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "An 18-year-old man shot, injured Friday at central Aurora apartment",
       "link": "https://sentinelcolorado.com/metro/police-courts/an-18-year-old-man-shot-injured-friday-at-central-aurora-apartment/",
       "source": "Sentinel",
       "pub_date": "2026-12-19T19:06:20+00:00",
-      "age_hours": 19.027320482777778,
+      "age_hours": 24.00820550555556,
       "breaking": false,
-      "time_ago": "19 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Healing Warriors seeks $50,000 in year-end campaign",
       "link": "https://bizwest.com/2026/12/19/healing-warriors-seeks-50000-in-year-end-campaign/",
       "source": "BizWest",
       "pub_date": "2026-12-19T18:58:18+00:00",
-      "age_hours": 19.159969869444442,
+      "age_hours": 24.14171971222222,
       "breaking": false,
-      "time_ago": "19 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "National Retail Federation estimates record number of Super Saturday shoppers",
       "link": "https://www.9news.com/article/news/nation-world/national-retail-federation-record-super-saturday-holiday-shoppers/507-903b285e-f3f8-4aa8-8b58-d545ef3a2c80",
       "source": "9News",
       "pub_date": "2026-12-19T16:14:40+00:00",
-      "age_hours": 21.887874687222222,
+      "age_hours": 26.869117395000004,
       "breaking": false,
-      "time_ago": "21 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Trump administration to keep ban on new oil and gas development near historic Chaco park",
       "link": "https://www.9news.com/article/news/nation-world/trump-administration-ban-new-oil-gas-development-historic-chaco-park/507-0410ea50-b89c-4c52-8e91-8ac55c5c7808",
       "source": "9News",
       "pub_date": "2026-12-19T14:49:39+00:00",
-      "age_hours": 23.304819139444444,
+      "age_hours": 28.286061844444443,
       "breaking": false,
-      "time_ago": "23 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "What\u2019s Working: 177 occupations made Colorado\u2019s top jobs list for growth, despite AI headwinds",
       "link": "https://coloradosun.com/2026/12/19/colorado-top-jobs-wages-growth-ai/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-19T11:00:00+00:00",
-      "age_hours": 27.132101750555556,
+      "age_hours": 32.113508118333336,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,7 +126,7 @@
       "link": "https://www.cpr.org/2026/12/19/a-christmas-carol-mother-daughter-actors/",
       "source": "CPR",
       "pub_date": "2026-12-19T11:00:00+00:00",
-      "age_hours": 27.132238376666667,
+      "age_hours": 32.113547332222225,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -117,7 +135,7 @@
       "link": "https://www.westword.com/food-drink/denver-openings-closings-this-week-early-christmas-40976083/",
       "source": "Westword",
       "pub_date": "2026-12-19T07:00:00-07:00",
-      "age_hours": 24.13264753388889,
+      "age_hours": 29.11365168111111,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -126,7 +144,7 @@
       "link": "https://sentinelcolorado.com/metro/weiser-colorado-leaders-urge-support-of-muslims-following-milwaukee-mosque-attack/",
       "source": "Sentinel",
       "pub_date": "2026-12-19T06:12:57+00:00",
-      "age_hours": 31.91704291222222,
+      "age_hours": 36.897927878611114,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -135,7 +153,7 @@
       "link": "https://www.9news.com/article/news/local/local-politics/denver-littleton-mayors-bow-mar-holiday-lights-gate/73-5df98032-8f21-4be5-922b-01c32beb47c4",
       "source": "9News",
       "pub_date": "2026-12-19T02:13:02+00:00",
-      "age_hours": 35.9150969475,
+      "age_hours": 40.89633964166667,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -144,7 +162,7 @@
       "link": "https://bizwest.com/2026/12/18/jury-says-windsor-didnt-violate-wastewater-pact-with-greeley/",
       "source": "BizWest",
       "pub_date": "2026-12-19T00:37:25+00:00",
-      "age_hours": 37.50802546972222,
+      "age_hours": 42.48977528805556,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -153,7 +171,7 @@
       "link": "https://kdvr.com/news/local/colorado-veteran-loses-12-llamas-in-reported-dog-attack-faces-uncertain-future-for-business/",
       "source": "Fox31",
       "pub_date": "2026-12-18T23:44:28+00:00",
-      "age_hours": 38.39145208805555,
+      "age_hours": 43.372531906944445,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -162,25 +180,7 @@
       "link": "https://bizwest.com/2026/12/18/judge-to-rule-shortly-on-greeley-campaign-finance-complaint/",
       "source": "BizWest",
       "pub_date": "2026-12-18T22:45:08+00:00",
-      "age_hours": 39.379414395000005,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Vail concedes board seat to ex-Disney chief",
-      "link": "https://bizwest.com/2026/12/18/vail-concedes-board-seat-to-ex-disney-chief/",
-      "source": "BizWest",
-      "pub_date": "2026-12-18T22:39:26+00:00",
-      "age_hours": 39.474414431388894,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Paul set to retire after 28 years at Elevations",
-      "link": "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/",
-      "source": "BizWest",
-      "pub_date": "2026-12-18T22:32:01+00:00",
-      "age_hours": 39.59802557222223,
+      "age_hours": 44.36116420194445,
       "breaking": false,
       "time_ago": "1 day ago"
     }
