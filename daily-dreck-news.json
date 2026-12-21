@@ -1,188 +1,188 @@
 {
   "fetched_date": "2026-12-21",
-  "fetched_at": "2026-12-21 04:28:40",
+  "fetched_at": "2026-12-21 21:29:30",
   "article_count": 20,
-  "breaking_count": 2,
+  "breaking_count": 9,
   "articles": [
+    {
+      "title": "Aurora state Sen. Mike Weissman to reintroduce bill allowing lawsuits against ICE",
+      "link": "https://sentinelcolorado.com/state-and-region-news/colorado-news-state-and-region-news/aurora-state-sen-mike-weissman-to-reintroduce-bill-allowing-lawsuits-against-ice/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-21T20:42:47+00:00",
+      "age_hours": 0.7743194080555555,
+      "breaking": true,
+      "time_ago": "46 min ago"
+    },
+    {
+      "title": "BAE continues expansion with Broomfield building buy",
+      "link": "https://bizwest.com/2026/12/21/bae-continues-expansion-with-broomfield-building-buy/",
+      "source": "BizWest",
+      "pub_date": "2026-12-21T20:24:58+00:00",
+      "age_hours": 1.0700617216666666,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Colorado bankruptcies rise 12% in November",
+      "link": "https://bizwest.com/2026/12/21/colorado-bankruptcies-rise-12-in-november/",
+      "source": "BizWest",
+      "pub_date": "2026-12-21T20:03:53+00:00",
+      "age_hours": 1.4214509994444444,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Man arrested after alleged bias-motivated attack in Washington Park",
+      "link": "https://kdvr.com/news/local/man-arrested-after-alleged-bias-motivated-attack-in-washington-park/",
+      "source": "Fox31",
+      "pub_date": "2026-12-21T19:59:52+00:00",
+      "age_hours": 1.4892849744444445,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Colorado\u2019s federal court green-lights cell phone lockup pilot for 2027",
+      "link": "https://www.coloradopolitics.com/2026/12/21/colorados-federal-court-green-lights-cell-phone-lockup-pilot-for-2027/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-21T19:26:40+00:00",
+      "age_hours": 2.0428476027777775,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Nederland leaders sued over Eldora spending",
+      "link": "https://bizwest.com/2026/12/21/nederland-leaders-sued-over-eldora-spending/",
+      "source": "BizWest",
+      "pub_date": "2026-12-21T18:54:04+00:00",
+      "age_hours": 2.5850621347222225,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Frasier set to add 96 senior apartments in southeast Boulder",
+      "link": "https://bizwest.com/2026/12/21/frasier-set-to-add-96-senior-apartments-in-southeast-boulder/",
+      "source": "BizWest",
+      "pub_date": "2026-12-21T18:47:59+00:00",
+      "age_hours": 2.6864510294444446,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Business Buzz: Colorado's competitiveness roadmap and what happens next",
+      "link": "https://www.9news.com/article/money/business-brief/colorados-competitiveness-roadmap-what-happens-next/73-fbfcc811-70d2-48e2-8303-9d1a008e56f3",
+      "source": "9News",
+      "pub_date": "2026-12-21T18:47:37+00:00",
+      "age_hours": 2.6931140741666666,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Man suffered multiple broken bones during encounter with Denver officers over marijuana joint, lawsuit says",
+      "link": "https://www.9news.com/article/news/local/excessive-force-lawsuit-marijuana-encounter/73-2f4a647c-dafc-4908-861c-015e67bcc684",
+      "source": "9News",
+      "pub_date": "2026-12-21T18:13:45+00:00",
+      "age_hours": 3.257558565,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Qdoba opens new Denver restaurant",
+      "link": "https://www.9news.com/article/money/business/qdoba-new-denver-restaurant/73-978f1972-5895-44b4-a4f8-c8399ddb3147",
+      "source": "9News",
+      "pub_date": "2026-12-21T14:46:16+00:00",
+      "age_hours": 6.715614211388889,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
+    {
+      "title": "JumpCloud names Matt Bates as CFO",
+      "link": "https://bizwest.com/2026/12/21/jumpcloud-names-matt-bates-as-cfo/",
+      "source": "BizWest",
+      "pub_date": "2026-12-21T14:20:25+00:00",
+      "age_hours": 7.1458954977777775,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Trimble offloads transportation unit to Al Gores\u2019 Generation Investment Management",
+      "link": "https://bizwest.com/2026/12/21/trimble-offloads-transportation-unit-to-al-gores-generation-investment-management/",
+      "source": "BizWest",
+      "pub_date": "2026-12-21T14:07:18+00:00",
+      "age_hours": 7.364506631388888,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "Colorado trying to keep border shut to screwworm as Stock Show nears",
+      "link": "https://coloradosun.com/2026/12/21/colorado-avoiding-new-world-scewworm-stock-show/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-21T11:08:00+00:00",
+      "age_hours": 10.353177358333333,
+      "breaking": false,
+      "time_ago": "10 hrs ago"
+    },
+    {
+      "title": "Colorado\u2019s incoming governor wants \u201cmore sunlight\u201d in clemency process. Here\u2019s what other states do.",
+      "link": "https://coloradosun.com/2026/12/21/phil-weiser-more-sunlight-colorado-clemency-process-tina-peters/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-21T11:00:00+00:00",
+      "age_hours": 10.486511191666667,
+      "breaking": false,
+      "time_ago": "10 hrs ago"
+    },
+    {
+      "title": "An old office building could become seven floors of apartments in Lowry",
+      "link": "https://denverite.com/2026/12/21/lowry-office-building-apartments-rezoning/",
+      "source": "Denverite",
+      "pub_date": "2026-12-21T11:00:00+00:00",
+      "age_hours": 10.486643127222223,
+      "breaking": false,
+      "time_ago": "10 hrs ago"
+    },
+    {
+      "title": "Petition to place water restrictions on large-scale housing developments in Colorado Springs is one step closer to April ballot",
+      "link": "https://www.cpr.org/2026/12/21/colorado-springs-water-restriction-large-developments-petition/",
+      "source": "CPR",
+      "pub_date": "2026-12-21T11:00:00+00:00",
+      "age_hours": 10.486690983055556,
+      "breaking": false,
+      "time_ago": "10 hrs ago"
+    },
     {
       "title": "Nonprofit raises 30K to boost business on Colfax",
       "link": "https://kdvr.com/news/local/nonprofit-raises-30k-to-boost-business-on-colfax/",
       "source": "Fox31",
       "pub_date": "2026-12-21T04:10:28+00:00",
-      "age_hours": 0.2988639719444444,
-      "breaking": true,
-      "time_ago": "17 min ago"
+      "age_hours": 17.312618361666665,
+      "breaking": false,
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "'For humans, not bots': Folk band goes acoustic by selling tickets at country bar pop-up",
       "link": "https://kdvr.com/news/local/for-humans-not-bots-folk-band-goes-acoustic-by-selling-tickets-at-country-bar-pop-up/",
       "source": "Fox31",
       "pub_date": "2026-12-20T22:56:12+00:00",
-      "age_hours": 5.536641764444444,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
-    },
-    {
-      "title": "Fire forces 150 people, 2 dogs to flee Cherry Ridge Apartments in Aurora",
-      "link": "https://sentinelcolorado.com/metro/fire-forces-150-people-2-dogs-to-flee-cherry-ridge-apartments-in-aurora/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-20T20:13:48+00:00",
-      "age_hours": 8.243488943333332,
+      "age_hours": 22.550396145555556,
       "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
-      "link": "https://sentinelcolorado.com/nation-world/nation/brutal-job-market-hits-black-women-hardest-with-long-term-unemployment-soaring/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-20T17:04:02+00:00",
-      "age_hours": 11.406267134722222,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Quid pro Broe?",
       "link": "https://bizwest.com/2026/12/20/quid-pro-broe/",
       "source": "BizWest",
       "pub_date": "2026-12-20T16:59:58+00:00",
-      "age_hours": 11.473081472222223,
+      "age_hours": 28.486728858055557,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Carman: The revenue jackpot promised from the new Broncos stadium is magical thinking",
       "link": "https://coloradosun.com/2026/12/20/denver-broncos-stadium-opinion-carman-2/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-20T10:02:00+00:00",
-      "age_hours": 18.43956260361111,
-      "breaking": false,
-      "time_ago": "18 hrs ago"
-    },
-    {
-      "title": "Angel Tree volunteers deliver hundreds of Christmas gifts across the Denver metro",
-      "link": "https://kdvr.com/news/local/angel-tree-volunteers-deliver-hundreds-of-christmas-gifts-across-the-denver-metro/",
-      "source": "Fox31",
-      "pub_date": "2026-12-19T22:48:53+00:00",
-      "age_hours": 29.65858627638889,
+      "age_hours": 35.45317844277778,
       "breaking": false,
       "time_ago": "1 day ago"
-    },
-    {
-      "title": "Gov. Jared Polis reflects on victories, setbacks and his legacy",
-      "link": "https://www.coloradopolitics.com/2026/12/19/gov-jared-polis-reflects-on-victories-setbacks-and-his-legacy/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-19T22:06:20+00:00",
-      "age_hours": 30.367903789166668,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Dementia Together founder wins AARP award",
-      "link": "https://bizwest.com/2026/12/19/dementia-together-founder-wins-aarp-award/",
-      "source": "BizWest",
-      "pub_date": "2026-12-19T19:35:51+00:00",
-      "age_hours": 32.87502593138889,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Frontier Academy donates $6,476 to Greeley-Weld Habitat",
-      "link": "https://bizwest.com/2026/12/19/frontier-academy-donates-6476-to-greeley-weld-habitat/",
-      "source": "BizWest",
-      "pub_date": "2026-12-19T19:25:01+00:00",
-      "age_hours": 33.05558203416667,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Boulder County, partners awarded $1.06M for homeless services",
-      "link": "https://bizwest.com/2026/12/19/boulder-county-partners-awarded-1-06m-for-homeless-services/",
-      "source": "BizWest",
-      "pub_date": "2026-12-19T19:15:16+00:00",
-      "age_hours": 33.21808206638889,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Healing Warriors seeks $50,000 in year-end campaign",
-      "link": "https://bizwest.com/2026/12/19/healing-warriors-seeks-50000-in-year-end-campaign/",
-      "source": "BizWest",
-      "pub_date": "2026-12-19T18:58:18+00:00",
-      "age_hours": 33.50085987888889,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "National Retail Federation estimates record number of Super Saturday shoppers",
-      "link": "https://www.9news.com/article/news/nation-world/national-retail-federation-record-super-saturday-holiday-shoppers/507-903b285e-f3f8-4aa8-8b58-d545ef3a2c80",
-      "source": "9News",
-      "pub_date": "2026-12-19T16:14:40+00:00",
-      "age_hours": 36.22867434305556,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Trump administration to keep ban on new oil and gas development near historic Chaco park",
-      "link": "https://www.9news.com/article/news/nation-world/trump-administration-ban-new-oil-gas-development-historic-chaco-park/507-0410ea50-b89c-4c52-8e91-8ac55c5c7808",
-      "source": "9News",
-      "pub_date": "2026-12-19T14:49:39+00:00",
-      "age_hours": 37.645618794722225,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "What\u2019s Working: 177 occupations made Colorado\u2019s top jobs list for growth, despite AI headwinds",
-      "link": "https://coloradosun.com/2026/12/19/colorado-top-jobs-wages-growth-ai/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-19T11:00:00+00:00",
-      "age_hours": 41.47289598944444,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "\u2018A Christmas Carol\u2019 miracle for local mother-daughter acting duo",
-      "link": "https://www.cpr.org/2026/12/19/a-christmas-carol-mother-daughter-actors/",
-      "source": "CPR",
-      "pub_date": "2026-12-19T11:00:00+00:00",
-      "age_hours": 41.47308983083333,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Every opening and closing this week: Christmas comes early for new Denver restaurants",
-      "link": "https://www.westword.com/food-drink/denver-openings-closings-this-week-early-christmas-40976083/",
-      "source": "Westword",
-      "pub_date": "2026-12-19T07:00:00-07:00",
-      "age_hours": 38.47335697333333,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Gategate: Denver, Littleton mayors tour Bow Mar holiday lights while gate still paused by court order",
-      "link": "https://www.9news.com/article/news/local/local-politics/denver-littleton-mayors-bow-mar-holiday-lights-gate/73-5df98032-8f21-4be5-922b-01c32beb47c4",
-      "source": "9News",
-      "pub_date": "2026-12-19T02:13:02+00:00",
-      "age_hours": 50.25589661,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Jury says Windsor didn\u2019t violate wastewater pact with Greeley",
-      "link": "https://bizwest.com/2026/12/18/jury-says-windsor-didnt-violate-wastewater-pact-with-greeley/",
-      "source": "BizWest",
-      "pub_date": "2026-12-19T00:37:25+00:00",
-      "age_hours": 51.848915463611114,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Colorado veteran loses 12 llamas in reported dog attack, faces uncertain future for business",
-      "link": "https://kdvr.com/news/local/colorado-veteran-loses-12-llamas-in-reported-dog-attack-faces-uncertain-future-for-business/",
-      "source": "Fox31",
-      "pub_date": "2026-12-18T23:44:28+00:00",
-      "age_hours": 52.73219732888889,
-      "breaking": false,
-      "time_ago": "2 days ago"
     }
   ]
 }
