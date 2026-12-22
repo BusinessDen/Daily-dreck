@@ -1,51 +1,87 @@
 {
   "fetched_date": "2026-12-22",
-  "fetched_at": "2026-12-22 11:04:14",
+  "fetched_at": "2026-12-22 18:52:39",
   "article_count": 20,
-  "breaking_count": 1,
+  "breaking_count": 6,
   "articles": [
+    {
+      "title": "Motorcycle driver dies in crash after apparently running red light in east Aurora, police say",
+      "link": "https://sentinelcolorado.com/metro/motorcycle-driver-dies-in-crash-after-apparently-running-red-light-in-east-aurora-police-say/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-22T15:05:19+00:00",
+      "age_hours": 3.7885168133333336,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Aurora police seek public\u2019s help solving 2022 Christmas Eve double homicide",
+      "link": "https://sentinelcolorado.com/metro/aurora-police-seek-publics-help-solving-2022-christmas-eve-double-homicide/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-22T15:02:56+00:00",
+      "age_hours": 3.8282391744444446,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Syrcuit adds partner to develop small, \u201ccommunity-friendly\u2019 data centers",
+      "link": "https://bizwest.com/2026/12/22/syrcuit-adds-partner-to-develop-small-community-friendly-data-centers/",
+      "source": "BizWest",
+      "pub_date": "2026-12-22T13:49:29+00:00",
+      "age_hours": 5.051505118055555,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Operations chief taking CEO role at BoulderCentre for Orthopedics & Spine",
+      "link": "https://bizwest.com/2026/12/22/operations-chief-taking-ceo-role-at-bouldercentre-for-orthopedics-spine/",
+      "source": "BizWest",
+      "pub_date": "2026-12-22T13:41:59+00:00",
+      "age_hours": 5.176505482222222,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Ex-LIV Golf, ESPN producer to oversee X Games League TV broadcasts",
+      "link": "https://bizwest.com/2026/12/22/ex-liv-golf-espn-producer-to-oversee-x-games-league-tv-broadcasts/",
+      "source": "BizWest",
+      "pub_date": "2026-12-22T13:38:10+00:00",
+      "age_hours": 5.240116618055556,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "First babirusa piglet born at Denver Zoo",
+      "link": "https://www.9news.com/article/life/animals/denver-zoo-baby-babirusa/73-9fc23f90-788f-4a9a-9372-9ed028138036",
+      "source": "9News",
+      "pub_date": "2026-12-22T13:10:04+00:00",
+      "age_hours": 5.708795299444445,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Coal-burning Craig Unit 1, scheduled to close on Christmas, must remain on stand by to make power",
+      "link": "https://coloradosun.com/2026/12/22/craig-coal-plant-ordered-to-remain-on-stand-by-emergency/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-22T11:12:00+00:00",
+      "age_hours": 7.676434209166667,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "From shopping malls to super yachts, the \u201cgo-to girl\u201d for all things Santa embraces his evolution",
+      "link": "https://coloradosun.com/2026/12/22/susen-mesco-santa-industry-free-form-clausing/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-22T11:05:00+00:00",
+      "age_hours": 7.793101321388889,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
     {
       "title": "Christmas 2026: What's open and closed on Dec. 25?",
       "link": "https://www.9news.com/article/news/nation-world/christmas-2026-open-closed/507-76fa5845-0fb8-4c1d-a09b-2a96eec464bc",
       "source": "9News",
       "pub_date": "2026-12-22T08:28:39+00:00",
-      "age_hours": 2.5888816705555553,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
-    },
-    {
-      "title": "Arvada Fire cuts services after voters reject sales tax",
-      "link": "https://www.9news.com/article/money/economy/arvada-fire-cuts-services-voters-reject-sales-tax/73-127470f2-01d8-4159-bad6-cd4484620869",
-      "source": "9News",
-      "pub_date": "2026-12-22T04:58:51+00:00",
-      "age_hours": 6.085548386388889,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Among assertions in parents' 1997 Colorado media interview: 'I did not kill my daughter, JonBen\u00e9t'",
-      "link": "https://www.9news.com/article/news/investigations/jonbenet-ramsey/full-transcript-john-patsy-ramsey-first-interview-colorado-media-may-1997/73-9ab0a81c-f4c6-4f76-9d5d-189c9e401521",
-      "source": "9News",
-      "pub_date": "2026-12-22T02:44:59+00:00",
-      "age_hours": 8.316659517222222,
-      "breaking": false,
-      "time_ago": "8 hrs ago"
-    },
-    {
-      "title": "Denver Public Library to start lending video games Jan. 4",
-      "link": "https://www.9news.com/article/news/community/denver-public-library-lending-video-games/73-71bd0157-24db-472b-9812-d19ae188fdc8",
-      "source": "9News",
-      "pub_date": "2026-12-22T01:53:29+00:00",
-      "age_hours": 9.174992900833333,
-      "breaking": false,
-      "time_ago": "9 hrs ago"
-    },
-    {
-      "title": "Man suffered multiple broken bones during encounter with Denver officers over marijuana joint, lawsuit says",
-      "link": "https://www.9news.com/article/news/local/excessive-force-lawsuit-marijuana-encounter/73-2f4a647c-dafc-4908-861c-015e67bcc684",
-      "source": "9News",
-      "pub_date": "2026-12-22T00:55:18+00:00",
-      "age_hours": 10.144715175,
+      "age_hours": 10.399073138611111,
       "breaking": false,
       "time_ago": "10 hrs ago"
     },
@@ -54,135 +90,99 @@
       "link": "https://kdvr.com/news/local/lawsuit-alleges-denver-police-fractured-mans-spine-after-minor-marijuana-offense/",
       "source": "Fox31",
       "pub_date": "2026-12-22T00:34:22+00:00",
-      "age_hours": 10.49378309111111,
+      "age_hours": 18.30408587361111,
       "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-      "link": "https://www.9news.com/article/news/nation-world/capital-one-acquire-cars-com/507-ee2e2082-0d1d-4025-8e74-b81108e39d78",
-      "source": "9News",
-      "pub_date": "2026-12-22T00:25:27+00:00",
-      "age_hours": 10.642215221666667,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Costco is lowering prices on some popular items from tariff refunds",
-      "link": "https://www.9news.com/article/news/nation-world/costco-tariff-refunds-lower-prices/507-9d640200-b82f-4a3c-b13c-f20c5bddb59b",
-      "source": "9News",
-      "pub_date": "2026-12-21T22:36:01+00:00",
-      "age_hours": 12.466104150555555,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "18 hrs ago"
     },
     {
       "title": "Catching flights in 2027? Fly to Denver airport's newest flight destinations",
       "link": "https://kdvr.com/denver-guide/catching-flights-in-2027-fly-to-denver-airports-newest-flight-destinations/",
       "source": "Fox31",
       "pub_date": "2026-12-21T22:27:18+00:00",
-      "age_hours": 12.611561015555557,
+      "age_hours": 20.421863752777778,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
-      "title": "Aurora state Sen. Mike Weissman to reintroduce bill allowing lawsuits against ICE",
-      "link": "https://sentinelcolorado.com/state-and-region-news/colorado-news-state-and-region-news/aurora-state-sen-mike-weissman-to-reintroduce-bill-allowing-lawsuits-against-ice/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-21T20:42:47+00:00",
-      "age_hours": 14.353708254722221,
+      "title": "Company owners leaving Colorado due to income tax hike, firm says",
+      "link": "https://www.coloradopolitics.com/2026/12/21/company-owners-leaving-colorado-due-to-income-tax-hike-firm-says/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-21T21:48:10+00:00",
+      "age_hours": 21.074332282777778,
       "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "BAE continues expansion with Broomfield building buy",
       "link": "https://bizwest.com/2026/12/21/bae-continues-expansion-with-broomfield-building-buy/",
       "source": "BizWest",
       "pub_date": "2026-12-21T20:24:58+00:00",
-      "age_hours": 14.649758954444444,
+      "age_hours": 22.460116640555555,
       "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Colorado bankruptcies rise 12% in November",
       "link": "https://bizwest.com/2026/12/21/colorado-bankruptcies-rise-12-in-november/",
       "source": "BizWest",
       "pub_date": "2026-12-21T20:03:53+00:00",
-      "age_hours": 15.001148383611111,
+      "age_hours": 22.81150555111111,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Man arrested after alleged bias-motivated attack in Washington Park",
       "link": "https://kdvr.com/news/local/man-arrested-after-alleged-bias-motivated-attack-in-washington-park/",
       "source": "Fox31",
       "pub_date": "2026-12-21T19:59:52+00:00",
-      "age_hours": 15.068783161944443,
+      "age_hours": 22.87908592694444,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Colorado\u2019s federal court green-lights cell phone lockup pilot for 2027",
       "link": "https://www.coloradopolitics.com/2026/12/21/colorados-federal-court-green-lights-cell-phone-lockup-pilot-for-2027/",
       "source": "CO Politics",
       "pub_date": "2026-12-21T19:26:40+00:00",
-      "age_hours": 15.622294455,
+      "age_hours": 23.432665633333333,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Nederland leaders sued over Eldora spending",
       "link": "https://bizwest.com/2026/12/21/nederland-leaders-sued-over-eldora-spending/",
       "source": "BizWest",
       "pub_date": "2026-12-21T18:54:04+00:00",
-      "age_hours": 16.164759526944444,
+      "age_hours": 23.975116688055557,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Frasier set to add 96 senior apartments in southeast Boulder",
       "link": "https://bizwest.com/2026/12/21/frasier-set-to-add-96-senior-apartments-in-southeast-boulder/",
       "source": "BizWest",
       "pub_date": "2026-12-21T18:47:59+00:00",
-      "age_hours": 16.266148422222223,
+      "age_hours": 24.076505580833334,
       "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "Business Buzz: Colorado's competitiveness roadmap and what happens next",
-      "link": "https://www.9news.com/article/money/business-brief/colorados-competitiveness-roadmap-what-happens-next/73-fbfcc811-70d2-48e2-8303-9d1a008e56f3",
-      "source": "9News",
-      "pub_date": "2026-12-21T18:47:37+00:00",
-      "age_hours": 16.272770876944445,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "JumpCloud names Matt Bates as CFO",
       "link": "https://bizwest.com/2026/12/21/jumpcloud-names-matt-bates-as-cfo/",
       "source": "BizWest",
       "pub_date": "2026-12-21T14:20:25+00:00",
-      "age_hours": 20.72559290111111,
+      "age_hours": 28.535950046666667,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Trimble offloads transportation unit to Al Gores\u2019 Generation Investment Management",
       "link": "https://bizwest.com/2026/12/21/trimble-offloads-transportation-unit-to-al-gores-generation-investment-management/",
       "source": "BizWest",
       "pub_date": "2026-12-21T14:07:18+00:00",
-      "age_hours": 20.9442040375,
+      "age_hours": 28.754561175,
       "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Colorado trying to keep border shut to screwworm as Stock Show nears",
-      "link": "https://coloradosun.com/2026/12/21/colorado-avoiding-new-world-scewworm-stock-show/",
-      "source": "Colorado Sun",
-      "pub_date": "2026-12-21T11:08:00+00:00",
-      "age_hours": 23.932899995833335,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
+      "time_ago": "1 day ago"
     }
   ]
 }
