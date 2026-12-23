@@ -1,188 +1,188 @@
 {
   "fetched_date": "2026-12-23",
-  "fetched_at": "2026-12-23 13:15:35",
+  "fetched_at": "2026-12-23 19:48:04",
   "article_count": 20,
-  "breaking_count": 3,
+  "breaking_count": 15,
   "articles": [
+    {
+      "title": "Detained immigrants facing illness endangered during ICE transports, including in Aurora",
+      "link": "https://sentinelcolorado.com/nation-world/nation/detained-immigrants-facing-illness-endangered-during-ice-transports-including-in-aurora/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-23T18:45:31+00:00",
+      "age_hours": 1.039030213888889,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Denver Rescue Mission hosts Christmas banquet serving over 400",
+      "link": "https://kdvr.com/news/local/denver-rescue-mission-hosts-christmas-banquet-serving-over-400/",
+      "source": "Fox31",
+      "pub_date": "2026-12-23T18:36:01+00:00",
+      "age_hours": 1.1971813730555556,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "What stores are open on Christmas Day in Colorado?",
+      "link": "https://kdvr.com/news/local/what-stores-are-open-on-christmas-day-in-colorado/",
+      "source": "Fox31",
+      "pub_date": "2026-12-23T18:16:53+00:00",
+      "age_hours": 1.5160703291666666,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Upscale restaurant planned for 16th Street",
+      "link": "https://www.9news.com/article/money/business/upscale-restaurant-16th-street-mall-denver/73-bacead08-6298-4982-bf33-3482f8a278e8",
+      "source": "9News",
+      "pub_date": "2026-12-23T17:34:36+00:00",
+      "age_hours": 2.2205765719444446,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Homebuilder plans 90 homes southwest of Denver",
+      "link": "https://www.9news.com/article/money/markets/real-estate/homebuilder-plans-90-homes-southwest-of-denver/73-58c3e490-052a-4db8-965e-a40386a8b29d",
+      "source": "9News",
+      "pub_date": "2026-12-23T17:30:58+00:00",
+      "age_hours": 2.281132136388889,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "UNC selects Texas Tech provost as its new president",
+      "link": "https://www.9news.com/article/news/education/ronald-hendrick-new-president-university-of-northern-colorado/73-a4a6257c-8ab5-405f-b4e3-5293523081b9",
+      "source": "9News",
+      "pub_date": "2026-12-23T17:26:29+00:00",
+      "age_hours": 2.3558544116666664,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Proponents of Amendment 87 issue funding, policy recommendations",
+      "link": "https://www.coloradopolitics.com/2026/12/23/proponents-of-amendment-87-issue-funding-policy-recommendations/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-23T17:17:33+00:00",
+      "age_hours": 2.5051244452777777,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Last-minute Christmas shopping? Check out these Denver-area holiday markets",
+      "link": "https://kdvr.com/news/local/last-minute-christmas-shopping-check-out-these-denver-area-holiday-markets/",
+      "source": "Fox31",
+      "pub_date": "2026-12-23T17:02:18+00:00",
+      "age_hours": 2.7591257069444444,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Trump administration is taking money for Denver and giving it to Florida",
+      "link": "https://www.cpr.org/2026/12/23/south-platte-project-appropriation-redirected-trump/",
+      "source": "CPR",
+      "pub_date": "2026-12-23T16:40:36+00:00",
+      "age_hours": 3.1205374200000002,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Are King Soopers and Safeway open on Christmas? Here are major holiday store hours",
+      "link": "https://www.9news.com/article/life/holidays/holiday-guide/king-soopers-safeway-open-closed-christmas-eve-day-hours/73-a469178a-973b-4108-9336-eb7bf25f67ef",
+      "source": "9News",
+      "pub_date": "2026-12-23T16:29:27+00:00",
+      "age_hours": 3.3064100236111114,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
+      "link": "https://www.9news.com/article/news/nation-world/missing-afghan-american-businessman-confirmed-dead-taliban-dna-samples-tested/507-5402cfbc-efd7-448a-b1c3-3ed963e26dd4",
+      "source": "9News",
+      "pub_date": "2026-12-23T16:04:55+00:00",
+      "age_hours": 3.715298975277778,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Johnny Bechamel\u2019s to close Denver restaurant",
+      "link": "https://bizwest.com/2026/12/23/johnny-bechamels-to-close-denver-restaurant/",
+      "source": "BizWest",
+      "pub_date": "2026-12-23T14:18:15+00:00",
+      "age_hours": 5.492622108333334,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Real Capital Solutions buys second D.C.-area office this month",
+      "link": "https://bizwest.com/2026/12/23/real-capital-solutions-buys-second-d-c-area-office-this-month/",
+      "source": "BizWest",
+      "pub_date": "2026-12-23T14:03:02+00:00",
+      "age_hours": 5.746233793611111,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "What happens if your flight is canceled due to weather?",
+      "link": "https://www.9news.com/article/travel/denver-international-airport/what-happens-flight-canceled-due-to-weather/507-1ff6fc9a-908b-4bb3-a686-2a3d83b1b855",
+      "source": "9News",
+      "pub_date": "2026-12-23T13:22:52+00:00",
+      "age_hours": 6.4161324138888896,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
     {
       "title": "Kremmling looks to add mountain biking to its outdoor recreation mix \u2014 and boost the local economy",
       "link": "https://coloradosun.com/2026/12/23/kremmling-mountain-biking-outdoor-recreation/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-23T11:15:00+00:00",
-      "age_hours": 2.0052733075,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.547130192777777,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "After a year under Colorado\u2019s \u201cjunk fee\u201d law, renters say they still feel nickel-and-dimed",
       "link": "https://coloradosun.com/2026/12/23/colorado-junk-fee-law-renters-still-feel-nickel-and-dimed/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-23T11:00:00+00:00",
-      "age_hours": 2.2552740252777776,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.797130978611111,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Diana DeGette on what she\u2019ll miss \u2014 and won\u2019t \u2014 after 30 years in Congress",
       "link": "https://coloradosun.com/2026/12/23/diana-degette-what-she-will-miss-after-30-years-in-congress/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-23T10:00:00+00:00",
-      "age_hours": 3.2552747558333337,
+      "age_hours": 9.797131716666668,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
+    },
+    {
+      "title": "Where to eat at Denver International Airport",
+      "link": "https://www.westword.com/food-drink/best-restaurants-denver-international-airport-21764169/",
+      "source": "Westword",
+      "pub_date": "2026-12-23T09:15:52-07:00",
+      "age_hours": 3.533036446666667,
       "breaking": true,
       "time_ago": "3 hrs ago"
     },
     {
-      "title": "Aurora prep sports scoreboard, 12.22.26",
-      "link": "https://sentinelcolorado.com/sports/preps/prep-scoreboard/aurora-prep-sports-scoreboard-12-22-26/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-23T06:01:37+00:00",
-      "age_hours": 7.228774218611111,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "'She has always been the biggest cheerleader': Alzheimer's awareness advocates reflect on Annabel Bowlen's legacy",
-      "link": "https://www.9news.com/article/sports/nfl/denver-broncos/alzheimers-annabel-bowlen-dies/73-1eb474b6-f7de-454d-b114-1cb11c0468ac",
-      "source": "9News",
-      "pub_date": "2026-12-23T05:52:53+00:00",
-      "age_hours": 7.374003189444444,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
+      "title": "Where to get Chinese takeout on Christmas in Denver",
+      "link": "https://www.westword.com/food-drink/where-to-get-chinese-takeout-on-christmas-in-denver-40977438/",
+      "source": "Westword",
+      "pub_date": "2026-12-23T07:00:00-07:00",
+      "age_hours": 5.797481011944444,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "DIA sees hundreds of flight delays as holiday travelers head home for Christmas",
       "link": "https://kdvr.com/news/local/dia-sees-hundreds-of-flight-delays-as-holiday-travelers-head-home-for-christmas/",
       "source": "Fox31",
       "pub_date": "2026-12-23T02:52:30+00:00",
-      "age_hours": 10.380492739722223,
-      "breaking": false,
-      "time_ago": "10 hrs ago"
-    },
-    {
-      "title": "Denver needs 40,000 new homes by 2036, but building enough affordable housing is the challenge",
-      "link": "https://www.9news.com/article/money/economy/denver-new-homes-2036-building-affordable-housing/73-f27ce106-56f5-44af-89d4-62a2ab283f42",
-      "source": "9News",
-      "pub_date": "2026-12-23T01:42:08+00:00",
-      "age_hours": 11.553169908611112,
-      "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Denver residents ask for help cleaning up hazardous waste near beaver dam",
-      "link": "https://kdvr.com/news/local/denver-residents-ask-for-help-cleaning-up-hazardous-waste-near-beaver-dam/",
-      "source": "Fox31",
-      "pub_date": "2026-12-23T00:37:24+00:00",
-      "age_hours": 12.632159495277778,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
-      "link": "https://kdvr.com/sports/denver-broncos/annabel-bowlen-wife-of-late-broncos-owner-pat-dies-at-74/",
-      "source": "Fox31",
-      "pub_date": "2026-12-23T00:19:29+00:00",
-      "age_hours": 12.930770588333333,
-      "breaking": false,
-      "time_ago": "12 hrs ago"
-    },
-    {
-      "title": "Colorado justices accept cases on fees, criminal justice records",
-      "link": "https://www.coloradopolitics.com/2026/12/22/colorado-justices-accept-cases-on-fees-criminal-justice-records/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-22T23:09:19+00:00",
-      "age_hours": 14.100419111111112,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "SpaceX scores its first double catch of Starship in Elon Musk\u2019s drive for full rocket reusability",
-      "link": "https://sentinelcolorado.com/nation-world/nation/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-22T22:17:43+00:00",
-      "age_hours": 14.960441248611112,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "Aurora resolution to condemn GEO Group-ICE detention center contract set for January vote",
-      "link": "https://sentinelcolorado.com/metro/aurora-resolution-to-condemn-geo-group-ice-detention-center-contract-set-for-january-vote/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-22T22:05:34+00:00",
-      "age_hours": 15.162941546111112,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "High Plains Bank to move into Aims\u2019 downtown Loveland space",
-      "link": "https://bizwest.com/2026/12/22/high-plains-bank-to-move-into-aims-downtown-loveland-space/",
-      "source": "BizWest",
-      "pub_date": "2026-12-22T21:39:37+00:00",
-      "age_hours": 15.594586977222223,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Polis highlights progress on three Colorado housing laws",
-      "link": "https://www.coloradopolitics.com/2026/12/22/polis-highlights-progress-on-three-colorado-housing-laws/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-22T21:11:55+00:00",
-      "age_hours": 16.05708588888889,
+      "age_hours": 16.922459280555557,
       "breaking": false,
       "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "Wheat Ridge man indicted for alleged $45K armed robbery",
-      "link": "https://kdvr.com/news/local/wheat-ridge-man-indicted-for-alleged-45k-armed-robbery/",
-      "source": "Fox31",
-      "pub_date": "2026-12-22T20:19:54+00:00",
-      "age_hours": 16.923826237777778,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "Quantum sensor firm Rydberg is Infleqtion\u2019s first acquisition",
-      "link": "https://bizwest.com/2026/12/22/quantum-sensor-firm-rydberg-is-infleqtions-first-acquisition/",
-      "source": "BizWest",
-      "pub_date": "2026-12-22T19:30:10+00:00",
-      "age_hours": 17.7520875275,
-      "breaking": false,
-      "time_ago": "17 hrs ago"
-    },
-    {
-      "title": "'Colorado Is Closed': Data Center Developers Retreat Amid Growing Restrictions",
-      "link": "https://www.bisnow.com/news/denver/data-center/-colorado-is-closed-data-center-developers-retreat-amid-growing-restrictions",
-      "source": "Bisnow",
-      "pub_date": "2026-12-22T16:29:52-05:00",
-      "age_hours": 15.757155299722223,
-      "breaking": false,
-      "time_ago": "15 hrs ago"
-    },
-    {
-      "title": "Syrcuit adds partner to develop small, \u201ccommunity-friendly\u2019 data centers",
-      "link": "https://bizwest.com/2026/12/22/syrcuit-adds-partner-to-develop-small-community-friendly-data-centers/",
-      "source": "BizWest",
-      "pub_date": "2026-12-22T13:49:29+00:00",
-      "age_hours": 23.430143118055554,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
-    },
-    {
-      "title": "Operations chief taking CEO role at BoulderCentre for Orthopedics & Spine",
-      "link": "https://bizwest.com/2026/12/22/operations-chief-taking-ceo-role-at-bouldercentre-for-orthopedics-spine/",
-      "source": "BizWest",
-      "pub_date": "2026-12-22T13:41:59+00:00",
-      "age_hours": 23.555143155277776,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
-    },
-    {
-      "title": "Ex-LIV Golf, ESPN producer to oversee X Games League TV broadcasts",
-      "link": "https://bizwest.com/2026/12/22/ex-liv-golf-espn-producer-to-oversee-x-games-league-tv-broadcasts/",
-      "source": "BizWest",
-      "pub_date": "2026-12-22T13:38:10+00:00",
-      "age_hours": 23.618754297777777,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
     }
   ]
 }
