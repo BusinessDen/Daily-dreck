@@ -1,186 +1,186 @@
 {
-  "fetched_date": "2026-12-22",
-  "fetched_at": "2026-12-22 23:41:52",
+  "fetched_date": "2026-12-23",
+  "fetched_at": "2026-12-23 05:06:41",
   "article_count": 20,
-  "breaking_count": 9,
+  "breaking_count": 6,
   "articles": [
+    {
+      "title": "'She has always been the biggest cheerleader' | Alzheimer's advocates remember Annabel Bowlen",
+      "link": "https://www.9news.com/article/sports/nfl/denver-broncos/alzheimers-annabel-bowlen-dies/73-1eb474b6-f7de-454d-b114-1cb11c0468ac",
+      "source": "9News",
+      "pub_date": "2026-12-23T03:47:10+00:00",
+      "age_hours": 1.3209577733333335,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "DIA sees hundreds of flight delays as holiday travelers head home for Christmas",
+      "link": "https://kdvr.com/news/local/dia-sees-hundreds-of-flight-delays-as-holiday-travelers-head-home-for-christmas/",
+      "source": "Fox31",
+      "pub_date": "2026-12-23T02:52:30+00:00",
+      "age_hours": 2.232319734722222,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver needs 40,000 new homes by 2036, but building enough affordable housing is the challenge",
+      "link": "https://www.9news.com/article/money/economy/denver-new-homes-2036-building-affordable-housing/73-f27ce106-56f5-44af-89d4-62a2ab283f42",
+      "source": "9News",
+      "pub_date": "2026-12-23T01:42:08+00:00",
+      "age_hours": 3.4048467216666665,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Denver residents ask for help cleaning up hazardous waste near beaver dam",
+      "link": "https://kdvr.com/news/local/denver-residents-ask-for-help-cleaning-up-hazardous-waste-near-beaver-dam/",
+      "source": "Fox31",
+      "pub_date": "2026-12-23T00:37:24+00:00",
+      "age_hours": 4.483986483888889,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
+      "link": "https://kdvr.com/sports/denver-broncos/annabel-bowlen-wife-of-late-broncos-owner-pat-dies-at-74/",
+      "source": "Fox31",
+      "pub_date": "2026-12-23T00:19:29+00:00",
+      "age_hours": 4.782597579722222,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
     {
       "title": "Colorado justices accept cases on fees, criminal justice records",
       "link": "https://www.coloradopolitics.com/2026/12/22/colorado-justices-accept-cases-on-fees-criminal-justice-records/",
       "source": "CO Politics",
       "pub_date": "2026-12-22T23:09:19+00:00",
-      "age_hours": 0.5384725525,
+      "age_hours": 5.952420310277778,
       "breaking": true,
-      "time_ago": "32 min ago"
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "SpaceX scores its first double catch of Starship in Elon Musk\u2019s drive for full rocket reusability",
       "link": "https://sentinelcolorado.com/nation-world/nation/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability/",
       "source": "Sentinel",
       "pub_date": "2026-12-22T22:17:43+00:00",
-      "age_hours": 1.3984827691666666,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 6.812459378055555,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
       "title": "Aurora resolution to condemn GEO Group-ICE detention center contract set for January vote",
       "link": "https://sentinelcolorado.com/metro/aurora-resolution-to-condemn-geo-group-ice-detention-center-contract-set-for-january-vote/",
       "source": "Sentinel",
       "pub_date": "2026-12-22T22:05:34+00:00",
-      "age_hours": 1.600983068611111,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 7.014959671944444,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "High Plains Bank to move into Aims\u2019 downtown Loveland space",
       "link": "https://bizwest.com/2026/12/22/high-plains-bank-to-move-into-aims-downtown-loveland-space/",
       "source": "BizWest",
       "pub_date": "2026-12-22T21:39:37+00:00",
-      "age_hours": 2.032467301666667,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 7.446274519166667,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Polis highlights progress on three Colorado housing laws",
       "link": "https://www.coloradopolitics.com/2026/12/22/polis-highlights-progress-on-three-colorado-housing-laws/",
       "source": "CO Politics",
       "pub_date": "2026-12-22T21:11:55+00:00",
-      "age_hours": 2.4951393297222224,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 7.909087081111111,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Wheat Ridge man indicted for alleged $45K armed robbery",
       "link": "https://kdvr.com/news/local/wheat-ridge-man-indicted-for-alleged-45k-armed-robbery/",
       "source": "Fox31",
       "pub_date": "2026-12-22T20:19:54+00:00",
-      "age_hours": 3.361816413888889,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 8.775653220833334,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Quantum sensor firm Rydberg is Infleqtion\u2019s first acquisition",
       "link": "https://bizwest.com/2026/12/22/quantum-sensor-firm-rydberg-is-infleqtions-first-acquisition/",
       "source": "BizWest",
       "pub_date": "2026-12-22T19:30:10+00:00",
-      "age_hours": 4.1899679319444445,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 9.603774993611111,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "'Colorado Is Closed': Data Center Developers Retreat Amid Growing Restrictions",
       "link": "https://www.bisnow.com/news/denver/data-center/-colorado-is-closed-data-center-developers-retreat-amid-growing-restrictions",
       "source": "Bisnow",
       "pub_date": "2026-12-22T16:29:52-05:00",
-      "age_hours": 2.1950288075,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 7.608853370555556,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Syrcuit adds partner to develop small, \u201ccommunity-friendly\u2019 data centers",
       "link": "https://bizwest.com/2026/12/22/syrcuit-adds-partner-to-develop-small-community-friendly-data-centers/",
       "source": "BizWest",
       "pub_date": "2026-12-22T13:49:29+00:00",
-      "age_hours": 9.868023524722222,
+      "age_hours": 15.281830586388889,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "Operations chief taking CEO role at BoulderCentre for Orthopedics & Spine",
       "link": "https://bizwest.com/2026/12/22/operations-chief-taking-ceo-role-at-bouldercentre-for-orthopedics-spine/",
       "source": "BizWest",
       "pub_date": "2026-12-22T13:41:59+00:00",
-      "age_hours": 9.9930235675,
+      "age_hours": 15.40683062111111,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "Ex-LIV Golf, ESPN producer to oversee X Games League TV broadcasts",
       "link": "https://bizwest.com/2026/12/22/ex-liv-golf-espn-producer-to-oversee-x-games-league-tv-broadcasts/",
       "source": "BizWest",
       "pub_date": "2026-12-22T13:38:10+00:00",
-      "age_hours": 10.05663471,
+      "age_hours": 15.470441761666667,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "First Look: C\u01a1m G\u00e0 expands Denver\u2019s Vietnamese boundaries",
       "link": "https://www.westword.com/food-drink/com-ga-denver-vietnamese-restaurant-40977686/",
       "source": "Westword",
       "pub_date": "2026-12-22T13:00:00-07:00",
-      "age_hours": 3.6936227997222226,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 9.107586825555556,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Coal-burning Craig Unit 1, scheduled to close on Christmas, must remain on standby to make power",
       "link": "https://coloradosun.com/2026/12/22/craig-coal-plant-ordered-to-remain-on-stand-by-emergency/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-22T11:12:00+00:00",
-      "age_hours": 12.493129148333333,
+      "age_hours": 17.90690236861111,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "From shopping malls to super yachts, the \u201cgo-to girl\u201d for all things Santa embraces his evolution",
       "link": "https://coloradosun.com/2026/12/22/susen-mesco-santa-industry-free-form-clausing/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-22T11:05:00+00:00",
-      "age_hours": 12.609796514444444,
+      "age_hours": 18.023569630555556,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "18 hrs ago"
     },
     {
       "title": "Lawsuit alleges Denver Police fractured man's spine after minor marijuana offense",
       "link": "https://kdvr.com/news/local/lawsuit-alleges-denver-police-fractured-mans-spine-after-minor-marijuana-offense/",
       "source": "Fox31",
       "pub_date": "2026-12-22T00:34:22+00:00",
-      "age_hours": 23.120705351111113,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
-    },
-    {
-      "title": "Company owners leaving Colorado due to income tax hike, firm says",
-      "link": "https://www.coloradopolitics.com/2026/12/21/company-owners-leaving-colorado-due-to-income-tax-hike-firm-says/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-21T21:48:10+00:00",
-      "age_hours": 25.890972789166668,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "BAE continues expansion with Broomfield building buy",
-      "link": "https://bizwest.com/2026/12/21/bae-continues-expansion-with-broomfield-building-buy/",
-      "source": "BizWest",
-      "pub_date": "2026-12-21T20:24:58+00:00",
-      "age_hours": 27.276634740277775,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Colorado bankruptcies rise 12% in November",
-      "link": "https://bizwest.com/2026/12/21/colorado-bankruptcies-rise-12-in-november/",
-      "source": "BizWest",
-      "pub_date": "2026-12-21T20:03:53+00:00",
-      "age_hours": 27.628023658055557,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Man arrested after alleged bias-motivated attack in Washington Park",
-      "link": "https://kdvr.com/news/local/man-arrested-after-alleged-bias-motivated-attack-in-washington-park/",
-      "source": "Fox31",
-      "pub_date": "2026-12-21T19:59:52+00:00",
-      "age_hours": 27.69570541138889,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Colorado\u2019s federal court green-lights cellphone lockup pilot for 2027",
-      "link": "https://www.coloradopolitics.com/2026/12/21/colorados-federal-court-green-lights-cell-phone-lockup-pilot-for-2027/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-21T19:26:40+00:00",
-      "age_hours": 28.249306140555557,
+      "age_hours": 28.534542148611113,
       "breaking": false,
       "time_ago": "1 day ago"
     }
