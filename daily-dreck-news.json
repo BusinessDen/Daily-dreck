@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-23",
-  "fetched_at": "2026-12-23 23:59:25",
+  "fetched_date": "2026-12-24",
+  "fetched_at": "2026-12-24 05:51:48",
   "article_count": 20,
-  "breaking_count": 14,
+  "breaking_count": 7,
   "articles": [
+    {
+      "title": "Douglas County temporarily pauses new fiber-optic construction permits",
+      "link": "https://www.9news.com/article/news/local/douglas-county-fiber-optic-construction-permits-moratorium/73-9b384a88-eb94-46b7-93ab-ad518c3d5223",
+      "source": "9News",
+      "pub_date": "2026-12-24T03:20:28+00:00",
+      "age_hours": 2.517560646388889,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Luxury bootmaker plans move to double retail footprint in downtown Denver",
+      "link": "https://www.9news.com/article/news/local/luxury-bootmaker-lucchese-downtown-denver/73-b7293c66-db19-49a9-8c1b-0a085278968a",
+      "source": "9News",
+      "pub_date": "2026-12-24T03:01:49+00:00",
+      "age_hours": 2.8283939880555553,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Target-anchored development near DIA readies first openings as $235M first phase advances",
+      "link": "https://www.9news.com/article/money/business/link-56-development-denver-international-airport/73-768104f6-6541-4c0d-9959-2498d8989868",
+      "source": "9News",
+      "pub_date": "2026-12-24T02:55:50+00:00",
+      "age_hours": 2.9281162455555556,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver artist captures the cozy feeling of Christmas",
+      "link": "https://www.9news.com/video/news/local/denver-artist-captures-the-cozy-feeling-of-christmas/73-8bef098e-c0cc-405e-9669-3a4960f4430a",
+      "source": "9News",
+      "pub_date": "2026-12-24T01:33:50+00:00",
+      "age_hours": 4.294782926666667,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "United Airlines tests 'twilight bag drop' at Denver International Airport",
+      "link": "https://kdvr.com/news/local/united-airlines-tests-twilight-bag-drop-at-denver-international-airport/",
+      "source": "Fox31",
+      "pub_date": "2026-12-24T00:24:59+00:00",
+      "age_hours": 5.442525434999999,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Trump administration diverts $340M from Denver-area flood project to Florida",
+      "link": "https://www.9news.com/article/news/local/local-politics/trump-administration-diverts-money-denver-flood-project-to-florida/73-d5df1fb9-0369-4cc3-8292-0dbafc9965ac",
+      "source": "9News",
+      "pub_date": "2026-12-24T00:22:22+00:00",
+      "age_hours": 5.485894085833333,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
     {
       "title": "UNC selects Texas Tech provost as its new president",
       "link": "https://www.9news.com/article/news/education/ronald-hendrick-new-president-university-of-northern-colorado/73-a4a6257c-8ab5-405f-b4e3-5293523081b9",
       "source": "9News",
       "pub_date": "2026-12-23T23:54:41+00:00",
-      "age_hours": 0.07357379972222222,
+      "age_hours": 5.947282979444444,
       "breaking": true,
-      "time_ago": "4 min ago"
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "4th alleged Tren de Aragua member sentenced in violent Denver jewelry store robbery",
       "link": "https://kdvr.com/news/local/4th-alleged-tren-de-aragua-member-sentenced-in-violent-denver-jewelry-store-robbery/",
       "source": "Fox31",
       "pub_date": "2026-12-23T22:54:31+00:00",
-      "age_hours": 1.0776337036111112,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 6.9503031277777785,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
       "title": "7 Denver police officers deemed justified in shooting during domestic call",
       "link": "https://kdvr.com/news/local/7-denver-police-officers-deemed-justified-in-shooting-during-domestic-call/",
       "source": "Fox31",
       "pub_date": "2026-12-23T22:50:48+00:00",
-      "age_hours": 1.1395782519444444,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 7.0122477425000005,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Denver metro vets save wallaby's life with brand-new surgery",
       "link": "https://kdvr.com/news/local/denver-metro-vets-save-wallabys-life-with-brand-new-surgery/",
       "source": "Fox31",
       "pub_date": "2026-12-23T22:34:40+00:00",
-      "age_hours": 1.4084671933333335,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 7.2811365936111105,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Man shot, injured in northwest Aurora during carjacking Tuesday night, police say",
       "link": "https://sentinelcolorado.com/metro/man-shot-injured-in-northwest-aurora-during-carjacking-tuesday-night-police-say/",
       "source": "Sentinel",
       "pub_date": "2026-12-23T22:23:05+00:00",
-      "age_hours": 1.6017127772222224,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 7.4744972575,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "Boulder restaurant damaged in alleged arson, police seek burglary suspect",
       "link": "https://kdvr.com/news/local/boulder-restaurant-damaged-in-alleged-arson-police-seek-burglary-suspect/",
       "source": "Fox31",
       "pub_date": "2026-12-23T22:10:05+00:00",
-      "age_hours": 1.8181893072222222,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 7.690858730555556,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
     },
     {
       "title": "All Roads shelter leader retiring",
       "link": "https://bizwest.com/2026/12/23/all-roads-shelter-leader-retiring/",
       "source": "BizWest",
       "pub_date": "2026-12-23T21:36:57+00:00",
-      "age_hours": 2.3685764994444445,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.242057438055555,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Boulder County awards nearly $1.1M for wildlife mitigation project",
       "link": "https://bizwest.com/2026/12/23/boulder-county-awards-nearly-1-1m-for-wildlife-mitigation-project/",
       "source": "BizWest",
       "pub_date": "2026-12-23T21:31:17+00:00",
-      "age_hours": 2.4630215069444445,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.336502394166667,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Trust for Public Land VP to lead Western Resource Advocates",
       "link": "https://bizwest.com/2026/12/23/trust-for-public-land-vp-to-lead-western-resource-advocates/",
       "source": "BizWest",
       "pub_date": "2026-12-23T21:25:05+00:00",
-      "age_hours": 2.566354849722222,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.43983573638889,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "This old Denver movie theater will become 333 apartments and retail",
       "link": "https://denverite.com/2026/12/23/denver-regal-movie-redevelopment-i-25/",
       "source": "Denverite",
       "pub_date": "2026-12-23T21:19:38+00:00",
-      "age_hours": 2.6576858397222223,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.5313684725,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Auddia sets pricing of $1.7M public offering",
       "link": "https://bizwest.com/2026/12/23/auddia-sets-pricing-of-1-7m-public-offering/",
       "source": "BizWest",
       "pub_date": "2026-12-23T21:12:05+00:00",
-      "age_hours": 2.7830215538888887,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
+      "age_hours": 8.656502435,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "This factory tried to bring back \u2018Made in America.\u2019 Trump\u2019s immigration crackdown hurt it",
       "link": "https://sentinelcolorado.com/uncategorized/this-factory-tried-to-bring-back-made-in-america-trumps-immigration-crackdown-hurt-it/",
       "source": "Sentinel",
       "pub_date": "2026-12-23T21:07:31+00:00",
-      "age_hours": 2.8611574544444447,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
-    },
-    {
-      "title": "Denver Rescue Mission hosts Christmas banquet serving over 400",
-      "link": "https://kdvr.com/news/local/denver-rescue-mission-hosts-christmas-banquet-serving-over-400/",
-      "source": "Fox31",
-      "pub_date": "2026-12-23T18:36:01+00:00",
-      "age_hours": 5.385967318055556,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 8.733941935277777,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "What stores are open on Christmas Day in Colorado?",
       "link": "https://kdvr.com/news/local/what-stores-are-open-on-christmas-day-in-colorado/",
       "source": "Fox31",
       "pub_date": "2026-12-23T18:16:53+00:00",
-      "age_hours": 5.704856244722222,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 11.577525579166666,
+      "breaking": false,
+      "time_ago": "11 hrs ago"
     },
     {
       "title": "Upscale restaurant planned for 16th Street",
       "link": "https://www.9news.com/article/money/business/upscale-restaurant-16th-street-mall-denver/73-bacead08-6298-4982-bf33-3482f8a278e8",
       "source": "9News",
       "pub_date": "2026-12-23T17:34:36+00:00",
-      "age_hours": 6.408296131111111,
+      "age_hours": 12.282005281666667,
       "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Homebuilder plans 90 homes southwest of Denver",
-      "link": "https://www.9news.com/article/money/markets/real-estate/homebuilder-plans-90-homes-southwest-of-denver/73-58c3e490-052a-4db8-965e-a40386a8b29d",
-      "source": "9News",
-      "pub_date": "2026-12-23T17:30:58+00:00",
-      "age_hours": 6.468851691666667,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Proponents of Amendment 87 issue funding, policy recommendations",
-      "link": "https://www.coloradopolitics.com/2026/12/23/proponents-of-amendment-87-issue-funding-policy-recommendations/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-23T17:17:33+00:00",
-      "age_hours": 6.693911131666667,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Last-minute Christmas shopping? Check out these Denver-area holiday markets",
-      "link": "https://kdvr.com/news/local/last-minute-christmas-shopping-check-out-these-denver-area-holiday-markets/",
-      "source": "Fox31",
-      "pub_date": "2026-12-23T17:02:18+00:00",
-      "age_hours": 6.947911709166667,
-      "breaking": false,
-      "time_ago": "6 hrs ago"
-    },
-    {
-      "title": "Trump administration is taking money for Denver and giving it to Florida",
-      "link": "https://www.cpr.org/2026/12/23/south-platte-project-appropriation-redirected-trump/",
-      "source": "CPR",
-      "pub_date": "2026-12-23T16:40:36+00:00",
-      "age_hours": 7.308281502222223,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Are King Soopers and Safeway open on Christmas? Here are major holiday store hours",
-      "link": "https://www.9news.com/article/life/holidays/holiday-guide/king-soopers-safeway-open-closed-christmas-eve-day-hours/73-a469178a-973b-4108-9336-eb7bf25f67ef",
-      "source": "9News",
-      "pub_date": "2026-12-23T16:29:27+00:00",
-      "age_hours": 7.494129517222222,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "12 hrs ago"
     }
   ]
 }
