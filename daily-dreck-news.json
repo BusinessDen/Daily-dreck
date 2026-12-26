@@ -1,105 +1,96 @@
 {
-  "fetched_date": "2026-12-25",
-  "fetched_at": "2026-12-25 23:44:31",
+  "fetched_date": "2026-12-26",
+  "fetched_at": "2026-12-26 04:56:17",
   "article_count": 20,
-  "breaking_count": 2,
+  "breaking_count": 1,
   "articles": [
+    {
+      "title": "Volunteers work to spread Christmas joy to hundreds in Denver",
+      "link": "https://www.9news.com/article/news/local/denver-christmas-homeless-supplies-giveaway/73-f459a75e-a939-43ae-b70a-878ed7efbb32",
+      "source": "9News",
+      "pub_date": "2026-12-26T04:23:52+00:00",
+      "age_hours": 0.53591763,
+      "breaking": true,
+      "time_ago": "32 min ago"
+    },
     {
       "title": "Man killed in fatal backyard shooting in Adonea neighborhood early Friday, Aurora police say",
       "link": "https://sentinelcolorado.com/metro/man-killed-in-fatal-backyard-shooting-in-adonea-neighborhood-early-friday-aurora-police-say/",
       "source": "Sentinel",
       "pub_date": "2026-12-25T20:15:00+00:00",
-      "age_hours": 3.4878999719444446,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 8.684127559166667,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "Walmart plans to bring drone deliveries to Denver metro area in 2027",
       "link": "https://kdvr.com/news/local/walmart-plans-to-bring-drone-deliveries-to-denver-metro-area-in-2027/",
       "source": "Fox31",
       "pub_date": "2026-12-25T19:44:49+00:00",
-      "age_hours": 3.990687123611111,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 9.186930296111111,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "SENTINEL MUSE: Still time for holiday happenings in the post-Christmas season",
       "link": "https://sentinelcolorado.com/metro/sentinel-muse-still-time-for-holiday-happenings-in-the-post-christmas-season/",
       "source": "Sentinel",
       "pub_date": "2026-12-25T16:40:49+00:00",
-      "age_hours": 7.0576222530555555,
+      "age_hours": 12.253849821111112,
       "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "OpenAI\u2019s Altman warns AI has reached a turning point, urges stronger federal oversight",
-      "link": "https://sentinelcolorado.com/nation-world/nation/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-25T16:23:56+00:00",
-      "age_hours": 7.339011334444445,
-      "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "Holiday returns are getting tougher: Woman quoted $800 just to send back a chair",
       "link": "https://www.denver7.com/dont-waste-your-money/holiday-returns-are-getting-tougher-woman-quoted-800-just-to-send-back-a-chair",
       "source": "Denver7",
       "pub_date": "2026-12-25T12:44:54+00:00",
-      "age_hours": 10.98916179138889,
+      "age_hours": 16.18551508666667,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "Could cooperative living be the affordable housing fix Denverites need?",
       "link": "https://denverite.com/2026/12/25/queen-city-co-op-housing-denver/",
       "source": "Denverite",
       "pub_date": "2026-12-25T11:00:00+00:00",
-      "age_hours": 12.737224225277776,
+      "age_hours": 17.933545240555556,
       "breaking": false,
-      "time_ago": "12 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Will work for love: The big small business of Hallmark movies",
       "link": "https://www.westword.com/arts-culture/colorado-professor-explores-charm-of-hallmark-holiday-movies-40818577/",
       "source": "Westword",
       "pub_date": "2026-12-25T07:00:00-07:00",
-      "age_hours": 9.737706909444446,
+      "age_hours": 14.9339650875,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "14 hrs ago"
     },
     {
       "title": "Nearly a year after massive Denver fire, synagogue continues to rebuild",
       "link": "https://www.9news.com/article/news/local/colorado-news/synagogue-rebuildd-after-massive-denver-fire/73-356ed47e-e41e-4c68-a2cf-b5d61b88f8f7",
       "source": "9News",
       "pub_date": "2026-12-25T01:38:29+00:00",
-      "age_hours": 22.095923164444446,
+      "age_hours": 27.292306595277775,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Niall Horan abruptly cancels Denver concert date",
       "link": "https://kdvr.com/news/local/niall-horan-abruptly-cancels-denver-concert-date/",
       "source": "Fox31",
       "pub_date": "2026-12-25T00:03:39+00:00",
-      "age_hours": 23.67679831277778,
+      "age_hours": 28.873041470555556,
       "breaking": false,
-      "time_ago": "23 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "These stores and restaurants will be open on Christmas Day 2026",
       "link": "https://www.9news.com/article/news/nation-world/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15",
       "source": "9News",
       "pub_date": "2026-12-24T23:29:57+00:00",
-      "age_hours": 24.238145396666667,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Could Denver eventually become home to a WNBA team?",
-      "link": "https://kdvr.com/sports/could-denver-eventually-become-home-to-a-wnba-team/",
-      "source": "Fox31",
-      "pub_date": "2026-12-24T20:31:39+00:00",
-      "age_hours": 27.2101316825,
+      "age_hours": 29.43452882222222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,7 +99,7 @@
       "link": "https://www.cpr.org/2026/12/24/rtd-lost-and-found/",
       "source": "CPR",
       "pub_date": "2026-12-24T19:19:45+00:00",
-      "age_hours": 28.408122287500003,
+      "age_hours": 33.60443361027778,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -117,7 +108,7 @@
       "link": "https://kdvr.com/news/local/aldi-moves-a-step-closer-to-opening-stores-in-colorado/",
       "source": "Fox31",
       "pub_date": "2026-12-24T18:53:00+00:00",
-      "age_hours": 28.854298345277776,
+      "age_hours": 34.05054149055555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -126,7 +117,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/24/a-14m-wage-theft-case-not-a-dime-for-denver-strip-club-workers/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T16:59:00+00:00",
-      "age_hours": 30.754496845,
+      "age_hours": 35.950759536111114,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -135,16 +126,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/24/how-democrats-plan-to-scrutinize-trump-familys-crypto-empire/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T16:30:55+00:00",
-      "age_hours": 31.222552418333333,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Are King Soopers and Safeway open? Here's what stores are open and closed on Christmas",
-      "link": "https://www.9news.com/article/life/holidays/holiday-guide/king-soopers-safeway-open-closed-christmas-eve-day-hours/73-a469178a-973b-4108-9336-eb7bf25f67ef",
-      "source": "9News",
-      "pub_date": "2026-12-24T15:12:42+00:00",
-      "age_hours": 32.525645474444445,
+      "age_hours": 36.418815100555555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -153,7 +135,7 @@
       "link": "https://coloradosun.com/2026/12/24/what-to-do-in-colorado-this-week-comedy-roast-2026/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-24T15:00:00+00:00",
-      "age_hours": 32.737095840833334,
+      "age_hours": 37.93345443916667,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -162,7 +144,7 @@
       "link": "https://coloradosun.com/2026/12/24/united-airlines-fantasy-flight-denver-2026/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-24T10:05:00+00:00",
-      "age_hours": 37.65376283555556,
+      "age_hours": 42.85012134777778,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -171,7 +153,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/24/good-news-bad-news-for-colorados-budget-forecast-paula-noonan/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T08:00:00+00:00",
-      "age_hours": 39.737830272222226,
+      "age_hours": 44.93409292972222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -180,9 +162,27 @@
       "link": "https://www.coloradopolitics.com/2026/12/23/douglas-county-temporarily-pauses-new-fiber-optic-construction-permits/",
       "source": "CO Politics",
       "pub_date": "2026-12-23T23:53:42+00:00",
-      "age_hours": 47.842830282777776,
+      "age_hours": 53.03909293805555,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "All Roads shelter leader retiring",
+      "link": "https://bizwest.com/2026/12/23/all-roads-shelter-leader-retiring/",
+      "source": "BizWest",
+      "pub_date": "2026-12-23T21:36:57+00:00",
+      "age_hours": 55.31719462,
+      "breaking": false,
+      "time_ago": "2 days ago"
+    },
+    {
+      "title": "Boulder County awards nearly $1.1M for wildlife mitigation project",
+      "link": "https://bizwest.com/2026/12/23/boulder-county-awards-nearly-1-1m-for-wildlife-mitigation-project/",
+      "source": "BizWest",
+      "pub_date": "2026-12-23T21:31:17+00:00",
+      "age_hours": 55.41163939222222,
+      "breaking": false,
+      "time_ago": "2 days ago"
     }
   ]
 }
