@@ -1,51 +1,60 @@
 {
   "fetched_date": "2026-12-26",
-  "fetched_at": "2026-12-26 17:26:45",
+  "fetched_at": "2026-12-26 21:29:11",
   "article_count": 20,
   "breaking_count": 1,
   "articles": [
+    {
+      "title": "Denver Public Library to begin lending video games in 2027",
+      "link": "https://kdvr.com/news/local/denver-public-library-to-begin-lending-video-games-in-2027/",
+      "source": "Fox31",
+      "pub_date": "2026-12-26T19:18:36+00:00",
+      "age_hours": 2.172399386111111,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
     {
       "title": "Congressional stockings filled at the expense of taxpayers | A LOOK BACK",
       "link": "https://www.coloradopolitics.com/2026/12/26/congressional-stockings-filled-at-the-expense-of-taxpayers-a-look-back/",
       "source": "CO Politics",
       "pub_date": "2026-12-26T12:00:00+00:00",
-      "age_hours": 5.442273683333333,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
+      "age_hours": 9.482625121944444,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Volunteers work to spread Christmas joy to hundreds in Denver",
       "link": "https://www.9news.com/article/news/local/denver-christmas-homeless-supplies-giveaway/73-f459a75e-a939-43ae-b70a-878ed7efbb32",
       "source": "9News",
       "pub_date": "2026-12-26T04:23:52+00:00",
-      "age_hours": 13.043956801111111,
+      "age_hours": 17.0842814975,
       "breaking": false,
-      "time_ago": "13 hrs ago"
+      "time_ago": "17 hrs ago"
     },
     {
       "title": "Man killed in fatal backyard shooting in Adonea neighborhood early Friday, Aurora police say",
       "link": "https://sentinelcolorado.com/metro/man-killed-in-fatal-backyard-shooting-in-adonea-neighborhood-early-friday-aurora-police-say/",
       "source": "Sentinel",
       "pub_date": "2026-12-25T20:15:00+00:00",
-      "age_hours": 21.192303416666668,
+      "age_hours": 25.232651661944445,
       "breaking": false,
-      "time_ago": "21 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Walmart plans to bring drone deliveries to Denver metro area in 2027",
       "link": "https://kdvr.com/news/local/walmart-plans-to-bring-drone-deliveries-to-denver-metro-area-in-2027/",
       "source": "Fox31",
       "pub_date": "2026-12-25T19:44:49+00:00",
-      "age_hours": 21.695066606944444,
+      "age_hours": 25.735454992777775,
       "breaking": false,
-      "time_ago": "21 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Holiday returns are getting tougher: Woman quoted $800 just to send back a chair",
       "link": "https://www.denver7.com/dont-waste-your-money/holiday-returns-are-getting-tougher-woman-quoted-800-just-to-send-back-a-chair",
       "source": "Denver7",
       "pub_date": "2026-12-25T12:44:54+00:00",
-      "age_hours": 28.693558153055555,
+      "age_hours": 32.73392472472222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -54,7 +63,7 @@
       "link": "https://denverite.com/2026/12/25/queen-city-co-op-housing-denver/",
       "source": "Denverite",
       "pub_date": "2026-12-25T11:00:00+00:00",
-      "age_hours": 30.441585509166664,
+      "age_hours": 34.481949238055556,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -63,7 +72,7 @@
       "link": "https://www.westword.com/arts-culture/colorado-professor-explores-charm-of-hallmark-holiday-movies-40818577/",
       "source": "Westword",
       "pub_date": "2026-12-25T07:00:00-07:00",
-      "age_hours": 27.442133894166666,
+      "age_hours": 31.48248932222222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -72,7 +81,7 @@
       "link": "https://www.9news.com/article/news/local/colorado-news/synagogue-rebuildd-after-massive-denver-fire/73-356ed47e-e41e-4c68-a2cf-b5d61b88f8f7",
       "source": "9News",
       "pub_date": "2026-12-25T01:38:29+00:00",
-      "age_hours": 39.80034579,
+      "age_hours": 43.84067050777777,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -81,7 +90,7 @@
       "link": "https://kdvr.com/news/local/niall-horan-abruptly-cancels-denver-concert-date/",
       "source": "Fox31",
       "pub_date": "2026-12-25T00:03:39+00:00",
-      "age_hours": 41.38117779861111,
+      "age_hours": 45.42156621416667,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -90,7 +99,7 @@
       "link": "https://www.9news.com/article/news/nation-world/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15",
       "source": "9News",
       "pub_date": "2026-12-24T23:29:57+00:00",
-      "age_hours": 41.94256801833333,
+      "age_hours": 45.98289273944444,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -99,25 +108,16 @@
       "link": "https://www.cpr.org/2026/12/24/rtd-lost-and-found/",
       "source": "CPR",
       "pub_date": "2026-12-24T19:19:45+00:00",
-      "age_hours": 46.11247123638889,
+      "age_hours": 50.152811863888886,
       "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Aldi moves a step closer to opening stores in Colorado",
-      "link": "https://kdvr.com/news/local/aldi-moves-a-step-closer-to-opening-stores-in-colorado/",
-      "source": "Fox31",
-      "pub_date": "2026-12-24T18:53:00+00:00",
-      "age_hours": 46.55867782361111,
-      "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "A $14M wage theft case. Not a dime for Denver strip club workers.",
       "link": "https://www.coloradopolitics.com/2026/12/24/a-14m-wage-theft-case-not-a-dime-for-denver-strip-club-workers/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T16:59:00+00:00",
-      "age_hours": 48.458940383055555,
+      "age_hours": 52.49929182666667,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -126,7 +126,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/24/how-democrats-plan-to-scrutinize-trump-familys-crypto-empire/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T16:30:55+00:00",
-      "age_hours": 48.926995947500004,
+      "age_hours": 52.96734739444444,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -135,7 +135,7 @@
       "link": "https://coloradosun.com/2026/12/24/what-to-do-in-colorado-this-week-comedy-roast-2026/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-24T15:00:00+00:00",
-      "age_hours": 50.441502247222225,
+      "age_hours": 54.48185618527778,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -144,7 +144,7 @@
       "link": "https://coloradosun.com/2026/12/24/united-airlines-fantasy-flight-denver-2026/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-24T10:05:00+00:00",
-      "age_hours": 55.35816921694445,
+      "age_hours": 59.398523581666666,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -153,7 +153,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/24/good-news-bad-news-for-colorados-budget-forecast-paula-noonan/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T08:00:00+00:00",
-      "age_hours": 57.44227381361111,
+      "age_hours": 61.48262527222222,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -162,7 +162,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/23/douglas-county-temporarily-pauses-new-fiber-optic-construction-permits/",
       "source": "CO Politics",
       "pub_date": "2026-12-23T23:53:42+00:00",
-      "age_hours": 65.54727382694445,
+      "age_hours": 69.58762528638889,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -171,7 +171,7 @@
       "link": "https://bizwest.com/2026/12/23/all-roads-shelter-leader-retiring/",
       "source": "BizWest",
       "pub_date": "2026-12-23T21:36:57+00:00",
-      "age_hours": 67.82526783166666,
+      "age_hours": 71.8655938513889,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -180,7 +180,7 @@
       "link": "https://bizwest.com/2026/12/23/boulder-county-awards-nearly-1-1m-for-wildlife-mitigation-project/",
       "source": "BizWest",
       "pub_date": "2026-12-23T21:31:17+00:00",
-      "age_hours": 67.91971280333333,
+      "age_hours": 71.9600393275,
       "breaking": false,
       "time_ago": "2 days ago"
     }
