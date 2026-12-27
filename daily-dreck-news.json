@@ -1,69 +1,87 @@
 {
   "fetched_date": "2026-12-27",
-  "fetched_at": "2026-12-27 15:55:01",
+  "fetched_at": "2026-12-27 20:26:23",
   "article_count": 20,
   "breaking_count": 3,
   "articles": [
+    {
+      "title": "Recycle your Christmas tree in Denver beginning Monday",
+      "link": "https://www.9news.com/article/life/holidays/recycle-your-christmas-tree-in-denver-beginning-monday/73-db48c680-a11e-4a19-bb2c-e43ea1856d4c",
+      "source": "9News",
+      "pub_date": "2026-12-27T17:02:56+00:00",
+      "age_hours": 3.3864934386111107,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Wilding Brands taking over Oskar Blues pubs in Longmont, Lyons",
+      "link": "https://bizwest.com/2026/12/27/wilding-brands-taking-over-oskar-blues-pubs-in-longmont-lyons/",
+      "source": "BizWest",
+      "pub_date": "2026-12-27T15:55:00+00:00",
+      "age_hours": 4.518006605555556,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
     {
       "title": "Judge declines to halt Nederland funds transfers for Eldora bills",
       "link": "https://bizwest.com/2026/12/27/judge-declines-to-halt-nederland-funds-transfers-for-eldora-bills/",
       "source": "BizWest",
       "pub_date": "2026-12-27T15:42:36+00:00",
-      "age_hours": 0.20163264583333332,
+      "age_hours": 4.724673596944445,
       "breaking": true,
-      "time_ago": "12 min ago"
+      "time_ago": "4 hrs ago"
     },
     {
       "title": "Colorado may miss 2030 electric vehicle goal, but sales tick up a bit",
       "link": "https://www.coloradopolitics.com/2026/12/27/colorado-may-miss-2030-electric-vehicle-goal-but-sales-tick-back-up/",
       "source": "CO Politics",
       "pub_date": "2026-12-27T14:00:00+00:00",
-      "age_hours": 1.9129346075,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
+      "age_hours": 6.436077960277778,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
     },
     {
       "title": "Jobs a sore spot for Colorado\u2019s economy",
       "link": "https://www.cpr.org/2026/12/27/colorado-slowed-job-openings/",
       "source": "CPR",
       "pub_date": "2026-12-27T11:00:00+00:00",
-      "age_hours": 4.912239259722222,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 9.435292082777778,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "Body of missing teen found at Denver lake",
       "link": "https://www.9news.com/article/news/local/denver-missing-teen-marco-valdez-arcos-found/73-d8731105-d1e5-4a2f-9f54-fff053b5213a",
       "source": "9News",
       "pub_date": "2026-12-27T06:10:02+00:00",
-      "age_hours": 9.745080585,
+      "age_hours": 14.26816015611111,
       "breaking": false,
-      "time_ago": "9 hrs ago"
+      "time_ago": "14 hrs ago"
     },
     {
       "title": "Denver Police find body of missing teen floating in Garfield Lake",
       "link": "https://kdvr.com/news/local/denver-police-find-body-of-missing-teen-floating-in-garfield-lake/",
       "source": "Fox31",
       "pub_date": "2026-12-26T23:07:31+00:00",
-      "age_hours": 16.787317788611112,
+      "age_hours": 21.310547877500003,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "21 hrs ago"
     },
     {
       "title": "Denver Public Library to begin lending video games in 2027",
       "link": "https://kdvr.com/news/local/denver-public-library-to-begin-lending-video-games-in-2027/",
       "source": "Fox31",
       "pub_date": "2026-12-26T19:18:36+00:00",
-      "age_hours": 20.602595600555553,
+      "age_hours": 25.125825694444444,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Congressional stockings filled at the expense of taxpayers | A LOOK BACK",
       "link": "https://www.coloradopolitics.com/2026/12/26/congressional-stockings-filled-at-the-expense-of-taxpayers-a-look-back/",
       "source": "CO Politics",
       "pub_date": "2026-12-26T12:00:00+00:00",
-      "age_hours": 27.912934651944443,
+      "age_hours": 32.43607800861111,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -72,7 +90,7 @@
       "link": "https://www.9news.com/article/news/local/denver-christmas-homeless-supplies-giveaway/73-f459a75e-a939-43ae-b70a-878ed7efbb32",
       "source": "9News",
       "pub_date": "2026-12-26T04:23:52+00:00",
-      "age_hours": 35.514525084999995,
+      "age_hours": 40.03760465277777,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -81,25 +99,25 @@
       "link": "https://sentinelcolorado.com/metro/man-killed-in-fatal-backyard-shooting-in-adonea-neighborhood-early-friday-aurora-police-say/",
       "source": "Sentinel",
       "pub_date": "2026-12-25T20:15:00+00:00",
-      "age_hours": 43.66296274638889,
+      "age_hours": 48.18611848305556,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Walmart plans to bring drone deliveries to Denver metro area in 2027",
       "link": "https://kdvr.com/news/local/walmart-plans-to-bring-drone-deliveries-to-denver-metro-area-in-2027/",
       "source": "Fox31",
       "pub_date": "2026-12-25T19:44:49+00:00",
-      "age_hours": 44.16565117722222,
+      "age_hours": 48.688881271944446,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Holiday returns are getting tougher: Woman quoted $800 just to send back a chair",
       "link": "https://www.denver7.com/dont-waste-your-money/holiday-returns-are-getting-tougher-woman-quoted-800-just-to-send-back-a-chair",
       "source": "Denver7",
       "pub_date": "2026-12-25T12:44:54+00:00",
-      "age_hours": 51.16411622416667,
+      "age_hours": 55.68746260472223,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -108,7 +126,7 @@
       "link": "https://denverite.com/2026/12/25/queen-city-co-op-housing-denver/",
       "source": "Denverite",
       "pub_date": "2026-12-25T11:00:00+00:00",
-      "age_hours": 52.912200365833336,
+      "age_hours": 57.435254371388886,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -117,7 +135,7 @@
       "link": "https://www.westword.com/arts-culture/colorado-professor-explores-charm-of-hallmark-holiday-movies-40818577/",
       "source": "Westword",
       "pub_date": "2026-12-25T07:00:00-07:00",
-      "age_hours": 49.91270158722222,
+      "age_hours": 54.435914464166665,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -126,34 +144,34 @@
       "link": "https://www.cpr.org/2026/12/24/rtd-lost-and-found/",
       "source": "CPR",
       "pub_date": "2026-12-24T19:19:45+00:00",
-      "age_hours": 68.58307263333333,
+      "age_hours": 73.10612547000001,
       "breaking": false,
-      "time_ago": "2 days ago"
+      "time_ago": "3 days ago"
     },
     {
       "title": "A $14M wage theft case. Not a dime for Denver strip club workers.",
       "link": "https://www.coloradopolitics.com/2026/12/24/a-14m-wage-theft-case-not-a-dime-for-denver-strip-club-workers/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T16:59:00+00:00",
-      "age_hours": 70.92960133888889,
+      "age_hours": 75.45274469777779,
       "breaking": false,
-      "time_ago": "2 days ago"
+      "time_ago": "3 days ago"
     },
     {
       "title": "How Democrats plan to scrutinize Trump family\u2019s crypto empire",
       "link": "https://www.coloradopolitics.com/2026/12/24/how-democrats-plan-to-scrutinize-trump-familys-crypto-empire/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T16:30:55+00:00",
-      "age_hours": 71.39765690138888,
+      "age_hours": 75.92080026055555,
       "breaking": false,
-      "time_ago": "2 days ago"
+      "time_ago": "3 days ago"
     },
     {
       "title": "Good news, bad news for Colorado\u2019s budget forecast | Paula Noonan",
       "link": "https://www.coloradopolitics.com/2026/12/24/good-news-bad-news-for-colorados-budget-forecast-paula-noonan/",
       "source": "CO Politics",
       "pub_date": "2026-12-24T08:00:00+00:00",
-      "age_hours": 79.9129347388889,
+      "age_hours": 84.43607809527776,
       "breaking": false,
       "time_ago": "3 days ago"
     },
@@ -162,25 +180,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/23/douglas-county-temporarily-pauses-new-fiber-optic-construction-permits/",
       "source": "CO Politics",
       "pub_date": "2026-12-23T23:53:42+00:00",
-      "age_hours": 88.01793474722221,
-      "breaking": false,
-      "time_ago": "3 days ago"
-    },
-    {
-      "title": "All Roads shelter leader retiring",
-      "link": "https://bizwest.com/2026/12/23/all-roads-shelter-leader-retiring/",
-      "source": "BizWest",
-      "pub_date": "2026-12-23T21:36:57+00:00",
-      "age_hours": 90.29579962972221,
-      "breaking": false,
-      "time_ago": "3 days ago"
-    },
-    {
-      "title": "Boulder County awards nearly $1.1M for wildlife mitigation project",
-      "link": "https://bizwest.com/2026/12/23/boulder-county-awards-nearly-1-1m-for-wildlife-mitigation-project/",
-      "source": "BizWest",
-      "pub_date": "2026-12-23T21:31:17+00:00",
-      "age_hours": 90.3902440938889,
+      "age_hours": 92.5410781036111,
       "breaking": false,
       "time_ago": "3 days ago"
     }
