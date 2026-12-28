@@ -1,105 +1,159 @@
 {
   "fetched_date": "2026-12-28",
-  "fetched_at": "2026-12-28 07:48:36",
+  "fetched_at": "2026-12-28 18:41:12",
   "article_count": 20,
-  "breaking_count": 2,
+  "breaking_count": 6,
   "articles": [
+    {
+      "title": "Former Regal Continental Theater Site to Become 333-Unit Apartment Community",
+      "link": "https://milehighcre.com/former-regal-continental-theater-site-to-become-333-unit-apartment-community/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-28T17:48:02+00:00",
+      "age_hours": 0.8818343258333333,
+      "breaking": true,
+      "time_ago": "52 min ago"
+    },
+    {
+      "title": "Aerospace Company Expands in Colorado with Broomfield Office Buy",
+      "link": "https://milehighcre.com/aerospace-company-expands-in-colorado-with-broomfield-office-buy/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-28T16:44:24+00:00",
+      "age_hours": 1.942389896388889,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture \u2014 COLORADO COMMENTS",
+      "link": "https://sentinelcolorado.com/nation-world/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-28T16:29:58+00:00",
+      "age_hours": 2.1834346908333333,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Fire crews extinguish kitchen fire at Colorado Sonic",
+      "link": "https://kdvr.com/news/local/fire-crews-extinguish-kitchen-fire-at-colorado-sonic/",
+      "source": "Fox31",
+      "pub_date": "2026-12-28T16:26:50+00:00",
+      "age_hours": 2.23547515,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Fully Leased Central Park Retail Asset Changes Hands for $4.7M",
+      "link": "https://milehighcre.com/fully-leased-central-park-retail-asset-changes-hands-for-4-7m/",
+      "source": "Mile High CRE",
+      "pub_date": "2026-12-28T16:02:20+00:00",
+      "age_hours": 2.643501016666667,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Aurora City Council unanimously approves new data center regs, including residential setbacks",
+      "link": "https://sentinelcolorado.com/metro/aurora-city-council-unanimously-approves-new-data-center-regs-including-residential-setbacks/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-28T14:07:57+00:00",
+      "age_hours": 4.550379409444444,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Is the cannabis industry at risk of another vape-lung crisis?",
+      "link": "https://mjbizdaily.com/news/is-the-cannabis-industry-at-risk-of-another-vape-lung-crisis/619837/",
+      "source": "MJBizDaily",
+      "pub_date": "2026-12-28T11:30:39+00:00",
+      "age_hours": 7.173355538055556,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
+    {
+      "title": "As Denver airport grows, so does its public art collection",
+      "link": "https://coloradosun.com/2026/12/28/dia-public-art-collection-grows-during-construction/",
+      "source": "Colorado Sun",
+      "pub_date": "2026-12-28T11:00:00+00:00",
+      "age_hours": 7.682465151666666,
+      "breaking": false,
+      "time_ago": "7 hrs ago"
+    },
     {
       "title": "FBI warns of hackers using AI to attack businesses, government systems",
       "link": "https://www.9news.com/article/tech/fbi-warns-hackers-using-ai-attack-businesses-government-systems/73-f612846e-0227-41c0-a129-582f2eccb7c5",
       "source": "9News",
       "pub_date": "2026-12-28T05:58:16+00:00",
-      "age_hours": 1.8350566816666667,
-      "breaking": true,
-      "time_ago": "1 hrs ago"
-    },
-    {
-      "title": "Trump says he won\u2019t sign chips export control bill but it will become law without him",
-      "link": "https://sentinelcolorado.com/nation-world/nation/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-28T02:41:37+00:00",
-      "age_hours": 5.112955472777778,
-      "breaking": true,
-      "time_ago": "5 hrs ago"
-    },
-    {
-      "title": "Connect for Health Colorado enrollment is set to drop sharply next year",
-      "link": "https://sentinelcolorado.com/metro/around-aurora/connect-for-health-colorado-enrollment-is-set-to-drop-sharply-next-year/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-28T01:38:21+00:00",
-      "age_hours": 6.167400100833333,
+      "age_hours": 12.711474983055556,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "Denver family raises burial funds, seeks answers after 17-year-old's disappearance",
       "link": "https://kdvr.com/news/local/denver-family-raises-burial-funds-seeks-answers-after-17-year-olds-disappearance/",
       "source": "Fox31",
       "pub_date": "2026-12-28T00:27:15+00:00",
-      "age_hours": 7.35220698,
+      "age_hours": 18.228530605,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "18 hrs ago"
     },
     {
       "title": "Recycle your Christmas tree in Denver beginning Monday",
       "link": "https://www.9news.com/article/life/holidays/recycle-your-christmas-tree-in-denver-beginning-monday/73-db48c680-a11e-4a19-bb2c-e43ea1856d4c",
       "source": "9News",
       "pub_date": "2026-12-27T17:02:56+00:00",
-      "age_hours": 14.757278973333333,
+      "age_hours": 25.633697269166667,
       "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Wilding Brands taking over Oskar Blues pubs in Longmont, Lyons",
       "link": "https://bizwest.com/2026/12/27/wilding-brands-taking-over-oskar-blues-pubs-in-longmont-lyons/",
       "source": "BizWest",
       "pub_date": "2026-12-27T15:55:00+00:00",
-      "age_hours": 15.889017413888888,
+      "age_hours": 26.765388412500002,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Judge declines to halt Nederland funds transfers for Eldora bills",
       "link": "https://bizwest.com/2026/12/27/judge-declines-to-halt-nederland-funds-transfers-for-eldora-bills/",
       "source": "BizWest",
       "pub_date": "2026-12-27T15:42:36+00:00",
-      "age_hours": 16.095684398333333,
+      "age_hours": 26.972055475833336,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Colorado may miss 2030 electric vehicle goal, but sales tick up a bit",
       "link": "https://www.coloradopolitics.com/2026/12/27/colorado-may-miss-2030-electric-vehicle-goal-but-sales-tick-back-up/",
       "source": "CO Politics",
       "pub_date": "2026-12-27T14:00:00+00:00",
-      "age_hours": 17.80655843388889,
+      "age_hours": 28.68285999777778,
       "breaking": false,
-      "time_ago": "17 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Jobs a sore spot for Colorado\u2019s economy",
       "link": "https://www.cpr.org/2026/12/27/colorado-slowed-job-openings/",
       "source": "CPR",
       "pub_date": "2026-12-27T11:00:00+00:00",
-      "age_hours": 20.806141204722223,
+      "age_hours": 31.68253702111111,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
+    },
+    {
+      "title": "Colorado\u2019s Black community must make youth development its top priority in 2027",
+      "link": "https://www.westword.com/opinion/colorado-black-community-youth-development-2027-40977973/",
+      "source": "Westword",
+      "pub_date": "2026-12-27T06:38:38-07:00",
+      "age_hours": 29.038839840555557,
+      "breaking": false,
+      "time_ago": "1 day ago"
     },
     {
       "title": "Body of missing teen found at Denver lake",
       "link": "https://www.9news.com/article/news/local/denver-missing-teen-marco-valdez-arcos-found/73-d8731105-d1e5-4a2f-9f54-fff053b5213a",
       "source": "9News",
       "pub_date": "2026-12-27T06:10:02+00:00",
-      "age_hours": 25.638945667222224,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Denver Police find body of missing teen floating in Garfield Lake",
-      "link": "https://kdvr.com/news/local/denver-police-find-body-of-missing-teen-floating-in-garfield-lake/",
-      "source": "Fox31",
-      "pub_date": "2026-12-26T23:07:31+00:00",
-      "age_hours": 32.681095935,
+      "age_hours": 36.515363970555555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,7 +162,16 @@
       "link": "https://kdvr.com/news/local/denver-public-library-to-begin-lending-video-games-in-2027/",
       "source": "Fox31",
       "pub_date": "2026-12-26T19:18:36+00:00",
-      "age_hours": 36.49637374222222,
+      "age_hours": 47.37269740694444,
+      "breaking": false,
+      "time_ago": "1 day ago"
+    },
+    {
+      "title": "Arapahoe County launches Green Workforce career program",
+      "link": "https://www.coloradopolitics.com/2026/12/26/arapahoe-county-launches-green-workforce-career-program/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-26T19:05:00+00:00",
+      "age_hours": 47.59952670277778,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -117,72 +180,9 @@
       "link": "https://www.coloradopolitics.com/2026/12/26/congressional-stockings-filled-at-the-expense-of-taxpayers-a-look-back/",
       "source": "CO Politics",
       "pub_date": "2026-12-26T12:00:00+00:00",
-      "age_hours": 43.80655848138889,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Volunteers work to spread Christmas joy to hundreds in Denver",
-      "link": "https://www.9news.com/article/news/local/denver-christmas-homeless-supplies-giveaway/73-f459a75e-a939-43ae-b70a-878ed7efbb32",
-      "source": "9News",
-      "pub_date": "2026-12-26T04:23:52+00:00",
-      "age_hours": 51.40839016166667,
+      "age_hours": 54.68286007027778,
       "breaking": false,
       "time_ago": "2 days ago"
-    },
-    {
-      "title": "Walmart plans to bring drone deliveries to Denver metro area in 2027",
-      "link": "https://kdvr.com/news/local/walmart-plans-to-bring-drone-deliveries-to-denver-metro-area-in-2027/",
-      "source": "Fox31",
-      "pub_date": "2026-12-25T19:44:49+00:00",
-      "age_hours": 60.05942931888889,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Holiday returns are getting tougher: Woman quoted $800 just to send back a chair",
-      "link": "https://www.denver7.com/dont-waste-your-money/holiday-returns-are-getting-tougher-woman-quoted-800-just-to-send-back-a-chair",
-      "source": "Denver7",
-      "pub_date": "2026-12-25T12:44:54+00:00",
-      "age_hours": 67.05803271722222,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Could cooperative living be the affordable housing fix Denverites need?",
-      "link": "https://denverite.com/2026/12/25/queen-city-co-op-housing-denver/",
-      "source": "Denverite",
-      "pub_date": "2026-12-25T11:00:00+00:00",
-      "age_hours": 68.80610663750001,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Will work for love: The big small business of Hallmark movies",
-      "link": "https://www.westword.com/arts-culture/colorado-professor-explores-charm-of-hallmark-holiday-movies-40818577/",
-      "source": "Westword",
-      "pub_date": "2026-12-25T07:00:00-07:00",
-      "age_hours": 65.8064070111111,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Listen: Go inside RTD\u2019s surprisingly sentimental lost and found",
-      "link": "https://www.cpr.org/2026/12/24/rtd-lost-and-found/",
-      "source": "CPR",
-      "pub_date": "2026-12-24T19:19:45+00:00",
-      "age_hours": 84.47697458277779,
-      "breaking": false,
-      "time_ago": "3 days ago"
-    },
-    {
-      "title": "A $14M wage theft case. Not a dime for Denver strip club workers.",
-      "link": "https://www.coloradopolitics.com/2026/12/24/a-14m-wage-theft-case-not-a-dime-for-denver-strip-club-workers/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-24T16:59:00+00:00",
-      "age_hours": 86.8232251688889,
-      "breaking": false,
-      "time_ago": "3 days ago"
     }
   ]
 }
