@@ -1,188 +1,188 @@
 {
-  "fetched_date": "2026-12-29",
-  "fetched_at": "2026-12-29 18:34:55",
+  "fetched_date": "2026-12-30",
+  "fetched_at": "2026-12-30 00:11:22",
   "article_count": 20,
-  "breaking_count": 3,
+  "breaking_count": 15,
   "articles": [
+    {
+      "title": "Gov.-elect Phil Weiser names nominees, hires for top transportation, housing and human services roles",
+      "link": "https://www.cpr.org/2026/12/29/phil-weiser-cabinet-nominees-transportation-housing-health/",
+      "source": "CPR",
+      "pub_date": "2026-12-30T00:05:47+00:00",
+      "age_hours": 0.08828811888888888,
+      "breaking": true,
+      "time_ago": "5 min ago"
+    },
+    {
+      "title": "Denver firm, Colorado utility on first commercial laser fusion plant",
+      "link": "https://www.coloradopolitics.com/2026/12/29/denver-firm-colorado-utility-on-first-commercial-laser-fusion-plant/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-29T23:27:39+00:00",
+      "age_hours": 0.7244436147222223,
+      "breaking": true,
+      "time_ago": "43 min ago"
+    },
+    {
+      "title": "Drury hotel may rise at I-25 and Crossroads",
+      "link": "https://bizwest.com/2026/12/29/drury-hotel-may-rise-at-i-25-and-crossroads/",
+      "source": "BizWest",
+      "pub_date": "2026-12-29T21:46:16+00:00",
+      "age_hours": 2.4128840111111107,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes",
+      "link": "https://sentinelcolorado.com/uncategorized/beetles-spiders-and-flies-oh-my-scientists-find-2000-critter-species-sharing-our-homes/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-29T21:36:45+00:00",
+      "age_hours": 2.5728128266666666,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+      "link": "https://sentinelcolorado.com/uncategorized/russia-and-ukraine-will-swap-more-pows-as-kyiv-warns-of-a-major-missile-strike-before-ceasefire/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-29T21:34:09+00:00",
+      "age_hours": 2.616146388333333,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Beloved Longmont restaurant closing after 45 years",
+      "link": "https://kdvr.com/news/local/beloved-longmont-restaurant-closing-after-45-years/",
+      "source": "Fox31",
+      "pub_date": "2026-12-29T21:31:15+00:00",
+      "age_hours": 2.6641542308333332,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Supreme Court to hear challenge to Trump\u2019s mandatory detention policy",
+      "link": "https://www.coloradopolitics.com/2026/12/29/supreme-court-to-hear-challenge-to-trumps-mandatory-detention-policy/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-29T21:27:24+00:00",
+      "age_hours": 2.7286103372222223,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver's longest-running bar opens location at airport",
+      "link": "https://kdvr.com/news/local/denvers-longest-running-bar-opens-location-at-airport/",
+      "source": "Fox31",
+      "pub_date": "2026-12-29T21:23:00+00:00",
+      "age_hours": 2.801654196111111,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Mike O\u2019Shays to close after 45 years in Longmont",
+      "link": "https://bizwest.com/2026/12/29/mike-oshays-to-close-after-45-years-in-longmont/",
+      "source": "BizWest",
+      "pub_date": "2026-12-29T21:20:17+00:00",
+      "age_hours": 2.845939960277778,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "The ROI of Live: The pre-event funnel",
+      "link": "https://bizwest.com/2026/12/29/the-roi-of-live-the-pre-event-funnel/",
+      "source": "BizWest",
+      "pub_date": "2026-12-29T20:54:14+00:00",
+      "age_hours": 3.280106655555555,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Pueblo County authorities trying to ID woman's remains found in 2022",
+      "link": "https://kdvr.com/news/colorado/pueblo-county-authorities-trying-to-id-womans-remains-found-in-2022/",
+      "source": "Fox31",
+      "pub_date": "2026-12-29T20:19:48+00:00",
+      "age_hours": 3.8549876516666663,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
+    },
+    {
+      "title": "Denver minimum wage workers to see pay increase in 2027",
+      "link": "https://kdvr.com/news/local/denver-minimum-wage-workers-to-see-pay-increase-in-2027/",
+      "source": "Fox31",
+      "pub_date": "2026-12-29T19:40:05+00:00",
+      "age_hours": 4.516932033611111,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Police on scene of deadly crash near Aurora",
+      "link": "https://kdvr.com/news/local/police-on-scene-of-serious-injury-crash-in-northeast-denver/",
+      "source": "Fox31",
+      "pub_date": "2026-12-29T19:34:51+00:00",
+      "age_hours": 4.604154144722222,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "RTD to offer free rides across Denver metro area on New Year\u2019s Eve",
+      "link": "https://kdvr.com/news/local/rtd-to-offer-free-rides-across-denver-metro-area-on-new-years-eve/",
+      "source": "Fox31",
+      "pub_date": "2026-12-29T18:45:47+00:00",
+      "age_hours": 5.421932057777778,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
     {
       "title": "BMC Investments Restarts Construction on First Development Outside Colorado",
       "link": "https://milehighcre.com/bmc-investments-restarts-construction-on-first-development-outside-colorado/",
       "source": "Mile High CRE",
       "pub_date": "2026-12-29T18:21:44+00:00",
-      "age_hours": 0.21501213055555557,
+      "age_hours": 5.822198638055556,
       "breaking": true,
-      "time_ago": "12 min ago"
+      "time_ago": "5 hrs ago"
     },
     {
       "title": "Democrat\u2019s JBC role, nonprofit interests raise questions of conflict",
       "link": "https://www.coloradopolitics.com/2026/12/29/garcias-jbc-role-nonprofit-interests-draw-scrutiny-raise-questions/",
       "source": "CO Politics",
       "pub_date": "2026-12-29T16:00:00+00:00",
-      "age_hours": 2.577797362777778,
-      "breaking": true,
-      "time_ago": "2 hrs ago"
-    },
-    {
-      "title": "The year in flops, from \u2018Digger\u2019 to \u2018Madden,\u2019 and what lessons Hollywood can learn from them",
-      "link": "https://sentinelcolorado.com/uncategorized/the-year-in-flops-from-digger-to-madden-and-what-lessons-hollywood-can-learn-from-them/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-29T13:41:42+00:00",
-      "age_hours": 4.88281456,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 8.18527703638889,
+      "breaking": false,
+      "time_ago": "8 hrs ago"
     },
     {
       "title": "What\u2019s in a name? For Colorado\u2019s shelter animals, clever handles can lead to adoption",
       "link": "https://coloradosun.com/2026/12/29/colorados-shelter-animals-clever-names-adoption/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-29T11:15:00+00:00",
-      "age_hours": 7.3273633049999995,
+      "age_hours": 12.934515619166666,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "The Wisdom Collective aims to build a generation of leaders with experience living unhoused",
       "link": "https://denverite.com/2026/12/29/wisdom-collective-homelessness-leadership/",
       "source": "Denverite",
       "pub_date": "2026-12-29T11:00:00+00:00",
-      "age_hours": 7.577415311666667,
+      "age_hours": 13.184627816666667,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "The good, the bad and the ugly of the 119th Congress",
       "link": "https://www.cpr.org/2026/12/29/119th-congress-bills-disagreements/",
       "source": "CPR",
       "pub_date": "2026-12-29T11:00:00+00:00",
-      "age_hours": 7.577449862777778,
+      "age_hours": 13.184677079444443,
       "breaking": false,
-      "time_ago": "7 hrs ago"
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "'Hands off Cuba:' Dozens gather in Denver to protest U.S. strike on Cuban military facility",
       "link": "https://kdvr.com/news/local/hands-off-cuba-dozens-gather-in-denver-to-protest-u-s-strike-on-cuban-military-facility/",
       "source": "Fox31",
       "pub_date": "2026-12-29T03:46:20+00:00",
-      "age_hours": 14.805402422222222,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
-    },
-    {
-      "title": "Survivor works through PTSD, guilt five years after Denver/Lakewood shooting spree",
-      "link": "https://www.9news.com/article/news/local/survivor-works-through-ptsd-guilt-five-years-after-denverlakewood-shooting-spree/73-25361f7b-ffa3-4260-b9c5-237f9ad9a582",
-      "source": "9News",
-      "pub_date": "2026-12-29T02:32:16+00:00",
-      "age_hours": 16.039733718333334,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "Recycle your Christmas tree in Denver beginning Monday",
-      "link": "https://www.9news.com/article/life/holidays/recycle-your-christmas-tree-in-denver-beginning-monday/73-db48c680-a11e-4a19-bb2c-e43ea1856d4c",
-      "source": "9News",
-      "pub_date": "2026-12-29T01:35:55+00:00",
-      "age_hours": 16.97890044,
-      "breaking": false,
-      "time_ago": "16 hrs ago"
-    },
-    {
-      "title": "New Veo ride parking regulations take effect New Years Eve in Denver",
-      "link": "https://kdvr.com/news/local/new-veo-ride-parking-regulations-take-effect-new-years-eve-in-denver/",
-      "source": "Fox31",
-      "pub_date": "2026-12-29T00:00:24+00:00",
-      "age_hours": 18.57095805861111,
-      "breaking": false,
-      "time_ago": "18 hrs ago"
-    },
-    {
-      "title": "USPS letter carrier robbed in Denver, police say",
-      "link": "https://kdvr.com/news/local/usps-letter-carrier-robbed-in-denver-police-say/",
-      "source": "Fox31",
-      "pub_date": "2026-12-28T23:49:34+00:00",
-      "age_hours": 18.75151364722222,
-      "breaking": false,
-      "time_ago": "18 hrs ago"
-    },
-    {
-      "title": "Man's sentence slashed to one fifth of original through Colorado's '2nd look law'",
-      "link": "https://kdvr.com/news/local/mans-sentence-slashed-to-one-fifth-of-original-through-colorados-2nd-look-law/",
-      "source": "Fox31",
-      "pub_date": "2026-12-28T22:40:54+00:00",
-      "age_hours": 19.895958015833333,
-      "breaking": false,
-      "time_ago": "19 hrs ago"
-    },
-    {
-      "title": "Tangerine to close in Boulder; Lafayette, Longmont cafes will remain",
-      "link": "https://bizwest.com/2026/12/28/tangerine-to-close-in-boulder-lafayette-longmont-cafes-will-remain/",
-      "source": "BizWest",
-      "pub_date": "2026-12-28T21:47:25+00:00",
-      "age_hours": 20.786671763333334,
+      "age_hours": 20.412765438055555,
       "breaking": false,
       "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Police investigate suspected arson at Moe\u2019s bagels in Boulder",
-      "link": "https://bizwest.com/2026/12/28/police-investigate-suspected-arson-at-moes-bagels-in-boulder/",
-      "source": "BizWest",
-      "pub_date": "2026-12-28T21:46:38+00:00",
-      "age_hours": 20.799727731388888,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Greeley seeks artists for MERGE project",
-      "link": "https://bizwest.com/2026/12/28/greeley-seeks-artists-for-merge-project/",
-      "source": "BizWest",
-      "pub_date": "2026-12-28T21:44:03+00:00",
-      "age_hours": 20.842783315,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Infleqtion inks multi-million dollar deal to build quantum computer for UK gov",
-      "link": "https://bizwest.com/2026/12/28/infleqtion-inks-multi-million-dollar-deal-to-build-quantum-computer-for-uk-gov/",
-      "source": "BizWest",
-      "pub_date": "2026-12-28T21:26:00+00:00",
-      "age_hours": 21.143616670555556,
-      "breaking": false,
-      "time_ago": "21 hrs ago"
-    },
-    {
-      "title": "Amped Fitness opening first Colorado location in Westminster",
-      "link": "https://bizwest.com/2026/12/28/amped-fitness-opening-first-colorado-location-in-westminster/",
-      "source": "BizWest",
-      "pub_date": "2026-12-28T21:23:49+00:00",
-      "age_hours": 21.180005564166663,
-      "breaking": false,
-      "time_ago": "21 hrs ago"
-    },
-    {
-      "title": "North Weld hikes water rates another 4%",
-      "link": "https://bizwest.com/2026/12/28/north-weld-hikes-water-rates-another-4/",
-      "source": "BizWest",
-      "pub_date": "2026-12-28T21:21:55+00:00",
-      "age_hours": 21.211672255277776,
-      "breaking": false,
-      "time_ago": "21 hrs ago"
-    },
-    {
-      "title": "Haselden\u2019s 30-Year Holiday Tradition Delivers 1,200+ Homemade Treats",
-      "link": "https://milehighcre.com/haselden-delivers-1200-homemade-treats-in-30-year-holiday-tradition/",
-      "source": "Mile High CRE",
-      "pub_date": "2026-12-28T19:33:01+00:00",
-      "age_hours": 23.026956607777777,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
-    },
-    {
-      "title": "De Cambra to join Colorado Concern as VP of government affairs",
-      "link": "https://www.coloradopolitics.com/2026/12/28/de-cambra-to-join-colorado-concern-as-vp-of-government-affairs/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-28T19:00:46+00:00",
-      "age_hours": 23.565019636944445,
-      "breaking": false,
-      "time_ago": "23 hrs ago"
     }
   ]
 }
