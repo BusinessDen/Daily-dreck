@@ -1,105 +1,150 @@
 {
   "fetched_date": "2027-01-01",
-  "fetched_at": "2027-01-01 07:55:03",
+  "fetched_at": "2027-01-01 16:26:35",
   "article_count": 20,
-  "breaking_count": 2,
+  "breaking_count": 7,
   "articles": [
+    {
+      "title": "Denver police investigating multiple shootings on New Year\u2019s Day",
+      "link": "https://kdvr.com/news/local/denver-police-investigating-multiple-shootings-on-new-years-day/",
+      "source": "Fox31",
+      "pub_date": "2027-01-01T15:47:17+00:00",
+      "age_hours": 0.6544353466666667,
+      "breaking": true,
+      "time_ago": "39 min ago"
+    },
+    {
+      "title": "One injured in Southwest Denver New Year's Day shooting",
+      "link": "https://kdvr.com/news/local/one-injured-in-southwest-denver-new-years-day-shooting/",
+      "source": "Fox31",
+      "pub_date": "2027-01-01T15:26:16+00:00",
+      "age_hours": 1.0047131808333334,
+      "breaking": true,
+      "time_ago": "1 hrs ago"
+    },
+    {
+      "title": "Curveballs abound in Colorado\u2019s seismic, history-making political year",
+      "link": "https://www.coloradopolitics.com/2027/01/01/curveballs-abound-in-colorados-seismic-history-making-political-year/",
+      "source": "CO Politics",
+      "pub_date": "2027-01-01T12:00:00+00:00",
+      "age_hours": 4.4427002425,
+      "breaking": true,
+      "time_ago": "4 hrs ago"
+    },
+    {
+      "title": "Hurry up and wait: Colorado wildlife officers rescue a rare trout with old-fashioned fishing poles",
+      "link": "https://coloradosun.com/2027/01/01/colorado-makes-rare-fish-rescues-drought-cuttthroats/",
+      "source": "Colorado Sun",
+      "pub_date": "2027-01-01T11:08:00+00:00",
+      "age_hours": 5.3084886552777775,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "Corey Hutchins\u2019 year in review: The news behind the news in Colorado\u2019s media world in 2026",
+      "link": "https://coloradosun.com/2027/01/01/corey-hutchins-media-year-in-review-2026/",
+      "source": "Colorado Sun",
+      "pub_date": "2027-01-01T11:02:00+00:00",
+      "age_hours": 5.408488680555555,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "A first-of-its-kind Denver apartment complex aims to serve urban Native American residents",
+      "link": "https://denverite.com/2027/01/01/affordable-apartment-health-clinic-native-american/",
+      "source": "Denverite",
+      "pub_date": "2027-01-01T11:00:00+00:00",
+      "age_hours": 5.441938936111111,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
+    {
+      "title": "At Nocturne, executive chef Greg Weadick makes music with his innovative culinary creations",
+      "link": "https://denverite.com/2027/01/01/nocturne-jazz-chef/",
+      "source": "Denverite",
+      "pub_date": "2027-01-01T11:00:00+00:00",
+      "age_hours": 5.441938976666667,
+      "breaking": true,
+      "time_ago": "5 hrs ago"
+    },
     {
       "title": "Veo implements mandatory parking zones in downtown Denver on New Year's Eve",
       "link": "https://www.9news.com/article/news/community/transportation/veo-implements-mandatory-parking-zones-in-downtown-denver-on-new-years-eve/73-fe2d3e97-dc48-42af-bf45-dcce5064c417",
       "source": "9News",
       "pub_date": "2027-01-01T04:25:10+00:00",
-      "age_hours": 3.493070225,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 12.022586383611111,
+      "breaking": false,
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "Denver police seek surveillance video after missing teen found dead",
       "link": "https://www.9news.com/article/news/local/denver-police-seek-surveillance-video-missing-teen-found-dead/73-a35226aa-ca34-4da0-b423-1c854082049e",
       "source": "9News",
       "pub_date": "2027-01-01T04:06:15+00:00",
-      "age_hours": 3.808348034722222,
-      "breaking": true,
-      "time_ago": "3 hrs ago"
+      "age_hours": 12.33786420888889,
+      "breaking": false,
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "Denver riders could face fines for improperly parking rental e-bikes, scooters",
       "link": "https://kdvr.com/news/local/denver-riders-could-face-fines-for-improperly-parking-rental-e-bikes-scooters/",
       "source": "Fox31",
       "pub_date": "2027-01-01T01:04:19+00:00",
-      "age_hours": 6.841082630277778,
+      "age_hours": 15.370546556388888,
       "breaking": false,
-      "time_ago": "6 hrs ago"
+      "time_ago": "15 hrs ago"
     },
     {
       "title": "Appeals court limits liability for injuries caused by tow truck hazard",
       "link": "https://www.coloradopolitics.com/2026/12/31/appeals-court-limits-liability-for-injuries-caused-by-tow-truck-hazard/",
       "source": "CO Politics",
       "pub_date": "2026-12-31T23:48:44+00:00",
-      "age_hours": 8.100964929722222,
+      "age_hours": 16.630478127499998,
       "breaking": false,
-      "time_ago": "8 hrs ago"
+      "time_ago": "16 hrs ago"
     },
     {
       "title": "Fall Sports All-Aurora 2026: Full Aurora Sentinel All-Aurora Boys Tennis Team",
       "link": "https://sentinelcolorado.com/sports/preps/boys-tennis-preps/fall-sports-all-aurora-2026-full-aurora-sentinel-all-aurora-boys-tennis-team/",
       "source": "Sentinel",
       "pub_date": "2026-12-31T21:28:58+00:00",
-      "age_hours": 10.430442210277777,
+      "age_hours": 18.959969323055557,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "18 hrs ago"
     },
     {
       "title": "6 Denver firefighters flew across the world to teach Mongolian firefighters",
       "link": "https://kdvr.com/news/local/6-denver-firefighters-flew-across-the-world-to-teach-mongolian-firefighters/",
       "source": "Fox31",
       "pub_date": "2026-12-31T21:14:19+00:00",
-      "age_hours": 10.67441598777778,
+      "age_hours": 19.203879955833333,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "19 hrs ago"
     },
     {
       "title": "When will Denver see its first 8 p.m. sunset in 2027?",
       "link": "https://kdvr.com/news/local/when-will-denver-see-its-first-8-p-m-sunset-in-2027/",
       "source": "Fox31",
       "pub_date": "2026-12-31T21:12:36+00:00",
-      "age_hours": 10.70302716,
+      "age_hours": 19.232491141944443,
       "breaking": false,
-      "time_ago": "10 hrs ago"
+      "time_ago": "19 hrs ago"
     },
     {
       "title": "Denver to host free movie screenings on New Year\u2019s Day",
       "link": "https://kdvr.com/news/local/denver-to-host-free-movie-screenings-on-new-years-day/",
       "source": "Fox31",
       "pub_date": "2026-12-31T20:02:57+00:00",
-      "age_hours": 11.863860369166666,
+      "age_hours": 20.393324360555553,
       "breaking": false,
-      "time_ago": "11 hrs ago"
-    },
-    {
-      "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019",
-      "link": "https://sentinelcolorado.com/uncategorized/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-31T14:16:48+00:00",
-      "age_hours": 17.63322066,
-      "breaking": false,
-      "time_ago": "17 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "How one program is making dreams come true through ballet and \u2018The Nutcracker\u2019",
       "link": "https://www.cpr.org/2026/12/31/adaptive-nutcracker-colorado-ballet/",
       "source": "CPR",
       "pub_date": "2026-12-31T11:00:00+00:00",
-      "age_hours": 20.912460970833333,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Denver approves $1 million contract for airfield driving simulators at DIA",
-      "link": "https://www.9news.com/article/travel/denver-international-airport-employee-driving-simulators/73-29ed16fb-aa84-4f40-bc6c-c1a953a2ce56",
-      "source": "9News",
-      "pub_date": "2026-12-31T03:53:57+00:00",
-      "age_hours": 28.0133481075,
+      "age_hours": 29.44198471777778,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,7 +153,7 @@
       "link": "https://www.cpr.org/2026/12/30/second-colorado-child-flu-death/",
       "source": "CPR",
       "pub_date": "2026-12-31T01:58:42+00:00",
-      "age_hours": 29.93412777388889,
+      "age_hours": 38.463651445,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -117,7 +162,7 @@
       "link": "https://kdvr.com/news/local/dog-owner-sues-denver-beer-co-for-hops-vines-that-poisoned-dog/",
       "source": "Fox31",
       "pub_date": "2026-12-31T00:53:57+00:00",
-      "age_hours": 31.013860522222224,
+      "age_hours": 39.54332451166667,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -126,7 +171,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/30/work-continued-at-hudson-facility-after-injunction-ice-tells-court/",
       "source": "CO Politics",
       "pub_date": "2026-12-31T00:04:21+00:00",
-      "age_hours": 31.840687194444445,
+      "age_hours": 40.37020039055555,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -135,52 +180,7 @@
       "link": "https://kdvr.com/denver-guide/where-to-see-fireworks-in-denver-off-i-70-on-new-years-eve/",
       "source": "Fox31",
       "pub_date": "2026-12-30T21:43:01+00:00",
-      "age_hours": 34.196082689722225,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Crocs faces another lawsuit over footwear\u2019s content",
-      "link": "https://bizwest.com/2026/12/30/crocs-faces-another-lawsuit-over-footwears-content/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T21:15:39+00:00",
-      "age_hours": 34.651065244722226,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Fort Collins\u2019 CGRS acquires Total Flow",
-      "link": "https://bizwest.com/2026/12/30/fort-collins-cgrs-acquires-total-flow/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T21:10:29+00:00",
-      "age_hours": 34.73717637055555,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "\u2018Perverts\u2019: Lauren Boebert taunts critics of her Cameo business",
-      "link": "https://www.coloradopolitics.com/2026/12/30/perverts-lauren-boebert-taunts-critics-of-her-cameo-business/",
-      "source": "CO Politics",
-      "pub_date": "2026-12-30T20:38:51+00:00",
-      "age_hours": 35.26568721305556,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Greeley opens applications for 2027 housing, community-development funding",
-      "link": "https://bizwest.com/2026/12/30/greeley-opens-applications-for-2027-housing-community-development-funding/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T20:22:30+00:00",
-      "age_hours": 35.53689859694445,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Boulder County to award $8.5M in Community Partnership Grants",
-      "link": "https://bizwest.com/2026/12/30/boulder-county-to-award-8-5m-in-community-partnership-grants/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T20:21:11+00:00",
-      "age_hours": 35.558843044444444,
+      "age_hours": 42.72554665916667,
       "breaking": false,
       "time_ago": "1 day ago"
     }
