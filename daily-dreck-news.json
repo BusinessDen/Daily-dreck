@@ -1,186 +1,186 @@
 {
-  "fetched_date": "2026-12-31",
-  "fetched_at": "2026-12-31 18:27:51",
+  "fetched_date": "2027-01-01",
+  "fetched_at": "2027-01-01 00:03:01",
   "article_count": 20,
-  "breaking_count": 2,
+  "breaking_count": 5,
   "articles": [
     {
-      "title": "Fall Sports All-Aurora 2026: Full Aurora Sentinel All-Aurora Boys Golf Team",
-      "link": "https://sentinelcolorado.com/sports/preps/boys-golf/fall-sports-all-aurora-2026-full-aurora-sentinel-all-aurora-boys-golf-team/",
-      "source": "Sentinel",
-      "pub_date": "2026-12-31T18:00:03+00:00",
-      "age_hours": 0.46316885166666666,
+      "title": "Appeals court limits liability for injuries caused by tow truck hazard",
+      "link": "https://www.coloradopolitics.com/2026/12/31/appeals-court-limits-liability-for-injuries-caused-by-tow-truck-hazard/",
+      "source": "CO Politics",
+      "pub_date": "2026-12-31T23:48:44+00:00",
+      "age_hours": 0.2346261761111111,
       "breaking": true,
-      "time_ago": "27 min ago"
+      "time_ago": "14 min ago"
+    },
+    {
+      "title": "Fall Sports All-Aurora 2026: Full Aurora Sentinel All-Aurora Boys Tennis Team",
+      "link": "https://sentinelcolorado.com/sports/preps/boys-tennis-preps/fall-sports-all-aurora-2026-full-aurora-sentinel-all-aurora-boys-tennis-team/",
+      "source": "Sentinel",
+      "pub_date": "2026-12-31T21:28:58+00:00",
+      "age_hours": 2.5640953244444447,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "6 Denver firefighters flew across the world to teach Mongolian firefighters",
+      "link": "https://kdvr.com/news/local/6-denver-firefighters-flew-across-the-world-to-teach-mongolian-firefighters/",
+      "source": "Fox31",
+      "pub_date": "2026-12-31T21:14:19+00:00",
+      "age_hours": 2.8079650408333334,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "When will Denver see its first 8 p.m. sunset in 2027?",
+      "link": "https://kdvr.com/news/local/when-will-denver-see-its-first-8-p-m-sunset-in-2027/",
+      "source": "Fox31",
+      "pub_date": "2026-12-31T21:12:36+00:00",
+      "age_hours": 2.836576225,
+      "breaking": true,
+      "time_ago": "2 hrs ago"
+    },
+    {
+      "title": "Denver to host free movie screenings on New Year\u2019s Day",
+      "link": "https://kdvr.com/news/local/denver-to-host-free-movie-screenings-on-new-years-day/",
+      "source": "Fox31",
+      "pub_date": "2026-12-31T20:02:57+00:00",
+      "age_hours": 3.997409434444444,
+      "breaking": true,
+      "time_ago": "3 hrs ago"
     },
     {
       "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019",
       "link": "https://sentinelcolorado.com/uncategorized/kering-ceo-apologizes-for-saying-guccis-biggest-spenders-were-milked-like-cows/",
       "source": "Sentinel",
       "pub_date": "2026-12-31T14:16:48+00:00",
-      "age_hours": 4.184002754444444,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 9.766873944722223,
+      "breaking": false,
+      "time_ago": "9 hrs ago"
     },
     {
       "title": "How one program is making dreams come true through ballet and \u2018The Nutcracker\u2019",
       "link": "https://www.cpr.org/2026/12/31/adaptive-nutcracker-colorado-ballet/",
       "source": "CPR",
       "pub_date": "2026-12-31T11:00:00+00:00",
-      "age_hours": 7.463358248055556,
+      "age_hours": 13.04634926138889,
       "breaking": false,
-      "time_ago": "7 hrs ago"
-    },
-    {
-      "title": "Castle Rock restaurant owners still waiting to reopen more than 6 months after fires",
-      "link": "https://kdvr.com/news/local/castle-rock-restaurant-owners-still-waiting-to-reopen-more-than-6-months-after-fires/",
-      "source": "Fox31",
-      "pub_date": "2026-12-31T04:26:06+00:00",
-      "age_hours": 14.028588341111112,
-      "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "13 hrs ago"
     },
     {
       "title": "Denver approves $1 million contract for airfield driving simulators at DIA",
       "link": "https://www.9news.com/article/travel/denver-international-airport-employee-driving-simulators/73-29ed16fb-aa84-4f40-bc6c-c1a953a2ce56",
       "source": "9News",
       "pub_date": "2026-12-31T03:53:57+00:00",
-      "age_hours": 14.564235609166667,
+      "age_hours": 20.147234354722222,
       "breaking": false,
-      "time_ago": "14 hrs ago"
+      "time_ago": "20 hrs ago"
     },
     {
       "title": "A second Colorado child has died from flu this season",
       "link": "https://www.cpr.org/2026/12/30/second-colorado-child-flu-death/",
       "source": "CPR",
       "pub_date": "2026-12-31T01:58:42+00:00",
-      "age_hours": 16.485024970833333,
+      "age_hours": 22.068015983888888,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "22 hrs ago"
     },
     {
       "title": "Dog owner sues Denver Beer Co. for hops vines that poisoned dog",
       "link": "https://kdvr.com/news/local/dog-owner-sues-denver-beer-co-for-hops-vines-that-poisoned-dog/",
       "source": "Fox31",
       "pub_date": "2026-12-31T00:53:57+00:00",
-      "age_hours": 17.564421678055556,
+      "age_hours": 23.147409599166668,
       "breaking": false,
-      "time_ago": "17 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Work continued at Hudson facility after injunction, ICE tells court",
       "link": "https://www.coloradopolitics.com/2026/12/30/work-continued-at-hudson-facility-after-injunction-ice-tells-court/",
       "source": "CO Politics",
       "pub_date": "2026-12-31T00:04:21+00:00",
-      "age_hours": 18.391477012222225,
+      "age_hours": 23.974348460833333,
       "breaking": false,
-      "time_ago": "18 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "'I'm stuck': Denver man stranded in Cuba as canceled flights delay return home",
       "link": "https://kdvr.com/news/local/im-stuck-denver-man-stranded-in-cuba-as-canceled-flights-delay-return-home/",
       "source": "Fox31",
       "pub_date": "2026-12-30T21:44:01+00:00",
-      "age_hours": 20.7299771775,
+      "age_hours": 26.312965173333335,
       "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Where to see fireworks in Denver, off I-70 on New Year's Eve",
       "link": "https://kdvr.com/denver-guide/where-to-see-fireworks-in-denver-off-i-70-on-new-years-eve/",
       "source": "Fox31",
       "pub_date": "2026-12-30T21:43:01+00:00",
-      "age_hours": 20.74664390861111,
+      "age_hours": 26.329631746944447,
       "breaking": false,
-      "time_ago": "20 hrs ago"
-    },
-    {
-      "title": "Denver firefighters clear 4 fires in under 20 hours",
-      "link": "https://kdvr.com/news/local/denver-firefighters-clear-4-fires-in-under-20-hours/",
-      "source": "Fox31",
-      "pub_date": "2026-12-30T21:31:52+00:00",
-      "age_hours": 20.93247727388889,
-      "breaking": false,
-      "time_ago": "20 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Crocs faces another lawsuit over footwear\u2019s content",
       "link": "https://bizwest.com/2026/12/30/crocs-faces-another-lawsuit-over-footwears-content/",
       "source": "BizWest",
       "pub_date": "2026-12-30T21:15:39+00:00",
-      "age_hours": 21.202177487777778,
+      "age_hours": 26.78500308638889,
       "breaking": false,
-      "time_ago": "21 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Fort Collins\u2019 CGRS acquires Total Flow",
       "link": "https://bizwest.com/2026/12/30/fort-collins-cgrs-acquires-total-flow/",
       "source": "BizWest",
       "pub_date": "2026-12-30T21:10:29+00:00",
-      "age_hours": 21.288288614166667,
+      "age_hours": 26.87111421222222,
       "breaking": false,
-      "time_ago": "21 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "\u2018Perverts\u2019: Lauren Boebert taunts critics of her Cameo business",
       "link": "https://www.coloradopolitics.com/2026/12/30/perverts-lauren-boebert-taunts-critics-of-her-cameo-business/",
       "source": "CO Politics",
       "pub_date": "2026-12-30T20:38:51+00:00",
-      "age_hours": 21.816477037777776,
+      "age_hours": 27.399348485277777,
       "breaking": false,
-      "time_ago": "21 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Greeley opens applications for 2027 housing, community-development funding",
       "link": "https://bizwest.com/2026/12/30/greeley-opens-applications-for-2027-housing-community-development-funding/",
       "source": "BizWest",
       "pub_date": "2026-12-30T20:22:30+00:00",
-      "age_hours": 22.08801084111111,
+      "age_hours": 27.670836439722223,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Boulder County to award $8.5M in Community Partnership Grants",
       "link": "https://bizwest.com/2026/12/30/boulder-county-to-award-8-5m-in-community-partnership-grants/",
       "source": "BizWest",
       "pub_date": "2026-12-30T20:21:11+00:00",
-      "age_hours": 22.109955289166667,
+      "age_hours": 27.692780888055555,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Alchemer elevates new technology chief",
       "link": "https://bizwest.com/2026/12/30/alchemer-elevates-new-technology-chief/",
       "source": "BizWest",
       "pub_date": "2026-12-30T20:19:23+00:00",
-      "age_hours": 22.1399552925,
+      "age_hours": 27.72278089222222,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "ICE employee testifies work continued at Hudson detention center after judge\u2019s order to stop it",
       "link": "https://coloradosun.com/2026/12/30/ice-hudson-detention-facility-geo-group-work-continued-after-judge-order/",
       "source": "Colorado Sun",
       "pub_date": "2026-12-30T17:47:50+00:00",
-      "age_hours": 24.665989171666666,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Front Range Business Summit set for January in Longmont",
-      "link": "https://bizwest.com/2026/12/29/front-range-business-summit-set-for-january-in-longmont/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T00:39:48+00:00",
-      "age_hours": 41.79967786361111,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "Advent pays $36M+ for future Broomfield hospital site",
-      "link": "https://bizwest.com/2026/12/29/advent-pays-36m-for-future-broomfield-hospital-site/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T00:31:08+00:00",
-      "age_hours": 41.94412233972222,
+      "age_hours": 30.249012431944447,
       "breaking": false,
       "time_ago": "1 day ago"
     }
