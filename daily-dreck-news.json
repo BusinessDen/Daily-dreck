@@ -1,105 +1,123 @@
 {
   "fetched_date": "2027-01-02",
-  "fetched_at": "2027-01-02 03:07:53",
+  "fetched_at": "2027-01-02 11:09:14",
   "article_count": 20,
   "breaking_count": 1,
   "articles": [
+    {
+      "title": "What\u2019s Working: What Colorado\u2019s new AI law means for employers in 2027",
+      "link": "https://coloradosun.com/2027/01/02/colorados-new-laws-ai-artificial-intelligence-employers-2027/",
+      "source": "Colorado Sun",
+      "pub_date": "2027-01-02T11:00:00+00:00",
+      "age_hours": 0.14901519083333334,
+      "breaking": true,
+      "time_ago": "8 min ago"
+    },
+    {
+      "title": "Denver firefighters rescue two dogs from a structure fire in Greenwood Village",
+      "link": "https://kdvr.com/news/local/denver-firefighters-rescue-two-dogs-from-a-structure-fire-in-greenwood-village/",
+      "source": "Fox31",
+      "pub_date": "2027-01-02T04:52:11+00:00",
+      "age_hours": 6.279539826666666,
+      "breaking": false,
+      "time_ago": "6 hrs ago"
+    },
     {
       "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
       "link": "https://www.9news.com/article/news/nation-world/intel-agencies-congress-cuba-imminent-drone-attack/507-fd83c52d-1ad3-48c4-a895-5b5893138290",
       "source": "9News",
       "pub_date": "2027-01-01T22:11:35+00:00",
-      "age_hours": 4.9339025988888885,
-      "breaking": true,
-      "time_ago": "4 hrs ago"
+      "age_hours": 12.956086927222223,
+      "breaking": false,
+      "time_ago": "12 hrs ago"
     },
     {
       "title": "Denver police investigating multiple shootings on New Year\u2019s Day",
       "link": "https://kdvr.com/news/local/denver-police-investigating-multiple-shootings-on-new-years-day/",
       "source": "Fox31",
       "pub_date": "2027-01-01T15:47:17+00:00",
-      "age_hours": 11.339177004166666,
+      "age_hours": 19.36120644777778,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "19 hrs ago"
     },
     {
       "title": "One injured in Southwest Denver New Year's Day shooting",
       "link": "https://kdvr.com/news/local/one-injured-in-southwest-denver-new-years-day-shooting/",
       "source": "Fox31",
       "pub_date": "2027-01-01T15:26:16+00:00",
-      "age_hours": 11.689454829722221,
+      "age_hours": 19.71148430222222,
       "breaking": false,
-      "time_ago": "11 hrs ago"
+      "time_ago": "19 hrs ago"
     },
     {
       "title": "Curveballs abound in Colorado\u2019s seismic, history-making political year",
       "link": "https://www.coloradopolitics.com/2027/01/01/curveballs-abound-in-colorados-seismic-history-making-political-year/",
       "source": "CO Politics",
       "pub_date": "2027-01-01T12:00:00+00:00",
-      "age_hours": 15.127524572777778,
+      "age_hours": 23.14944294833333,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "23 hrs ago"
     },
     {
       "title": "Hurry up and wait: Colorado wildlife officers rescue a rare trout with old-fashioned fishing poles",
       "link": "https://coloradosun.com/2027/01/01/colorado-makes-rare-fish-rescues-drought-cuttthroats/",
       "source": "Colorado Sun",
       "pub_date": "2027-01-01T11:08:00+00:00",
-      "age_hours": 15.99343961111111,
+      "age_hours": 24.015682199166665,
       "breaking": false,
-      "time_ago": "15 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Corey Hutchins\u2019 year in review: The news behind the news in Colorado\u2019s media world in 2026",
       "link": "https://coloradosun.com/2027/01/01/corey-hutchins-media-year-in-review-2026/",
       "source": "Colorado Sun",
       "pub_date": "2027-01-01T11:02:00+00:00",
-      "age_hours": 16.09343963611111,
+      "age_hours": 24.11568221388889,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "A first-of-its-kind Denver apartment complex aims to serve urban Native American residents",
       "link": "https://denverite.com/2027/01/01/affordable-apartment-health-clinic-native-american/",
       "source": "Denverite",
       "pub_date": "2027-01-01T11:00:00+00:00",
-      "age_hours": 16.12684581138889,
+      "age_hours": 24.149058804166668,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "At Nocturne, executive chef Greg Weadick makes music with his innovative culinary creations",
       "link": "https://denverite.com/2027/01/01/nocturne-jazz-chef/",
       "source": "Denverite",
       "pub_date": "2027-01-01T11:00:00+00:00",
-      "age_hours": 16.126845845277778,
+      "age_hours": 24.149058835,
       "breaking": false,
-      "time_ago": "16 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Veo implements mandatory parking zones in downtown Denver on New Year's Eve",
       "link": "https://www.9news.com/article/news/community/transportation/veo-implements-mandatory-parking-zones-in-downtown-denver-on-new-years-eve/73-fe2d3e97-dc48-42af-bf45-dcce5064c417",
       "source": "9News",
       "pub_date": "2027-01-01T04:25:10+00:00",
-      "age_hours": 22.707513747777778,
+      "age_hours": 30.729698072222224,
       "breaking": false,
-      "time_ago": "22 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Denver police seek surveillance video after missing teen found dead",
       "link": "https://www.9news.com/article/news/local/denver-police-seek-surveillance-video-missing-teen-found-dead/73-a35226aa-ca34-4da0-b423-1c854082049e",
       "source": "9News",
       "pub_date": "2027-01-01T04:06:15+00:00",
-      "age_hours": 23.022791553055555,
+      "age_hours": 31.04497587611111,
       "breaking": false,
-      "time_ago": "23 hrs ago"
+      "time_ago": "1 day ago"
     },
     {
       "title": "Denver riders could face fines for improperly parking rental e-bikes, scooters",
       "link": "https://kdvr.com/news/local/denver-riders-could-face-fines-for-improperly-parking-rental-e-bikes-scooters/",
       "source": "Fox31",
       "pub_date": "2027-01-01T01:04:19+00:00",
-      "age_hours": 26.055288198055557,
+      "age_hours": 34.07731766833333,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -108,7 +126,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/31/appeals-court-limits-liability-for-injuries-caused-by-tow-truck-hazard/",
       "source": "CO Politics",
       "pub_date": "2026-12-31T23:48:44+00:00",
-      "age_hours": 27.315302434166668,
+      "age_hours": 35.33722080583333,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -117,7 +135,7 @@
       "link": "https://sentinelcolorado.com/sports/preps/boys-tennis-preps/fall-sports-all-aurora-2026-full-aurora-sentinel-all-aurora-boys-tennis-team/",
       "source": "Sentinel",
       "pub_date": "2026-12-31T21:28:58+00:00",
-      "age_hours": 29.644787290833335,
+      "age_hours": 37.66668676333333,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -126,16 +144,7 @@
       "link": "https://kdvr.com/news/local/6-denver-firefighters-flew-across-the-world-to-teach-mongolian-firefighters/",
       "source": "Fox31",
       "pub_date": "2026-12-31T21:14:19+00:00",
-      "age_hours": 29.88862158222222,
-      "breaking": false,
-      "time_ago": "1 day ago"
-    },
-    {
-      "title": "When will Denver see its first 8 p.m. sunset in 2027?",
-      "link": "https://kdvr.com/news/local/when-will-denver-see-its-first-8-p-m-sunset-in-2027/",
-      "source": "Fox31",
-      "pub_date": "2026-12-31T21:12:36+00:00",
-      "age_hours": 29.917232734166667,
+      "age_hours": 37.91065105222222,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -144,7 +153,7 @@
       "link": "https://kdvr.com/news/local/denver-to-host-free-movie-screenings-on-new-years-day/",
       "source": "Fox31",
       "pub_date": "2026-12-31T20:02:57+00:00",
-      "age_hours": 31.07806599638889,
+      "age_hours": 39.10009546638889,
       "breaking": false,
       "time_ago": "1 day ago"
     },
@@ -153,16 +162,16 @@
       "link": "https://www.cpr.org/2026/12/31/adaptive-nutcracker-colorado-ballet/",
       "source": "CPR",
       "pub_date": "2026-12-31T11:00:00+00:00",
-      "age_hours": 40.126903575,
+      "age_hours": 48.14909390361111,
       "breaking": false,
-      "time_ago": "1 day ago"
+      "time_ago": "2 days ago"
     },
     {
       "title": "Dog owner sues Denver Beer Co. for hops vines that poisoned dog",
       "link": "https://kdvr.com/news/local/dog-owner-sues-denver-beer-co-for-hops-vines-that-poisoned-dog/",
       "source": "Fox31",
       "pub_date": "2026-12-31T00:53:57+00:00",
-      "age_hours": 50.22806605722222,
+      "age_hours": 58.25009551944445,
       "breaking": false,
       "time_ago": "2 days ago"
     },
@@ -171,16 +180,7 @@
       "link": "https://www.coloradopolitics.com/2026/12/30/work-continued-at-hudson-facility-after-injunction-ice-tells-court/",
       "source": "CO Politics",
       "pub_date": "2026-12-31T00:04:21+00:00",
-      "age_hours": 51.05502469444445,
-      "breaking": false,
-      "time_ago": "2 days ago"
-    },
-    {
-      "title": "Crocs faces another lawsuit over footwear\u2019s content",
-      "link": "https://bizwest.com/2026/12/30/crocs-faces-another-lawsuit-over-footwears-content/",
-      "source": "BizWest",
-      "pub_date": "2026-12-30T21:15:39+00:00",
-      "age_hours": 53.86552512305556,
+      "age_hours": 59.07694306166666,
       "breaking": false,
       "time_ago": "2 days ago"
     }
